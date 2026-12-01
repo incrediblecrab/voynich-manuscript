@@ -1,0 +1,104 @@
+text,language,century,graphemic_left_types,graphemic_right_types,letters_left_types,letters_right_types,graphemic_coupling,letters_only_coupling,random_merge_coupling
+"Aarau, Aargauer Kantonsbibliothek, MsWettF 15",Latin,13,126,100,19,20,0.16424,0.04252,0.04586
+"Brussels, KBR, 1805",Middle Dutch,14,43,81,20,24,0.08855,0.04514,0.02758
+"Brussels, KBR, 2485",Middle Dutch,14,39,45,21,24,0.08033,0.06755,0.04981
+"Brussels, KBR, 2849-51",Middle Dutch,14,61,91,21,24,0.09047,0.03980,0.03986
+"Brussels, KBR, 2905",Middle Dutch,14,48,56,22,23,0.06106,0.03370,0.03077
+"Brussels, KBR, 3093-95",Middle Dutch,14,70,96,22,24,0.06000,0.02742,0.02648
+"Brussels, KBR, 394-98",Middle Dutch,14,28,36,17,24,0.07000,0.06414,0.03743
+"Bruxelles, KBR, 9232",French,15,22,27,20,21,0.04687,0.04290,0.02652
+"Cambridge, Corpus Christi College, MS 29",Latin,13,126,113,22,24,0.03565,0.01807,0.02838
+"Cologne, Bodmer, 168",French,13,41,54,22,21,0.14143,0.11451,0.08852
+"Florence, BNCF, Conventi Soppressi C.III.1262",Italian,14,20,29,12,22,0.07671,0.05096,0.03274
+"Florence, BNCF, Palatino 343",Italian,15,25,31,18,20,0.13254,0.08482,0.05927
+"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 40.25",Italian,14,26,28,13,19,0.06525,0.06037,0.02736
+"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.08",Latin,15,61,56,19,20,0.05425,0.01743,0.01567
+"Ghent, UL, 941",Middle Dutch,14,35,40,20,24,0.02475,0.01274,0.01690
+"Ghent, UL, HS.0011",Latin,16,44,41,18,21,0.03893,0.03935,0.01646
+"Graz, Universitätsbibliothek, Ms. 1265",Latin,13,91,86,20,23,0.11008,0.02172,0.03932
+"Leipzig, Universitäts Bibliothek Leipzig, Ms 758",Latin,14,52,51,19,22,0.05791,0.02502,0.02311
+"London, British Library, Nero E VI",Latin,15,86,77,22,24,0.20541,0.09749,0.08223
+"Madrid, BNE, Inc. 901",Castilian,15,27,36,18,21,0.07407,0.06469,0.03137
+"Madrid, Fundación Lázaro Galdiano, mss 289",Castilian,15,38,41,18,22,0.07034,0.04959,0.04002
+"Milano, BT, Triv. 1080",Italian,14,18,27,13,21,0.09989,0.07597,0.03837
+"Munich, Bayerische Staatsbibliothek, CLM 13027",Latin,13,147,119,22,22,0.09255,0.02209,0.01945
+"Oxford, Bodleian Library, MS. Canon. Ital. 260",Italian,15,21,32,14,21,0.10153,0.08116,0.05162
+"Paris, Archives nationales, LL 108A",Latin,14,73,48,22,22,0.11082,0.03481,0.03733
+"Paris, Bibliothèque inter-universitaire de la Sorbonne, 193",Latin,14,134,112,21,21,0.08921,0.02425,0.02650
+"Paris, BnF, Arsenal, 3516",French,13,48,52,20,23,0.07753,0.05617,0.03431
+"Paris, BnF, Arsenal, 5103",French,15,23,24,19,20,0.12095,0.12111,0.06187
+"Paris, BnF, NAF 23686",French,13,24,29,19,21,0.07887,0.05653,0.05264
+"Paris, BnF, NAF 6213",French,15,24,29,19,21,0.08679,0.08503,0.04215
+"Paris, BnF, NAL 730",Latin,14,60,55,21,21,0.06178,0.03904,0.02446
+"Paris, BnF, NAL 775",Latin,14,89,73,21,22,0.09735,0.03491,0.02679
+"Paris, BnF, Rés. Y2-674",French,16,33,36,20,21,0.05886,0.04925,0.02844
+"Paris, BnF, Rés. Y2-733",French,16,33,39,22,22,0.10668,0.08258,0.04737
+"Paris, BnF, Rés. Y2-930",French,15,32,33,20,22,0.09952,0.09221,0.04900
+"Paris, BnF, Rés. Z-2442",French,16,28,26,20,22,0.05817,0.05999,0.02209
+"Paris, BnF, Velins 1103",French,16,41,39,22,21,0.10279,0.08269,0.04330
+"Paris, BnF, Velins 1159",French,15,29,34,20,22,0.11485,0.10542,0.05499
+"Paris, BnF, Velins 360",French,15,33,32,20,21,0.12008,0.10088,0.06114
+"Paris, BnF, Velins 488",French,15,34,33,21,22,0.08866,0.08552,0.05075
+"Paris, BnF, Velins 611",French,15,29,31,20,22,0.07994,0.07818,0.02973
+"Paris, BnF, Velins 690",French,15,33,36,21,20,0.09373,0.07721,0.04658
+"Paris, BnF, Velins 906",French,15,28,32,20,23,0.07524,0.07633,0.04619
+"Paris, BnF, esp. 110",Castilian,15,32,31,14,21,0.05988,0.05327,0.02822
+"Paris, BnF, esp. 161",Castilian,16,25,29,18,21,0.14877,0.14814,0.10387
+"Paris, BnF, esp. 256",Castilian,13,39,43,18,21,0.14960,0.11198,0.07526
+"Paris, BnF, esp. 325",Castilian,16,36,36,18,21,0.08141,0.05913,0.03976
+"Paris, BnF, esp. 33",Castilian,14,25,33,16,20,0.23836,0.21068,0.12052
+"Paris, BnF, esp. 36",Castilian,14,28,41,14,21,0.12311,0.09139,0.05900
+"Paris, BnF, esp. 43",Castilian,14,47,52,21,22,0.14120,0.09889,0.06989
+"Paris, BnF, esp. 458",Castilian,15,31,32,18,20,0.18265,0.13610,0.10865
+"Paris, BnF, esp. 480",Castilian,13,36,43,19,20,0.25649,0.17459,0.11287
+"Paris, BnF, esp. 563",Catalan,14,35,36,19,21,0.11921,0.09219,0.06281
+"Paris, BnF, esp. 65",Navarrese,14,29,50,16,21,0.11715,0.08511,0.05542
+"Paris, BnF, esp. 98",Catalan,15,30,34,19,20,0.06340,0.05380,0.03151
+"Paris, BnF, fr. 104",French,13,30,33,19,21,0.10283,0.08170,0.03763
+"Paris, BnF, fr. 12558",French,13,53,58,20,22,0.07691,0.05069,0.02915
+"Paris, BnF, fr. 12603",French,13,67,57,23,22,0.16959,0.07408,0.07636
+"Paris, BnF, fr. 1357",French,15,35,39,20,21,0.05640,0.04932,0.02206
+"Paris, BnF, fr. 1376",French,14,37,44,21,21,0.08897,0.06608,0.05079
+"Paris, BnF, fr. 1443",French,13,42,48,20,23,0.09769,0.06409,0.04211
+"Paris, BnF, fr. 1450",French,13,47,49,21,22,0.10464,0.05527,0.05684
+"Paris, BnF, fr. 1553",French,13,26,33,17,22,0.07249,0.06365,0.04610
+"Paris, BnF, fr. 1669",French,13,39,39,20,22,0.08208,0.07901,0.04156
+"Paris, BnF, fr. 17229",French,13,26,38,18,22,0.06429,0.04951,0.03642
+"Paris, BnF, fr. 1728",French,14,44,41,21,21,0.15747,0.12551,0.09923
+"Paris, BnF, fr. 185",French,15,32,45,21,21,0.08767,0.06266,0.04142
+"Paris, BnF, fr. 19152",French,13,49,49,21,19,0.21423,0.15147,0.09185
+"Paris, BnF, fr. 1984",French,15,25,24,19,21,0.07634,0.07771,0.04123
+"Paris, BnF, fr. 22549",French,14,31,37,20,22,0.05356,0.04353,0.03081
+"Paris, BnF, fr. 23117",French,13,41,48,22,21,0.10185,0.07374,0.05481
+"Paris, BnF, fr. 24428",French,13,51,55,22,22,0.18304,0.16014,0.09644
+"Paris, BnF, fr. 2701",French,15,39,30,22,21,0.08013,0.08092,0.04148
+"Paris, BnF, fr. 412",French,13,28,42,20,23,0.07051,0.06860,0.03552
+"Paris, BnF, fr. 413",French,15,26,34,21,23,0.03915,0.02894,0.01535
+"Paris, BnF, fr. 619",French,14,19,32,18,21,0.10258,0.08656,0.04376
+"Paris, BnF, fr. 6447",French,13,34,39,20,23,0.12208,0.05577,0.06187
+"Paris, BnF, fr. 777",French,15,26,28,19,20,0.06976,0.04109,0.02973
+"Paris, BnF, fr. 837",French,13,40,37,22,21,0.08537,0.05147,0.03548
+"Paris, BnF, fr. 844",French,13,24,30,18,21,0.03991,0.04334,0.02164
+"Paris, BnF, ita. 1729",Italian,16,22,23,15,21,0.07622,0.05698,0.03725
+"Paris, BnF, ita. 481",Italian,14,17,33,12,21,0.07222,0.04503,0.02705
+"Paris, BnF, lat. 14354",Latin,14,75,72,19,23,0.02905,0.02493,0.01878
+"Paris, BnF, lat. 15168",Latin,14,84,79,21,23,0.06939,0.02770,0.03075
+"Paris, BnF, lat. 16195",Latin,13,109,88,20,21,0.18273,0.05123,0.05277
+"Paris, BnF, lat. 16204",Latin,13,54,52,18,20,0.29896,0.14952,0.12097
+"Paris, BnF, lat. 17903",Latin,13,58,55,19,21,0.19779,0.15450,0.07094
+"Paris, BnF, lat. 6395",Latin,14,60,54,19,21,0.07307,0.01983,0.02879
+"Paris, BnF, lat. 7720",Latin,14,67,51,19,20,0.04676,0.02821,0.01346
+"Paris, BnF, lat. 8001",Latin,13,78,73,19,20,0.18168,0.13517,0.04395
+"Paris, Mazarine, 920",Middle Dutch,14,40,47,21,24,0.04238,0.02198,0.02422
+"Paris, Mazarine, ms. 915",Latin,14,111,103,22,20,0.10307,0.01525,0.03709
+"Philadelphia, University of Pennsylvania, Codex 660",French,14,37,37,20,21,0.08656,0.06735,0.03647
+"Philadelphia, University of Pennsylvania, Codex 909",French,15,46,39,20,22,0.04003,0.04147,0.02293
+"Rouen, Bibliothèque Municipale, Ms. Leber 1158",Italian,15,26,33,17,20,0.08149,0.06318,0.03288
+"Saint Petersburg, BAN, O 256",Middle Dutch,14,42,62,23,24,0.06400,0.04662,0.04266
+"Saint-Omer, BM 716, Tome 7",Latin,13,56,55,20,24,0.04483,0.02573,0.02560
+"Salamanca, Biblioteca Histórica USAL, 2709",Castilian,15,45,47,20,22,0.09334,0.07036,0.04451
+"Valladolid, Biblioteca de Santa Cruz, ms. 251",Castilian,14,71,68,21,22,0.13184,0.09121,0.05412
+"Vatican, Biblioteca Apostolica Vaticana, Ott. lat. 2373",Italian,14,21,27,14,20,0.09492,0.05679,0.04736
+"Vatican, Biblioteca Apostolica Vaticana, Reg.lat. 1616",French,14,58,69,24,23,0.16454,0.11550,0.06928
+"Vienna, ÖNB, 12.905",Middle Dutch,14,48,57,20,24,0.05606,0.02817,0.02601
+"Vienna, ÖNB, 13.708",Middle Dutch,14,73,91,23,24,0.04620,0.02307,0.02051

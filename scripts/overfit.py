@@ -19,6 +19,7 @@ import numpy as np
 
 
 SEED = 20261130
+CORRECTED = bool(int(os.environ.get("OVERFIT_CORRECTED", "0")))  # post hoc search fix, see OVERFIT-PROTOCOL.md
 LETTERS = b"abcdefghijklmnopqrstuvwxyz"
 SPACE = 26
 BOUND = bytes([SPACE])
@@ -93,6 +94,10 @@ def train_model(path):
         prob = (np.maximum(c - 0.75, 0.0) + mass * prob) / np.maximum(total, 1)
         if order == 3:
             leading = math.log2(prob[SPACE, SPACE, SPACE])
+    if CORRECTED:
+        # Post hoc fix (December 1, 2026): the term above is P(space | space space), a
+        # constant of about -12.5 bits added to every word whatever the map. Drop it.
+        leading = 0.0
     return Model(np.log2(prob), leading, vocab)
 
 
@@ -307,7 +312,8 @@ def anneal(sample, n, moves, restarts, labels):
     best_score = -math.inf
     f1 = sample.family == "F1"
     active = min(n, 26)
-    temperatures = np.linspace(1.0, 0.01, moves).tolist()
+    temperatures = (np.geomspace(0.05, 0.0005, moves) if CORRECTED
+                    else np.linspace(1.0, 0.01, moves)).tolist()
     for restart in range(restarts):
         rng = stream("anneal", *labels, restart)
         key = random_key(sample.family, n, rng)
