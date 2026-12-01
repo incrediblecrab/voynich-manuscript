@@ -34,3 +34,4 @@ scratch/
 
 # Cached downloads used by November 30 experiments (not redistributed)
 experiments/*/cache/
+!data/controls/forme-of-cury/
