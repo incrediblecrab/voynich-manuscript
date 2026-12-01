@@ -1,0 +1,90 @@
+name: junction-generator
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONPATH: scripts
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        text: [VMS_B, HARLEY4016]
+        k: [0, 1, 2, 3, 5, 10, 20]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Generate and measure 20 seeds
+        shell: bash
+        env:
+          TEXT: ${{ matrix.text }}
+          K: ${{ matrix.k }}
+        run: |
+          for seed in {0..19}; do
+            python scripts/junction_generator.py run --text "$TEXT" --k "$K" --seed "$seed" \
+              --out "out/run-${TEXT}-k${K}-s${seed}.json"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: junction-result-${{ matrix.text }}-k${{ matrix.k }}
+          path: out/*.json
+          if-no-files-found: error
+
+  real:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        text: [VMS_B, HARLEY4016]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: >-
+          python scripts/junction_generator.py real --text ${{ matrix.text }}
+          --out out/real-${{ matrix.text }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: junction-result-${{ matrix.text }}-real
+          path: out/real-${{ matrix.text }}.json
+          if-no-files-found: error
+
+  summarize:
+    needs: [generate, real]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: junction-result-*
+          path: artifacts
+          merge-multiple: true
+      - run: python scripts/junction_generator.py summarize --indir artifacts --out out/junction-generator.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: junction-generator
+          path: |
+            out/junction-generator.csv
+            artifacts/*.json
+          if-no-files-found: error
