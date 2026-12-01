@@ -84,12 +84,15 @@ def vms(args):
 
     sc.PAIRS = args.pairs  # Keep the shared DRAWS and PERMS unchanged.
     tag = "" if args.variant == "registered" else f"|{args.variant}"
+    if args.seed_index:
+        tag += f"|s{args.seed_index}"
     results = {
         currier: measure(lines, list, f"{args.edition}|{args.uncertain}|{args.pairs}|{currier}{tag}")
         for currier, lines in by_currier.items()
     }
     write_json(args.out, {"edition": args.edition, "uncertain": args.uncertain,
-                          "pairs": args.pairs, "variant": args.variant, "results": results})
+                          "pairs": args.pairs, "variant": args.variant,
+                          "seed_index": args.seed_index, "results": results})
 
 
 def catmus(args):
@@ -105,7 +108,8 @@ def catmus(args):
             if tokens:
                 letter_lines.append(tokens)
         for version, text, units in (("G", lines, sc.graphemes), ("L", letter_lines, list)):
-            scores = measure(text, units, f"catmus|{ms}|{version}|{args.pairs}")
+            key = f"catmus|{ms}|{version}|{args.pairs}" + (f"|s{args.seed_index}" if args.seed_index else "")
+            scores = measure(text, units, key)
             rows.append({"ms": ms, "language": language, "century": century,
                          "version": version, **scores})
     write_json(args.out, rows)
@@ -211,6 +215,45 @@ def summarize(args):
     report_claim("A", rows)
 
 
+def seeds_summary(args):
+    """Seed extension: per cell, B and A values over seeds against per-seed CATMuS references."""
+    vms_cells, refs = {}, {}
+    for path in sorted(args.indir.rglob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        m = re.fullmatch(r"catmus-([0-9]+)-s([0-9]+)\.json", path.name)
+        if isinstance(data, list):
+            if m:
+                g = [r for r in data if r["version"] == "G" and r["edge_pairs"] >= int(m[1])]
+                refs[int(m[1]), int(m[2])] = (
+                    max(r["bits"] for r in g if r["century"] in (14, 15)),
+                    max(r["normalized"] for r in g if r["normalized"] is not None),
+                    [r["bits"] for r in g])
+            continue
+        if data.get("variant", "registered") != "registered":
+            continue
+        vms_cells[data["edition"], data["uncertain"], data["pairs"], data.get("seed_index", 0)] = data["results"]
+    rows = []
+    for (ed, unc, n) in sorted({k[:3] for k in vms_cells}):
+        seeds = sorted(s for (e2, u2, n2, s) in vms_cells if (e2, u2, n2) == (ed, unc, n))
+        b_raw = [vms_cells[ed, unc, n, s]["B"]["bits"] for s in seeds]
+        b_norm = [vms_cells[ed, unc, n, s]["B"]["normalized"] for s in seeds]
+        a_raw = [vms_cells[ed, unc, n, s]["A"]["bits"] for s in seeds]
+        wins_norm = sum(b_norm[i] > refs[n, s][1] for i, s in enumerate(seeds) if (n, s) in refs)
+        wins_raw = sum(b_raw[i] > refs[n, s][0] for i, s in enumerate(seeds) if (n, s) in refs)
+        a_share = [sum(x >= a for x in refs[n, s][2]) / len(refs[n, s][2]) for a, s in zip(a_raw, seeds) if (n, s) in refs]
+        k = sum(1 for s in seeds if (n, s) in refs)
+        rows.append((ed, unc, n, len(seeds), round(min(b_raw), 4), round(max(b_raw), 4), round(min(b_norm), 4), round(max(b_norm), 4),
+                     f"{wins_raw}/{k}", f"{wins_norm}/{k}", round(min(a_share), 3) if a_share else "", round(max(a_share), 3) if a_share else ""))
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with args.out.open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(("edition", "uncertain", "pairs", "seeds", "B_bits_min", "B_bits_max", "B_norm_min", "B_norm_max",
+                    "B_raw_above_14_15_max", "B_norm_above_all_max", "A_share_min", "A_share_max"))
+        w.writerows(rows)
+    for r in rows:
+        print(r)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -218,9 +261,15 @@ def main():
     v.add_argument("--edition", choices=EDITIONS, required=True)
     v.add_argument("--uncertain", choices=SPACING, required=True)
     v.add_argument("--variant", choices=("registered", "strict", "rf152d"), default="registered")
+    v.add_argument("--seed-index", type=int, default=0)
     v.set_defaults(run=vms)
     c = commands.add_parser("catmus")
     c.set_defaults(run=catmus)
+    c.add_argument("--seed-index", type=int, default=0)
+    q = commands.add_parser("seeds")
+    q.add_argument("--indir", type=Path, required=True)
+    q.add_argument("--out", type=Path, required=True)
+    q.set_defaults(run=seeds_summary)
     s = commands.add_parser("summarize")
     s.add_argument("--indir", type=Path, required=True)
     s.add_argument("--variant", choices=("registered", "strict", "rf152d"), default="registered")

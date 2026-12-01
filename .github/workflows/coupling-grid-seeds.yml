@@ -1,0 +1,85 @@
+name: coupling-grid-seeds
+
+# Seed extension of the registered coupling grid (COUPLING-GRID-PROTOCOL.md):
+# ten seeds per cell and per CATMuS reference. Dispatch only; read-only; artifacts only.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONPATH: scripts
+
+jobs:
+  vms:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [ZL, IT, RF, GC]
+        uncertain: [break, join]
+        pairs: [1000, 2000, 4000]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          for s in 0 1 2 3 4 5 6 7 8 9; do
+            python scripts/coupling_grid.py vms --edition ${{ matrix.edition }} --uncertain ${{ matrix.uncertain }} --pairs ${{ matrix.pairs }} --seed-index $s --out out/vms-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}-s$s.json
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seeds-vms-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}
+          path: out/*.json
+          if-no-files-found: error
+
+  catmus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        pairs: [1000, 2000, 4000]
+        seed: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python scripts/coupling_grid.py catmus --pairs ${{ matrix.pairs }} --seed-index ${{ matrix.seed }} --out out/catmus-${{ matrix.pairs }}-s${{ matrix.seed }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seeds-catmus-${{ matrix.pairs }}-s${{ matrix.seed }}
+          path: out/*.json
+          if-no-files-found: error
+
+  summarize:
+    needs: [vms, catmus]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seeds-*
+          path: artifacts
+          merge-multiple: true
+      - run: python scripts/coupling_grid.py seeds --indir artifacts --out out/coupling-grid-seeds.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coupling-grid-seeds
+          path: out/coupling-grid-seeds.csv
+          if-no-files-found: error
