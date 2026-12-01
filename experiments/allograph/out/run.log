@@ -1,0 +1,20 @@
+seed=20261130; source: Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0)
+input: pages=227 words=29236 letters=153617 lockbox_pages=69
+after_lockbox: pages=158 words=21785 letters=115440
+after_sheet_metadata: pages=158 words=21785 letters=115440
+after_currier: pages=141 words=20648 letters=109294
+after_excluding_overlaid: letters=109294
+after_excluding_zero_tsv_pixels: letters=109294
+excluding letters with missing letter or word-box geometry: 1259
+after_excluding_empty_mask_crops: letters=108035 removed=0
+features A: pages=78 sheets=20 words=5381 letters=26575 initial=5381 final=5381 medial=15963 singletons=150
+features B: pages=61 sheets=15 words=15006 letters=81460 initial=15006 final=15006 medial=51576 singletons=128
+sensitivity A: owner_letters=255; final/medial: ?=0/4 a=0/8 c=0/10 d=2/6 e=0/23 f=0/3 h=0/25 i=0/9 k=0/12 l=12/3 m=2/0 n=5/0 o=2/36 p=0/1 q=0/1 r=3/2 s=2/6 t=0/7 u=3/0 v=0/0 y=18/1 z=0/0
+sensitivity B: owner_letters=1538; final/medial: ?=0/3 @175;=2/0 @206;=0/2 @208;=1/0 a=0/120 c=0/44 d=4/85 e=2/176 f=0/4 h=0/105 i=0/143 k=0/95 l=24/34 m=5/0 n=71/2 o=7/105 p=0/5 q=0/1 r=23/23 s=8/14 t=0/40 u=2/0 x=0/1 y=116/6
+positions use the full reading; singleton letters are both initial and final
+positive classes: final, initial, line-final word, calibration 'a', owner final
+null: labels permuted within page; pooled leave-one-sheet-out probabilities; calibration reports observed AUC only
+permutations=200; full requested permutation budget
+audit c final: only 2 instances exist across A+B
+artifacts: tested_subset_eva_pairs=14 audit_rows=287
+results: rows=18 estimable=18

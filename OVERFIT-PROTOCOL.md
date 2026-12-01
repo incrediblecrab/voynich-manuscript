@@ -28,3 +28,26 @@ Registered November 30, 2026, before any fit was run. Part of the [November 30 r
 **Expectations fixed in advance.** For the positive control, F1 held-out ≈ fit, with gain far above zero. For nonsense and shuffled text, fit scores rise with flexibility while held-out gain stays near zero. **A reading of MS 408 is only supported by this audit if MS 408 behaves like the positive control in some family and unlike every negative control.** We expect it will not under these simple families; that would be a negative result about these families, not about every possible cipher.
 
 **What this cannot show.** Failure under letter-level maps does not rule out a verbose cipher, a code book or an unknown language. Success would still need independent checks: it would only identify a candidate.
+
+## Result
+
+Run December 1, 2026, 12:07 a.m. with [scripts/overfit.py](scripts/overfit.py) on inputs from [scripts/overfit_inputs.py](scripts/overfit_inputs.py) (`python3 scripts/overfit_inputs.py DIR`, then `python3 scripts/overfit.py` in DIR). A Copilot worker wrote the runner from a fixed brief; it was reviewed and run locally. Texts: 76 Currier A and 61 Currier B pages; the Latin control is London, BL, Cotton Nero E VI (15th century) in 104 pages of 100 words, enciphered by a random letter permutation; 347 Naibbe pages; 101 nonsense pages; letters-shuffled Currier A. 1,200 fits. Implementation note: all letter-map families were scored word type by word type, each word with two spaces of left context.
+
+**Calibration failed in two ways, so this audit cannot rank MS 408 as registered.**
+1. The search recovered only **76–82%** of the true key letters of the enciphered Latin (mean over draws, k = 1–16). The frequent letters were right and the rare ones often wrong, so held-out text scored −4.7 bits per character instead of the much better score plain Latin would get.
+2. The registered gain over a random map of the same family does not separate the controls. Human nonsense gains 2.4–3.1 bits per character under F1 and letter-shuffled MS 408 3.4–3.6, against about 5.0 for MS 408 and 5.9 for the Latin cipher. Any map that matches frequent letters to frequent Latin letters earns most of that gain, so a random map is too weak a baseline. In F2, which may delete letters, every text reaches 57–75% held-out word hits. Deleting letters can shrink words to very short, frequent Latin forms; the fitted maps were not saved, so this mechanism is a likely explanation, not an inspected one.
+
+**What the learning curve does show.** Held-out ÷ fitted word-hit ratio, F1 (one-to-one letters):
+
+| Text | k = 1 | k = 2 | k = 4 | k = 16 |
+|---|---:|---:|---:|---:|
+| Latin, enciphered (correct key exists) | 0.95 | 0.97 | 1.02 | 0.99 |
+| MS 408 Currier A | 0.62 | 0.86 | 0.93 | 0.98 |
+| MS 408 Currier B | 0.82 | 0.89 | 0.95 | 0.96 |
+| Naibbe ciphertext | 0.82 | 0.90 | 1.00 | 0.94 |
+| Human nonsense | 0.53 | 0.69 | 0.88 | 0.98 |
+| Currier A, letters shuffled | 0.79 | 0.85 | 0.83 | 0.97 |
+
+The "works on a few pages, then breaks" gap appears for letter-level maps only when one or two pages are used to fit, and it appears for meaningless text as well. From four pages on, the fitted map scores about as well on unseen pages for every text, including nonsense. Letter maps with 20–60 free parameters do not overfit much; the scores they settle at are simply uninformative. The positional family F3 shows the same pattern with larger early gaps (MS 408 A 0.69 at k = 1).
+
+**Reading.** If published decodings break after a few pages, letter-level overfitting is not the main reason, because maps of this size generalize from four pages whether or not the text means anything. The break more plausibly comes from freedoms these families do not include: choosing a language per word, anagramming, flexible spelling or word-level glosses. The F4 codebook illustrates this: fitted on 16 pages, it covers only 60% (Currier A) and 76% (Currier B) of held-out tokens, so a word-level reading must invent new equations on every page. [Schwartz (2026)](https://bootloops.ai/voynich.pdf) measures that kind of freedom directly. A positive control the search actually solves, and a frequency-matched baseline, would be needed before this audit could say where MS 408 falls; neither was registered, so neither was added after seeing these numbers. [Per-fit rows](experiments/overfit/out/fits.csv) · [Summary](experiments/overfit/out/summary.csv).
