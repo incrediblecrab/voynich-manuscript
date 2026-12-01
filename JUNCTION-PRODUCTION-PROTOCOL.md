@@ -28,6 +28,8 @@ Registered December 1, 2026, 1:30 p.m., before any statistic below was computed.
 
 ## Results
 
+**Prior work (literature check returned during this session).** Feaster ([2021](https://griffonagedotcom.wordpress.com/2021/08/18/rightward-and-downward-in-the-voynich-manuscript/)) found `aiiin` further right in its line on average than `aiin` or `ain` (0.586 against 0.487 and 0.489), counting position by word order. Part A measures the physical space left in the line instead. Feaster ([forum, 2022](https://www.voynich.ninja/thread-3640-post-53237.html)) binned `y.q` by line and paragraph position, overlapping part C. A forum analysis by quimqu ([thread 6265](https://www.voynich.ninja/thread-6265.html), November 2026) reports `q` after a word-edge "clash" 82% of the time when the words sit close and 34% when the space is wide, which bears on the [ink-gap test](YQ-GAP-PROTOCOL.md#result). No prior study of the ink at the junction (part B) was found.
+
 ### C. Position within the paragraph and the page: not position-dependent
 
 Run December 1, 2026, 1:26 p.m. with [scripts/junction_position.py](scripts/junction_position.py). Planted check, run first: halving the junction on first lines was detected in 10 of 10 runs. [Values](data/index/junction-position.csv).
