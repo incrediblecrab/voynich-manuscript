@@ -30,6 +30,19 @@ Registered December 1, 2026, 1:30 p.m., before any statistic below was computed.
 
 **Prior work (literature check returned during this session).** Feaster ([2021](https://griffonagedotcom.wordpress.com/2021/08/18/rightward-and-downward-in-the-voynich-manuscript/)) found `aiiin` further right in its line on average than `aiin` or `ain` (0.586 against 0.487 and 0.489), counting position by word order. Part A measures the physical space left in the line instead. Feaster ([forum, 2022](https://www.voynich.ninja/thread-3640-post-53237.html)) binned `y.q` by line and paragraph position, overlapping part C. A forum analysis by quimqu ([thread 6265](https://www.voynich.ninja/thread-6265.html), November 2026) reports `q` after a word-edge "clash" 82% of the time when the words sit close and 34% when the space is wide, which bears on the [ink-gap test](YQ-GAP-PROTOCOL.md#result). No prior study of the ink at the junction (part B) was found.
 
+### A. Spelling and space: not detected
+
+Run December 1, 2026, 1:32 p.m. with [scripts/justify.py](scripts/justify.py), drafted by a Copilot worker and read in full here before it ran. Planted check, run first: the planted rise was detected in 10 of 10 runs, and shuffled labels in 0 of 10. [Values](data/index/justify.csv).
+
+| Family | Remaining space (pixels) | Least | Middle | Most |
+|---|---|---:|---:|---:|
+| `e`/`ee` (1,462 tokens) | P(long) | 0.459 (0.383–0.531) | 0.472 | 0.489 (0.415–0.558) |
+| `ain`/`aiin` (992 tokens) | P(long) | 0.628 (0.499–0.735) | 0.619 | 0.697 (0.573–0.804) |
+
+Counting remaining space in EVA letters instead (all Currier B lines, 3,092 and 1,843 tokens) gives the same picture: `e`/`ee` 0.420 → 0.496, `ain`/`aiin` 0.578 → 0.655, with overlapping intervals.
+
+**Decision: spelling tracks space not detected.** Long variants are slightly more common where more of the line remains, the direction the hypothesis predicts. The differences (0.03–0.08) are far smaller than the planted effect (0.30 → 0.60) and inside the uncertainty. A small effect cannot be excluded. The data do not show the writer fitting lines by choosing `ee` or `aiin`. Feaster's finding that `aiiin` sits further right than `aiin` concerns the rarer triple form and word order, not this comparison.
+
 ### C. Position within the paragraph and the page: not position-dependent
 
 Run December 1, 2026, 1:26 p.m. with [scripts/junction_position.py](scripts/junction_position.py). Planted check, run first: halving the junction on first lines was detected in 10 of 10 runs. [Values](data/index/junction-position.csv).
