@@ -1,0 +1,6 @@
+category,junctions,y_junctions,R,boot_lo95,boot_hi95
+role: first line,3127,1502,3.2335,2.7528,4.0293
+role: last line,1936,788,3.7950,3.0028,4.9290
+role: middle lines,9938,4776,4.4039,3.8334,5.0706
+half: bottom half,6992,3155,4.1674,3.5090,4.9070
+half: top half,8009,3911,3.9575,3.4323,4.6496

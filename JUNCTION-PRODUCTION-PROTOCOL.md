@@ -25,3 +25,19 @@ Registered December 1, 2026, 1:30 p.m., before any statistic below was computed.
 **Statistic.** R (as in the [junction test](YQ-MECHANISM-PROTOCOL.md)) for junctions on the first line of a paragraph, its last line, and lines in between; and for the top half and bottom half of a page (by line number relative to the page's line count). 1,000-page-bootstrap 95% intervals.
 
 **Decision.** **Position-dependent** if any two categories have non-overlapping intervals. Planted check before real values: halving the junction on one category's lines must be detected in ≥ 9 of 10 runs.
+
+## Results
+
+### C. Position within the paragraph and the page: not position-dependent
+
+Run December 1, 2026, 1:26 p.m. with [scripts/junction_position.py](scripts/junction_position.py). Planted check, run first: halving the junction on first lines was detected in 10 of 10 runs. [Values](data/index/junction-position.csv).
+
+| Lines | Junctions | R | 95% interval |
+|---|---:|---:|---|
+| first line of a paragraph | 3,127 | 3.23 | 2.75–4.03 |
+| middle lines | 9,938 | 4.40 | 3.83–5.07 |
+| last line of a paragraph | 1,936 | 3.80 | 3.00–4.93 |
+| top half of the page | 8,009 | 3.96 | 3.43–4.65 |
+| bottom half of the page | 6,992 | 4.17 | 3.51–4.91 |
+
+All intervals overlap. The rule does not change between a paragraph's first and last lines or between the top and bottom of a page, though first lines lean lower. Within a line, by contrast, it [rises toward the right margin](JUNCTION-ANATOMY-PROTOCOL.md#result). The rule depends on position in the line, not on position in the text.
