@@ -31,8 +31,8 @@ B,leading gallows removed (planted repeat),86,1.0,0.308,"0.6920 [0.6228, 0.7619]
 C,"MS 408 paragraph-final minus inner-line-final, top-1 share",255,718,-0.004,"[-0.0254, 0.0175]"
 C,"MS 408 paragraph-final minus inner-line-final, top-5 share",255,718,0.0011,"[-0.0397, 0.0449]"
 C,"MS 408 paragraph-final minus inner-line-final, entropy bits",255,718,-0.3329,"[-0.6045, -0.0853]"
-C,"Forme of Cury recipe-final minus inner-sentence-final, top-1 share",170,5746,0.3488,"[0.2706, 0.4294]"
-C,"Forme of Cury recipe-final minus inner-sentence-final, top-5 share",170,5746,0.3317,"[0.2235, 0.4294]"
-C,"Forme of Cury recipe-final minus inner-sentence-final, entropy bits",170,5746,-2.2935,"[-2.7900, -1.7865]"
+C,"Forme of Cury recipe-final minus inner-sentence-final, top-1 share",165,870,0.5644,"[0.4848, 0.6485]"
+C,"Forme of Cury recipe-final minus inner-sentence-final, top-5 share",165,870,0.546,"[0.4606, 0.6242]"
+C,"Forme of Cury recipe-final minus inner-sentence-final, entropy bits",165,870,-3.5148,"[-4.0602, -2.9603]"
 C,MS 408 top paragraph-final tokens,"[('daiin', 5), ('cheody', 5), ('chedy', 5), ('dam', 3), ('otaiin', 3)]",,,
-C,Forme of Cury top recipe-final words (179 recipes parsed),"[('forth', 69), ('p', 5), ('no', 4), ('fort', 4), ('gloss', 4)]",,,
+C,Forme of Cury top recipe-final words (179 recipes parsed),"[('forth', 101), ('fort', 5), ('stondyng', 5), ('c', 4), ('onoward', 3)]",,,

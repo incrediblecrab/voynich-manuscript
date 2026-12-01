@@ -196,13 +196,15 @@ def compare(final_by_unit, inner_by_unit, rng, draws=1000):
 def forme_of_cury():
     text = (ROOT / "data/controls/forme-of-cury/pg8102.txt").read_bytes().decode("latin-1").replace("\r", "")
     heading = re.compile(r"^[A-Z][A-Z0-9 \[\]'.,&;:-]*\.\s+[IVXLC]+\.\s*$")
-    recipes, cur = [], None
+    recipes, cur, in_notes = [], None, False
     for line in text.split("\n"):
         if heading.match(line.strip()):
             if cur:
                 recipes.append(" ".join(cur))
-            cur = []
-        elif cur is not None and line.strip() and not line.lstrip().startswith("["):
+            cur, in_notes = [], False
+        elif line.lstrip().startswith("["):
+            in_notes = True  # footnotes run to the next heading, including their continuation lines
+        elif cur is not None and line.strip() and not in_notes:
             cur.append(line.strip())
     if cur:
         recipes.append(" ".join(cur))

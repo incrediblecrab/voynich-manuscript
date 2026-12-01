@@ -31,4 +31,17 @@ Registered December 1, 2026, 12:30 a.m., before any lockbox glyph was scored. Pa
 
 p = 0.001 is the smallest value 1,000 permutations can give. `o` clears the 0.65 bar by a margin of 0.002–0.004, so its confirmation is marginal. Lockbox "pages" are page and panel identifiers (foldouts have several). Single-letter words were excluded from both classes.
 
-**Reading, as fixed in advance.** Word-initial `c`, `d` and `o` look systematically different from their word-medial forms. The model learned this on 139 pages, and it holds on sheets it never saw, in both Currier languages. The ink therefore carries word-position information that EVA does not record. The likeliest cause is ordinary: a sign that starts a word has no incoming joining stroke, and EVA `c` inside a word is often half of the `ch` bench. This does not show that EVA merges distinct letters. Glyph data: Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0). [Results](experiments/lockbox-ink/results.csv).
+**Robustness checks, exploratory, added after review** ([scripts/ink_robustness.py](scripts/ink_robustness.py), [values](experiments/lockbox-ink/robustness.csv)). A word-initial letter has a free left edge that the machine segmenter never has to cut, and most masks are unchecked machine work. Two checks address that:
+
+| Currier | Letter | Lockbox AUC, right half of crop only | Person-checked letters (initial / medial) | AUC on person-checked letters |
+|---|---|---:|---:|---:|
+| A | `c` | 0.709 | 22 / 15 | 0.791 |
+| A | `d` | 0.733 | 13 / 16 | 0.914 |
+| A | `o` | 0.596 | 12 / 69 | 0.540 |
+| B | `c` | 0.722 | 41 / 49 | 0.822 |
+| B | `d` | 0.778 | 16 / 103 | 0.794 |
+| B | `o` | 0.617 | 101 / 127 | 0.600 |
+
+`c` and `d` survive both checks, though the person-checked samples are small. `o` does not: its narrow lockbox pass is not robust.
+
+**Reading, as fixed in advance, narrowed by the checks.** Word-initial `c` and `d` look systematically different from their word-medial forms; `o` is not established. The model learned this on 139 pages, and for `c` and `d` it holds on sheets it never saw, in both Currier languages. The ink therefore carries word-position information that EVA does not record. The likeliest cause is ordinary: a sign that starts a word has no incoming joining stroke, and EVA `c` inside a word is often half of the `ch` bench. This does not show that EVA merges distinct letters. Glyph data: Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0). [Results](experiments/lockbox-ink/results.csv).
