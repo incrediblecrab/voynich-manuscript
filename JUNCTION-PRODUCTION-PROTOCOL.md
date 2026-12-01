@@ -43,6 +43,19 @@ Counting remaining space in EVA letters instead (all Currier B lines, 3,092 and 
 
 **Decision: spelling tracks space not detected.** Long variants are slightly more common where more of the line remains, the direction the hypothesis predicts. The differences (0.03–0.08) are far smaller than the planted effect (0.30 → 0.60) and inside the uncertainty. A small effect cannot be excluded. The data do not show the writer fitting lines by choosing `ee` or `aiin`. Feaster's finding that `aiiin` sits further right than `aiin` concerns the rarer triple form and word order, not this comparison.
 
+### B. Ink at the junction: below the registered bar
+
+Run December 1, 2026, 1:35 p.m. with [scripts/junction_ink.py](scripts/junction_ink.py), drafted by a Copilot worker and read in full here before it ran. Calibration passed (`a` vs `o`: 0.945 in B, 0.967 in A). The glyph map's "next word" can fall across a drawing interruption; that small contamination is not removed. [Values](experiments/junction-ink/results.csv) · [mean shapes](experiments/junction-ink/mean_shapes/).
+
+| Test | Currier | Positive / negative | AUC | Largest of 200 permuted | p |
+|---|---|---:|---:|---:|---:|
+| word-final `y` before a `q`-word | B | 1,936 / 3,560 | **0.552** | 0.535 | 0.005 |
+| word-initial `q` after a `-y` word | B | 1,936 / 598 | 0.499 | 0.571 | 0.86 |
+| word-final `y` before a `q`-word | A | 177 / 1,120 | 0.479 | 0.565 | 0.74 |
+| word-initial `q` after a `-y` word | A | 177 / 187 | 0.548 | 0.601 | 0.18 |
+
+**Decision: not visible by the registered rule** (AUC ≥ 0.60 needed). In Currier B, a `y` that ends a word before a `q`-word differs slightly but reliably in shape from other word-final `y`: AUC 0.55, above every permuted value. The `q` that follows looks like any other `q`. A small difference in how `y` is finished before `q` fits a pen movement anticipating the next word. It is too weak to call the pair a ligature.
+
 ### C. Position within the paragraph and the page: not position-dependent
 
 Run December 1, 2026, 1:26 p.m. with [scripts/junction_position.py](scripts/junction_position.py). Planted check, run first: halving the junction on first lines was detected in 10 of 10 runs. [Values](data/index/junction-position.csv).
