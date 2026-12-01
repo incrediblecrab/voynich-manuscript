@@ -1,0 +1,4 @@
+filename,bytes,sha256,source_url
+caesar.de_bello_gallico.part.1.tess,64010,18a55ce454c3990efc0d103c5cca3c93dab00b496a5a4a0078a0b37955b3183d,https://github.com/lrozanova/voynich-units/blob/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/latin/caesar.de_bello_gallico.part.1.tess
+caesar.de_bello_gallico.part.2.tess,33443,1ab5b11185703aea048177f5af1b4e1d88109ca8c5d54b2d8e24470f0768a2fd,https://github.com/lrozanova/voynich-units/blob/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/latin/caesar.de_bello_gallico.part.2.tess
+caesar.de_bello_gallico.part.3.tess,29322,9c5ec2ec362e958e3db2a6fe33775ed99002e6d31dbe7bc95387cf2862936720,https://github.com/lrozanova/voynich-units/blob/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/latin/caesar.de_bello_gallico.part.3.tess

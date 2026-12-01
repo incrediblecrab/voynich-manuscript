@@ -1,0 +1,1597 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Voynich word atlas</title><style>
+:root { color-scheme: light; --ink: #26382f; --muted: #59675e; --paper: #f5f2e9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { max-width: 1440px; margin: auto; padding: 32px clamp(18px, 4vw, 60px) 60px; }
+a { color: #24594f; text-underline-offset: .2em; }
+a:hover { color: #933f20; }
+a:focus-visible { outline: 3px solid #b57530; outline-offset: 4px; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.15; }
+h1 { font-size: clamp(2.3rem, 5vw, 4.3rem); margin: .3em 0; }
+h2 { font-size: 2rem; margin-top: 1.6em; }
+h3 { font-size: 1.6rem; margin: .3em 0; }
+p { max-width: 78ch; }
+.eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .76rem; color: var(--muted); }
+.lede { font: 1.2rem/1.6 Georgia, serif; max-width: 65ch; }
+.muted, small { color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 24px 50px; padding: 24px 0;
+         margin: 28px 0; border-block: 1px solid #c8cebf; }
+.stats strong { display: block; font: 2rem/1.2 Georgia, serif; }
+.stats span { font-size: .86rem; color: var(--muted); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
+.card { background: #fffcf5; border: 1px solid #d2d5c7; border-radius: 5px; overflow: hidden; }
+.card img { width: 100%; height: 310px; object-fit: contain; display: block;
+            background: #e7e3d7; padding: 14px; }
+.card-body { padding: 20px; }
+.card nav { margin-bottom: 0; gap: 10px 18px; font-size: .9rem; }
+.badge { display: inline-block; border-radius: 3px; padding: 2px 8px;
+         background: #e4ebdc; font-size: .8rem; }
+.empty { padding: 24px; border: 1px solid #c8cebf; }
+details { margin-top: 24px; border-top: 1px solid #c8cebf; padding-top: 16px; }
+summary { cursor: pointer; font-weight: 600; }
+.table-scroll { overflow-x: auto; margin-top: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; text-align: left; }
+th, td { padding: 10px 14px 10px 0; border-bottom: 1px solid #d8dccf; vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.workspace { display: grid; grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+             align-items: start; gap: 28px; margin-top: 24px; }
+.plate { background: #e7e3d7; padding: 12px; border: 1px solid #c8cebf; }
+.plate object { display: block; width: 100%; height: auto; }
+.plate p { margin: 10px 4px 0; font-size: .85rem; }
+.reading h2 { margin: 0 0 16px; }
+.word-list { list-style: none; padding: 0; margin: 0; }
+.word-list li { border-bottom: 1px solid #d8dccf; scroll-margin-top: 24px; }
+.word-list a { display: flex; gap: 16px; padding: 8px; text-decoration: none; overflow-wrap: anywhere; }
+.word-list .number { min-width: 3em; color: var(--muted); font: .78rem/1.9 monospace; }
+.word-list li:target { background: #f6d98c; outline: 2px solid #ad7030; }
+.omissions { font-size: .85rem; }
+.omissions li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.sources { margin-top: 48px; padding-top: 12px; border-top: 1px solid #c8cebf; font-size: .9rem; }
+code { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .workspace { grid-template-columns: 1fr; }
+  main { padding-top: 20px; }
+  .stats { gap: 20px; }
+}
+</style></head>
+<body><main>
+<div class="eyebrow">Yale Beinecke Library / MS 408</div>
+<h1>The Voynich word atlas</h1>
+<p class="lede">Explore public viewer word boxes on Yale's manuscript photographs.
+A carefully limited overlay, with the original labels kept intact and every omission accounted for.</p>
+<nav><a href="#panels">Browse panels</a><a href="#coverage">Coverage ledger</a>
+<a href="coverage.csv">Coverage CSV</a><a href="words.csv.gz">All word records (CSV.gz)</a></nav>
+<div class="stats"><div><strong>167 / 227</strong><span>panels available</span></div>
+<div><strong>24,138 / 37,464</strong><span>runtime boxes shown</span></div>
+<div><strong>4</strong><span>panels without local box sources</span></div></div>
+<p class="muted">A missing source is not evidence that a panel has no writing.
+Rejected registrations and unsupported boxes remain in the downloads, without native coordinates.</p>
+<h2 id="panels">Browse the manuscript</h2><div class="gallery">
+<article class="card"><a href="pages/f1r.html" aria-label="Browse panel f1r">
+<img src="images/1006076.jpg" alt="Yale photograph, folio 1r"
+     width="2972" height="3766" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f1r</div>
+<h3><a href="pages/f1r.html">Folio 1r</a></h3>
+<span class="badge">210 / 210 boxes shown</span>
+<nav><a href="pages/f1r.html">Browse atlas</a><a href="pages/f1r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006076">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f1v.html" aria-label="Browse panel f1v">
+<img src="images/1006077.jpg" alt="Yale photograph, folio 1v"
+     width="2804" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f1v</div>
+<h3><a href="pages/f1v.html">Folio 1v</a></h3>
+<span class="badge">89 / 90 boxes shown</span>
+<nav><a href="pages/f1v.html">Browse atlas</a><a href="pages/f1v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006077">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f2r.html" aria-label="Browse panel f2r">
+<img src="images/1006078.jpg" alt="Yale photograph, folio 2r"
+     width="2691" height="3770" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f2r</div>
+<h3><a href="pages/f2r.html">Folio 2r</a></h3>
+<span class="badge">99 / 99 boxes shown</span>
+<nav><a href="pages/f2r.html">Browse atlas</a><a href="pages/f2r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006078">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f2v.html" aria-label="Browse panel f2v">
+<img src="images/1006079.jpg" alt="Yale photograph, folio 2v"
+     width="2771" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f2v</div>
+<h3><a href="pages/f2v.html">Folio 2v</a></h3>
+<span class="badge">61 / 61 boxes shown</span>
+<nav><a href="pages/f2v.html">Browse atlas</a><a href="pages/f2v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006079">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f3r.html" aria-label="Browse panel f3r">
+<img src="images/1006080.jpg" alt="Yale photograph, folio 3r"
+     width="2691" height="3770" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f3r</div>
+<h3><a href="pages/f3r.html">Folio 3r</a></h3>
+<span class="badge">115 / 115 boxes shown</span>
+<nav><a href="pages/f3r.html">Browse atlas</a><a href="pages/f3r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006080">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f3v.html" aria-label="Browse panel f3v">
+<img src="images/1006081.jpg" alt="Yale photograph, folio 3v"
+     width="2762" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f3v</div>
+<h3><a href="pages/f3v.html">Folio 3v</a></h3>
+<span class="badge">83 / 83 boxes shown</span>
+<nav><a href="pages/f3v.html">Browse atlas</a><a href="pages/f3v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006081">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f4r.html" aria-label="Browse panel f4r">
+<img src="images/1006082.jpg" alt="Yale photograph, folio 4r"
+     width="2682" height="3740" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f4r</div>
+<h3><a href="pages/f4r.html">Folio 4r</a></h3>
+<span class="badge">64 / 64 boxes shown</span>
+<nav><a href="pages/f4r.html">Browse atlas</a><a href="pages/f4r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006082">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f4v.html" aria-label="Browse panel f4v">
+<img src="images/1006083.jpg" alt="Yale photograph, folio 4v"
+     width="2768" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f4v</div>
+<h3><a href="pages/f4v.html">Folio 4v</a></h3>
+<span class="badge">83 / 83 boxes shown</span>
+<nav><a href="pages/f4v.html">Browse atlas</a><a href="pages/f4v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006083">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f5r.html" aria-label="Browse panel f5r">
+<img src="images/1006084.jpg" alt="Yale photograph, folio 5r"
+     width="2636" height="3723" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f5r</div>
+<h3><a href="pages/f5r.html">Folio 5r</a></h3>
+<span class="badge">55 / 56 boxes shown</span>
+<nav><a href="pages/f5r.html">Browse atlas</a><a href="pages/f5r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006084">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f5v.html" aria-label="Browse panel f5v">
+<img src="images/1006085.jpg" alt="Yale photograph, folio 5v"
+     width="2759" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f5v</div>
+<h3><a href="pages/f5v.html">Folio 5v</a></h3>
+<span class="badge">45 / 45 boxes shown</span>
+<nav><a href="pages/f5v.html">Browse atlas</a><a href="pages/f5v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006085">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f6r.html" aria-label="Browse panel f6r">
+<img src="images/1006086.jpg" alt="Yale photograph, folio 6r"
+     width="2662" height="3727" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f6r</div>
+<h3><a href="pages/f6r.html">Folio 6r</a></h3>
+<span class="badge">85 / 85 boxes shown</span>
+<nav><a href="pages/f6r.html">Browse atlas</a><a href="pages/f6r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006086">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f6v.html" aria-label="Browse panel f6v">
+<img src="images/1006087.jpg" alt="Yale photograph, folio 6v"
+     width="2753" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f6v</div>
+<h3><a href="pages/f6v.html">Folio 6v</a></h3>
+<span class="badge">115 / 115 boxes shown</span>
+<nav><a href="pages/f6v.html">Browse atlas</a><a href="pages/f6v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006087">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f7r.html" aria-label="Browse panel f7r">
+<img src="images/1006088.jpg" alt="Yale photograph, folio 7r"
+     width="2656" height="3721" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f7r</div>
+<h3><a href="pages/f7r.html">Folio 7r</a></h3>
+<span class="badge">62 / 62 boxes shown</span>
+<nav><a href="pages/f7r.html">Browse atlas</a><a href="pages/f7r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006088">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f7v.html" aria-label="Browse panel f7v">
+<img src="images/1006089.jpg" alt="Yale photograph, folio 7v"
+     width="2806" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f7v</div>
+<h3><a href="pages/f7v.html">Folio 7v</a></h3>
+<span class="badge">73 / 73 boxes shown</span>
+<nav><a href="pages/f7v.html">Browse atlas</a><a href="pages/f7v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006089">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f8r.html" aria-label="Browse panel f8r">
+<img src="images/1006090.jpg" alt="Yale photograph, folio 8r"
+     width="2660" height="3719" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f8r</div>
+<h3><a href="pages/f8r.html">Folio 8r</a></h3>
+<span class="badge">146 / 146 boxes shown</span>
+<nav><a href="pages/f8r.html">Browse atlas</a><a href="pages/f8r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006090">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f8v.html" aria-label="Browse panel f8v">
+<img src="images/1006091.jpg" alt="Yale photograph, folio 8v"
+     width="2791" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f8v</div>
+<h3><a href="pages/f8v.html">Folio 8v</a></h3>
+<span class="badge">119 / 119 boxes shown</span>
+<nav><a href="pages/f8v.html">Browse atlas</a><a href="pages/f8v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006091">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f9r.html" aria-label="Browse panel f9r">
+<img src="images/1006092.jpg" alt="Yale photograph, folio 9r"
+     width="2691" height="3737" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f9r</div>
+<h3><a href="pages/f9r.html">Folio 9r</a></h3>
+<span class="badge">84 / 84 boxes shown</span>
+<nav><a href="pages/f9r.html">Browse atlas</a><a href="pages/f9r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006092">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f9v.html" aria-label="Browse panel f9v">
+<img src="images/1006093.jpg" alt="Yale photograph, folio 9v"
+     width="2812" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f9v</div>
+<h3><a href="pages/f9v.html">Folio 9v</a></h3>
+<span class="badge">84 / 84 boxes shown</span>
+<nav><a href="pages/f9v.html">Browse atlas</a><a href="pages/f9v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006093">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f10r.html" aria-label="Browse panel f10r">
+<img src="images/1006094.jpg" alt="Yale photograph, folio 10r"
+     width="2691" height="3739" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f10r</div>
+<h3><a href="pages/f10r.html">Folio 10r</a></h3>
+<span class="badge">92 / 92 boxes shown</span>
+<nav><a href="pages/f10r.html">Browse atlas</a><a href="pages/f10r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006094">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f10v.html" aria-label="Browse panel f10v">
+<img src="images/1006095.jpg" alt="Yale photograph, folio 10v"
+     width="2839" height="3797" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f10v</div>
+<h3><a href="pages/f10v.html">Folio 10v</a></h3>
+<span class="badge">53 / 53 boxes shown</span>
+<nav><a href="pages/f10v.html">Browse atlas</a><a href="pages/f10v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006095">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f11r.html" aria-label="Browse panel f11r">
+<img src="images/1006096.jpg" alt="Yale photograph, folio 11r"
+     width="2672" height="3744" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f11r</div>
+<h3><a href="pages/f11r.html">Folio 11r</a></h3>
+<span class="badge">57 / 57 boxes shown</span>
+<nav><a href="pages/f11r.html">Browse atlas</a><a href="pages/f11r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006096">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f11v.html" aria-label="Browse panel f11v">
+<img src="images/1006097.jpg" alt="Yale photograph, folio 11v"
+     width="2825" height="3775" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f11v</div>
+<h3><a href="pages/f11v.html">Folio 11v</a></h3>
+<span class="badge">48 / 48 boxes shown</span>
+<nav><a href="pages/f11v.html">Browse atlas</a><a href="pages/f11v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006097">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f13r.html" aria-label="Browse panel f13r">
+<img src="images/1006098.jpg" alt="Yale photograph, folio 13r"
+     width="2601" height="3723" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f13r</div>
+<h3><a href="pages/f13r.html">Folio 13r</a></h3>
+<span class="badge">78 / 78 boxes shown</span>
+<nav><a href="pages/f13r.html">Browse atlas</a><a href="pages/f13r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006098">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f13v.html" aria-label="Browse panel f13v">
+<img src="images/1006099.jpg" alt="Yale photograph, folio 13v"
+     width="2812" height="3770" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f13v</div>
+<h3><a href="pages/f13v.html">Folio 13v</a></h3>
+<span class="badge">67 / 67 boxes shown</span>
+<nav><a href="pages/f13v.html">Browse atlas</a><a href="pages/f13v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006099">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f14r.html" aria-label="Browse panel f14r">
+<img src="images/1006100.jpg" alt="Yale photograph, folio 14r"
+     width="2662" height="3739" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f14r</div>
+<h3><a href="pages/f14r.html">Folio 14r</a></h3>
+<span class="badge">77 / 77 boxes shown</span>
+<nav><a href="pages/f14r.html">Browse atlas</a><a href="pages/f14r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006100">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f14v.html" aria-label="Browse panel f14v">
+<img src="images/1006101.jpg" alt="Yale photograph, folio 14v"
+     width="2812" height="3772" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f14v</div>
+<h3><a href="pages/f14v.html">Folio 14v</a></h3>
+<span class="badge">68 / 68 boxes shown</span>
+<nav><a href="pages/f14v.html">Browse atlas</a><a href="pages/f14v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006101">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f15r.html" aria-label="Browse panel f15r">
+<img src="images/1006102.jpg" alt="Yale photograph, folio 15r"
+     width="2648" height="3729" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f15r</div>
+<h3><a href="pages/f15r.html">Folio 15r</a></h3>
+<span class="badge">92 / 92 boxes shown</span>
+<nav><a href="pages/f15r.html">Browse atlas</a><a href="pages/f15r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006102">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f15v.html" aria-label="Browse panel f15v">
+<img src="images/1006103.jpg" alt="Yale photograph, folio 15v"
+     width="2835" height="3776" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f15v</div>
+<h3><a href="pages/f15v.html">Folio 15v</a></h3>
+<span class="badge">71 / 71 boxes shown</span>
+<nav><a href="pages/f15v.html">Browse atlas</a><a href="pages/f15v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006103">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f16r.html" aria-label="Browse panel f16r">
+<img src="images/1006104.jpg" alt="Yale photograph, folio 16r"
+     width="2658" height="3758" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f16r</div>
+<h3><a href="pages/f16r.html">Folio 16r</a></h3>
+<span class="badge">77 / 77 boxes shown</span>
+<nav><a href="pages/f16r.html">Browse atlas</a><a href="pages/f16r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006104">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f16v.html" aria-label="Browse panel f16v">
+<img src="images/1006105.jpg" alt="Yale photograph, folio 16v"
+     width="2840" height="3793" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f16v</div>
+<h3><a href="pages/f16v.html">Folio 16v</a></h3>
+<span class="badge">73 / 73 boxes shown</span>
+<nav><a href="pages/f16v.html">Browse atlas</a><a href="pages/f16v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006105">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f17r.html" aria-label="Browse panel f17r">
+<img src="images/1006106.jpg" alt="Yale photograph, folio 17r"
+     width="2649" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f17r</div>
+<h3><a href="pages/f17r.html">Folio 17r</a></h3>
+<span class="badge">75 / 75 boxes shown</span>
+<nav><a href="pages/f17r.html">Browse atlas</a><a href="pages/f17r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006106">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f17v.html" aria-label="Browse panel f17v">
+<img src="images/1006107.jpg" alt="Yale photograph, folio 17v"
+     width="2843" height="3775" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f17v</div>
+<h3><a href="pages/f17v.html">Folio 17v</a></h3>
+<span class="badge">134 / 134 boxes shown</span>
+<nav><a href="pages/f17v.html">Browse atlas</a><a href="pages/f17v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006107">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f18r.html" aria-label="Browse panel f18r">
+<img src="images/1006108.jpg" alt="Yale photograph, folio 18r"
+     width="2649" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f18r</div>
+<h3><a href="pages/f18r.html">Folio 18r</a></h3>
+<span class="badge">83 / 83 boxes shown</span>
+<nav><a href="pages/f18r.html">Browse atlas</a><a href="pages/f18r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006108">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f18v.html" aria-label="Browse panel f18v">
+<img src="images/1006109.jpg" alt="Yale photograph, folio 18v"
+     width="2846" height="3781" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f18v</div>
+<h3><a href="pages/f18v.html">Folio 18v</a></h3>
+<span class="badge">71 / 71 boxes shown</span>
+<nav><a href="pages/f18v.html">Browse atlas</a><a href="pages/f18v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006109">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f19r.html" aria-label="Browse panel f19r">
+<img src="images/1006110.jpg" alt="Yale photograph, folio 19r"
+     width="2649" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f19r</div>
+<h3><a href="pages/f19r.html">Folio 19r</a></h3>
+<span class="badge">76 / 76 boxes shown</span>
+<nav><a href="pages/f19r.html">Browse atlas</a><a href="pages/f19r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006110">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f19v.html" aria-label="Browse panel f19v">
+<img src="images/1006111.jpg" alt="Yale photograph, folio 19v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f19v</div>
+<h3><a href="pages/f19v.html">Folio 19v</a></h3>
+<span class="badge">77 / 77 boxes shown</span>
+<nav><a href="pages/f19v.html">Browse atlas</a><a href="pages/f19v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006111">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f20r.html" aria-label="Browse panel f20r">
+<img src="images/1006112.jpg" alt="Yale photograph, folio 20r"
+     width="2649" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f20r</div>
+<h3><a href="pages/f20r.html">Folio 20r</a></h3>
+<span class="badge">85 / 85 boxes shown</span>
+<nav><a href="pages/f20r.html">Browse atlas</a><a href="pages/f20r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006112">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f20v.html" aria-label="Browse panel f20v">
+<img src="images/1006113.jpg" alt="Yale photograph, folio 20v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f20v</div>
+<h3><a href="pages/f20v.html">Folio 20v</a></h3>
+<span class="badge">89 / 89 boxes shown</span>
+<nav><a href="pages/f20v.html">Browse atlas</a><a href="pages/f20v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006113">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f21r.html" aria-label="Browse panel f21r">
+<img src="images/1006114.jpg" alt="Yale photograph, folio 21r"
+     width="2649" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f21r</div>
+<h3><a href="pages/f21r.html">Folio 21r</a></h3>
+<span class="badge">95 / 95 boxes shown</span>
+<nav><a href="pages/f21r.html">Browse atlas</a><a href="pages/f21r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006114">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f21v.html" aria-label="Browse panel f21v">
+<img src="images/1006115.jpg" alt="Yale photograph, folio 21v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f21v</div>
+<h3><a href="pages/f21v.html">Folio 21v</a></h3>
+<span class="badge">56 / 56 boxes shown</span>
+<nav><a href="pages/f21v.html">Browse atlas</a><a href="pages/f21v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006115">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f22r.html" aria-label="Browse panel f22r">
+<img src="images/1006116.jpg" alt="Yale photograph, folio 22r"
+     width="2649" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f22r</div>
+<h3><a href="pages/f22r.html">Folio 22r</a></h3>
+<span class="badge">105 / 106 boxes shown</span>
+<nav><a href="pages/f22r.html">Browse atlas</a><a href="pages/f22r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006116">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f22v.html" aria-label="Browse panel f22v">
+<img src="images/1006117.jpg" alt="Yale photograph, folio 22v"
+     width="2849" height="3795" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f22v</div>
+<h3><a href="pages/f22v.html">Folio 22v</a></h3>
+<span class="badge">75 / 75 boxes shown</span>
+<nav><a href="pages/f22v.html">Browse atlas</a><a href="pages/f22v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006117">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f23r.html" aria-label="Browse panel f23r">
+<img src="images/1006118.jpg" alt="Yale photograph, folio 23r"
+     width="2650" height="3705" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f23r</div>
+<h3><a href="pages/f23r.html">Folio 23r</a></h3>
+<span class="badge">106 / 106 boxes shown</span>
+<nav><a href="pages/f23r.html">Browse atlas</a><a href="pages/f23r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006118">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f23v.html" aria-label="Browse panel f23v">
+<img src="images/1006119.jpg" alt="Yale photograph, folio 23v"
+     width="2849" height="3780" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f23v</div>
+<h3><a href="pages/f23v.html">Folio 23v</a></h3>
+<span class="badge">89 / 89 boxes shown</span>
+<nav><a href="pages/f23v.html">Browse atlas</a><a href="pages/f23v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006119">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f24r.html" aria-label="Browse panel f24r">
+<img src="images/1006120.jpg" alt="Yale photograph, folio 24r"
+     width="2688" height="3719" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f24r</div>
+<h3><a href="pages/f24r.html">Folio 24r</a></h3>
+<span class="badge">107 / 107 boxes shown</span>
+<nav><a href="pages/f24r.html">Browse atlas</a><a href="pages/f24r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006120">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f24v.html" aria-label="Browse panel f24v">
+<img src="images/1006121.jpg" alt="Yale photograph, folio 24v"
+     width="2864" height="3771" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f24v</div>
+<h3><a href="pages/f24v.html">Folio 24v</a></h3>
+<span class="badge">80 / 80 boxes shown</span>
+<nav><a href="pages/f24v.html">Browse atlas</a><a href="pages/f24v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006121">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f25r.html" aria-label="Browse panel f25r">
+<img src="images/1006122.jpg" alt="Yale photograph, folio 25r"
+     width="2709" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f25r</div>
+<h3><a href="pages/f25r.html">Folio 25r</a></h3>
+<span class="badge">48 / 48 boxes shown</span>
+<nav><a href="pages/f25r.html">Browse atlas</a><a href="pages/f25r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006122">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f25v.html" aria-label="Browse panel f25v">
+<img src="images/1006123.jpg" alt="Yale photograph, folio 25v"
+     width="2863" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f25v</div>
+<h3><a href="pages/f25v.html">Folio 25v</a></h3>
+<span class="badge">57 / 57 boxes shown</span>
+<nav><a href="pages/f25v.html">Browse atlas</a><a href="pages/f25v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006123">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f26r.html" aria-label="Browse panel f26r">
+<img src="images/1006124.jpg" alt="Yale photograph, folio 26r"
+     width="2727" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f26r</div>
+<h3><a href="pages/f26r.html">Folio 26r</a></h3>
+<span class="badge">86 / 86 boxes shown</span>
+<nav><a href="pages/f26r.html">Browse atlas</a><a href="pages/f26r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006124">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f26v.html" aria-label="Browse panel f26v">
+<img src="images/1006125.jpg" alt="Yale photograph, folio 26v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f26v</div>
+<h3><a href="pages/f26v.html">Folio 26v</a></h3>
+<span class="badge">90 / 90 boxes shown</span>
+<nav><a href="pages/f26v.html">Browse atlas</a><a href="pages/f26v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006125">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f27r.html" aria-label="Browse panel f27r">
+<img src="images/1006126.jpg" alt="Yale photograph, folio 27r"
+     width="2708" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f27r</div>
+<h3><a href="pages/f27r.html">Folio 27r</a></h3>
+<span class="badge">91 / 91 boxes shown</span>
+<nav><a href="pages/f27r.html">Browse atlas</a><a href="pages/f27r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006126">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f27v.html" aria-label="Browse panel f27v">
+<img src="images/1006127.jpg" alt="Yale photograph, folio 27v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f27v</div>
+<h3><a href="pages/f27v.html">Folio 27v</a></h3>
+<span class="badge">58 / 58 boxes shown</span>
+<nav><a href="pages/f27v.html">Browse atlas</a><a href="pages/f27v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006127">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f28r.html" aria-label="Browse panel f28r">
+<img src="images/1006128.jpg" alt="Yale photograph, folio 28r"
+     width="2727" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f28r</div>
+<h3><a href="pages/f28r.html">Folio 28r</a></h3>
+<span class="badge">67 / 67 boxes shown</span>
+<nav><a href="pages/f28r.html">Browse atlas</a><a href="pages/f28r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006128">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f28v.html" aria-label="Browse panel f28v">
+<img src="images/1006129.jpg" alt="Yale photograph, folio 28v"
+     width="2885" height="3780" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f28v</div>
+<h3><a href="pages/f28v.html">Folio 28v</a></h3>
+<span class="badge">68 / 68 boxes shown</span>
+<nav><a href="pages/f28v.html">Browse atlas</a><a href="pages/f28v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006129">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f29r.html" aria-label="Browse panel f29r">
+<img src="images/1006130.jpg" alt="Yale photograph, folio 29r"
+     width="2718" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f29r</div>
+<h3><a href="pages/f29r.html">Folio 29r</a></h3>
+<span class="badge">65 / 65 boxes shown</span>
+<nav><a href="pages/f29r.html">Browse atlas</a><a href="pages/f29r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006130">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f29v.html" aria-label="Browse panel f29v">
+<img src="images/1006131.jpg" alt="Yale photograph, folio 29v"
+     width="2876" height="3777" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f29v</div>
+<h3><a href="pages/f29v.html">Folio 29v</a></h3>
+<span class="badge">94 / 95 boxes shown</span>
+<nav><a href="pages/f29v.html">Browse atlas</a><a href="pages/f29v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006131">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f30r.html" aria-label="Browse panel f30r">
+<img src="images/1006132.jpg" alt="Yale photograph, folio 30r"
+     width="2742" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f30r</div>
+<h3><a href="pages/f30r.html">Folio 30r</a></h3>
+<span class="badge">95 / 95 boxes shown</span>
+<nav><a href="pages/f30r.html">Browse atlas</a><a href="pages/f30r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006132">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f30v.html" aria-label="Browse panel f30v">
+<img src="images/1006133.jpg" alt="Yale photograph, folio 30v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f30v</div>
+<h3><a href="pages/f30v.html">Folio 30v</a></h3>
+<span class="badge">63 / 63 boxes shown</span>
+<nav><a href="pages/f30v.html">Browse atlas</a><a href="pages/f30v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006133">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f31v.html" aria-label="Browse panel f31v">
+<img src="images/1006135.jpg" alt="Yale photograph, folio 31v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f31v</div>
+<h3><a href="pages/f31v.html">Folio 31v</a></h3>
+<span class="badge">108 / 108 boxes shown</span>
+<nav><a href="pages/f31v.html">Browse atlas</a><a href="pages/f31v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006135">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f32r.html" aria-label="Browse panel f32r">
+<img src="images/1006136.jpg" alt="Yale photograph, folio 32r"
+     width="2734" height="3731" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f32r</div>
+<h3><a href="pages/f32r.html">Folio 32r</a></h3>
+<span class="badge">77 / 77 boxes shown</span>
+<nav><a href="pages/f32r.html">Browse atlas</a><a href="pages/f32r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006136">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f32v.html" aria-label="Browse panel f32v">
+<img src="images/1006137.jpg" alt="Yale photograph, folio 32v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f32v</div>
+<h3><a href="pages/f32v.html">Folio 32v</a></h3>
+<span class="badge">79 / 85 boxes shown</span>
+<nav><a href="pages/f32v.html">Browse atlas</a><a href="pages/f32v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006137">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f33r.html" aria-label="Browse panel f33r">
+<img src="images/1006138.jpg" alt="Yale photograph, folio 33r"
+     width="2766" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f33r</div>
+<h3><a href="pages/f33r.html">Folio 33r</a></h3>
+<span class="badge">71 / 72 boxes shown</span>
+<nav><a href="pages/f33r.html">Browse atlas</a><a href="pages/f33r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006138">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f33v.html" aria-label="Browse panel f33v">
+<img src="images/1006139.jpg" alt="Yale photograph, folio 33v"
+     width="2871" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f33v</div>
+<h3><a href="pages/f33v.html">Folio 33v</a></h3>
+<span class="badge">98 / 109 boxes shown</span>
+<nav><a href="pages/f33v.html">Browse atlas</a><a href="pages/f33v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006139">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f34r.html" aria-label="Browse panel f34r">
+<img src="images/1006140.jpg" alt="Yale photograph, folio 34r"
+     width="2777" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f34r</div>
+<h3><a href="pages/f34r.html">Folio 34r</a></h3>
+<span class="badge">144 / 144 boxes shown</span>
+<nav><a href="pages/f34r.html">Browse atlas</a><a href="pages/f34r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006140">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f34v.html" aria-label="Browse panel f34v">
+<img src="images/1006141.jpg" alt="Yale photograph, folio 34v"
+     width="2881" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f34v</div>
+<h3><a href="pages/f34v.html">Folio 34v</a></h3>
+<span class="badge">115 / 115 boxes shown</span>
+<nav><a href="pages/f34v.html">Browse atlas</a><a href="pages/f34v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006141">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f35r.html" aria-label="Browse panel f35r">
+<img src="images/1006142.jpg" alt="Yale photograph, folio 35r"
+     width="2793" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f35r</div>
+<h3><a href="pages/f35r.html">Folio 35r</a></h3>
+<span class="badge">91 / 92 boxes shown</span>
+<nav><a href="pages/f35r.html">Browse atlas</a><a href="pages/f35r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006142">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f35v.html" aria-label="Browse panel f35v">
+<img src="images/1006143.jpg" alt="Yale photograph, folio 35v"
+     width="2853" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f35v</div>
+<h3><a href="pages/f35v.html">Folio 35v</a></h3>
+<span class="badge">87 / 87 boxes shown</span>
+<nav><a href="pages/f35v.html">Browse atlas</a><a href="pages/f35v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006143">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f36r.html" aria-label="Browse panel f36r">
+<img src="images/1006144.jpg" alt="Yale photograph, folio 36r"
+     width="2793" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f36r</div>
+<h3><a href="pages/f36r.html">Folio 36r</a></h3>
+<span class="badge">61 / 62 boxes shown</span>
+<nav><a href="pages/f36r.html">Browse atlas</a><a href="pages/f36r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006144">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f36v.html" aria-label="Browse panel f36v">
+<img src="images/1006145.jpg" alt="Yale photograph, folio 36v"
+     width="2849" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f36v</div>
+<h3><a href="pages/f36v.html">Folio 36v</a></h3>
+<span class="badge">71 / 71 boxes shown</span>
+<nav><a href="pages/f36v.html">Browse atlas</a><a href="pages/f36v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006145">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f37r.html" aria-label="Browse panel f37r">
+<img src="images/1006146.jpg" alt="Yale photograph, folio 37r"
+     width="2793" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f37r</div>
+<h3><a href="pages/f37r.html">Folio 37r</a></h3>
+<span class="badge">77 / 77 boxes shown</span>
+<nav><a href="pages/f37r.html">Browse atlas</a><a href="pages/f37r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006146">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f37v.html" aria-label="Browse panel f37v">
+<img src="images/1006147.jpg" alt="Yale photograph, folio 37v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f37v</div>
+<h3><a href="pages/f37v.html">Folio 37v</a></h3>
+<span class="badge">88 / 88 boxes shown</span>
+<nav><a href="pages/f37v.html">Browse atlas</a><a href="pages/f37v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006147">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f38v.html" aria-label="Browse panel f38v">
+<img src="images/1006149.jpg" alt="Yale photograph, folio 38v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f38v</div>
+<h3><a href="pages/f38v.html">Folio 38v</a></h3>
+<span class="badge">65 / 65 boxes shown</span>
+<nav><a href="pages/f38v.html">Browse atlas</a><a href="pages/f38v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006149">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f39v.html" aria-label="Browse panel f39v">
+<img src="images/1006151.jpg" alt="Yale photograph, folio 39v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f39v</div>
+<h3><a href="pages/f39v.html">Folio 39v</a></h3>
+<span class="badge">135 / 142 boxes shown</span>
+<nav><a href="pages/f39v.html">Browse atlas</a><a href="pages/f39v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006151">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f40v.html" aria-label="Browse panel f40v">
+<img src="images/1006153.jpg" alt="Yale photograph, folio 40v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f40v</div>
+<h3><a href="pages/f40v.html">Folio 40v</a></h3>
+<span class="badge">106 / 106 boxes shown</span>
+<nav><a href="pages/f40v.html">Browse atlas</a><a href="pages/f40v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006153">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f41r.html" aria-label="Browse panel f41r">
+<img src="images/1006154.jpg" alt="Yale photograph, folio 41r"
+     width="2840" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f41r</div>
+<h3><a href="pages/f41r.html">Folio 41r</a></h3>
+<span class="badge">83 / 98 boxes shown</span>
+<nav><a href="pages/f41r.html">Browse atlas</a><a href="pages/f41r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006154">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f41v.html" aria-label="Browse panel f41v">
+<img src="images/1006155.jpg" alt="Yale photograph, folio 41v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f41v</div>
+<h3><a href="pages/f41v.html">Folio 41v</a></h3>
+<span class="badge">68 / 68 boxes shown</span>
+<nav><a href="pages/f41v.html">Browse atlas</a><a href="pages/f41v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006155">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f42r.html" aria-label="Browse panel f42r">
+<img src="images/1006156.jpg" alt="Yale photograph, folio 42r"
+     width="2843" height="3743" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f42r</div>
+<h3><a href="pages/f42r.html">Folio 42r</a></h3>
+<span class="badge">138 / 141 boxes shown</span>
+<nav><a href="pages/f42r.html">Browse atlas</a><a href="pages/f42r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006156">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f42v.html" aria-label="Browse panel f42v">
+<img src="images/1006157.jpg" alt="Yale photograph, folio 42v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f42v</div>
+<h3><a href="pages/f42v.html">Folio 42v</a></h3>
+<span class="badge">113 / 113 boxes shown</span>
+<nav><a href="pages/f42v.html">Browse atlas</a><a href="pages/f42v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006157">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f43v.html" aria-label="Browse panel f43v">
+<img src="images/1006159.jpg" alt="Yale photograph, folio 43v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f43v</div>
+<h3><a href="pages/f43v.html">Folio 43v</a></h3>
+<span class="badge">153 / 154 boxes shown</span>
+<nav><a href="pages/f43v.html">Browse atlas</a><a href="pages/f43v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006159">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f44r.html" aria-label="Browse panel f44r">
+<img src="images/1006160.jpg" alt="Yale photograph, folio 44r"
+     width="2799" height="3728" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f44r</div>
+<h3><a href="pages/f44r.html">Folio 44r</a></h3>
+<span class="badge">75 / 75 boxes shown</span>
+<nav><a href="pages/f44r.html">Browse atlas</a><a href="pages/f44r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006160">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f44v.html" aria-label="Browse panel f44v">
+<img src="images/1006161.jpg" alt="Yale photograph, folio 44v"
+     width="2882" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f44v</div>
+<h3><a href="pages/f44v.html">Folio 44v</a></h3>
+<span class="badge">96 / 96 boxes shown</span>
+<nav><a href="pages/f44v.html">Browse atlas</a><a href="pages/f44v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006161">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f45r.html" aria-label="Browse panel f45r">
+<img src="images/1006162.jpg" alt="Yale photograph, folio 45r"
+     width="2823" height="3706" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f45r</div>
+<h3><a href="pages/f45r.html">Folio 45r</a></h3>
+<span class="badge">85 / 86 boxes shown</span>
+<nav><a href="pages/f45r.html">Browse atlas</a><a href="pages/f45r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006162">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f45v.html" aria-label="Browse panel f45v">
+<img src="images/1006163.jpg" alt="Yale photograph, folio 45v"
+     width="2900" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f45v</div>
+<h3><a href="pages/f45v.html">Folio 45v</a></h3>
+<span class="badge">87 / 87 boxes shown</span>
+<nav><a href="pages/f45v.html">Browse atlas</a><a href="pages/f45v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006163">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f46r.html" aria-label="Browse panel f46r">
+<img src="images/1006164.jpg" alt="Yale photograph, folio 46r"
+     width="2865" height="3719" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f46r</div>
+<h3><a href="pages/f46r.html">Folio 46r</a></h3>
+<span class="badge">157 / 157 boxes shown</span>
+<nav><a href="pages/f46r.html">Browse atlas</a><a href="pages/f46r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006164">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f46v.html" aria-label="Browse panel f46v">
+<img src="images/1006165.jpg" alt="Yale photograph, folio 46v"
+     width="2938" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f46v</div>
+<h3><a href="pages/f46v.html">Folio 46v</a></h3>
+<span class="badge">111 / 111 boxes shown</span>
+<nav><a href="pages/f46v.html">Browse atlas</a><a href="pages/f46v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006165">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f47r.html" aria-label="Browse panel f47r">
+<img src="images/1006166.jpg" alt="Yale photograph, folio 47r"
+     width="2826" height="3716" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f47r</div>
+<h3><a href="pages/f47r.html">Folio 47r</a></h3>
+<span class="badge">79 / 79 boxes shown</span>
+<nav><a href="pages/f47r.html">Browse atlas</a><a href="pages/f47r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006166">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f47v.html" aria-label="Browse panel f47v">
+<img src="images/1006167.jpg" alt="Yale photograph, folio 47v"
+     width="2932" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f47v</div>
+<h3><a href="pages/f47v.html">Folio 47v</a></h3>
+<span class="badge">85 / 85 boxes shown</span>
+<nav><a href="pages/f47v.html">Browse atlas</a><a href="pages/f47v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006167">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f48r.html" aria-label="Browse panel f48r">
+<img src="images/1006168.jpg" alt="Yale photograph, folio 48r"
+     width="2859" height="3719" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f48r</div>
+<h3><a href="pages/f48r.html">Folio 48r</a></h3>
+<span class="badge">89 / 89 boxes shown</span>
+<nav><a href="pages/f48r.html">Browse atlas</a><a href="pages/f48r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006168">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f48v.html" aria-label="Browse panel f48v">
+<img src="images/1006169.jpg" alt="Yale photograph, folio 48v"
+     width="2950" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f48v</div>
+<h3><a href="pages/f48v.html">Folio 48v</a></h3>
+<span class="badge">125 / 126 boxes shown</span>
+<nav><a href="pages/f48v.html">Browse atlas</a><a href="pages/f48v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006169">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f49r.html" aria-label="Browse panel f49r">
+<img src="images/1006170.jpg" alt="Yale photograph, folio 49r"
+     width="2837" height="3762" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f49r</div>
+<h3><a href="pages/f49r.html">Folio 49r</a></h3>
+<span class="badge">114 / 114 boxes shown</span>
+<nav><a href="pages/f49r.html">Browse atlas</a><a href="pages/f49r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006170">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f49v.html" aria-label="Browse panel f49v">
+<img src="images/1006171.jpg" alt="Yale photograph, folio 49v"
+     width="2935" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f49v</div>
+<h3><a href="pages/f49v.html">Folio 49v</a></h3>
+<span class="badge">162 / 162 boxes shown</span>
+<nav><a href="pages/f49v.html">Browse atlas</a><a href="pages/f49v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006171">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f50r.html" aria-label="Browse panel f50r">
+<img src="images/1006172.jpg" alt="Yale photograph, folio 50r"
+     width="2840" height="3751" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f50r</div>
+<h3><a href="pages/f50r.html">Folio 50r</a></h3>
+<span class="badge">89 / 89 boxes shown</span>
+<nav><a href="pages/f50r.html">Browse atlas</a><a href="pages/f50r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006172">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f50v.html" aria-label="Browse panel f50v">
+<img src="images/1006173.jpg" alt="Yale photograph, folio 50v"
+     width="2942" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f50v</div>
+<h3><a href="pages/f50v.html">Folio 50v</a></h3>
+<span class="badge">98 / 98 boxes shown</span>
+<nav><a href="pages/f50v.html">Browse atlas</a><a href="pages/f50v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006173">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f51r.html" aria-label="Browse panel f51r">
+<img src="images/1006174.jpg" alt="Yale photograph, folio 51r"
+     width="2835" height="3764" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f51r</div>
+<h3><a href="pages/f51r.html">Folio 51r</a></h3>
+<span class="badge">87 / 87 boxes shown</span>
+<nav><a href="pages/f51r.html">Browse atlas</a><a href="pages/f51r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006174">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f51v.html" aria-label="Browse panel f51v">
+<img src="images/1006175.jpg" alt="Yale photograph, folio 51v"
+     width="2927" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f51v</div>
+<h3><a href="pages/f51v.html">Folio 51v</a></h3>
+<span class="badge">79 / 79 boxes shown</span>
+<nav><a href="pages/f51v.html">Browse atlas</a><a href="pages/f51v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006175">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f52r.html" aria-label="Browse panel f52r">
+<img src="images/1006176.jpg" alt="Yale photograph, folio 52r"
+     width="2826" height="3757" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f52r</div>
+<h3><a href="pages/f52r.html">Folio 52r</a></h3>
+<span class="badge">68 / 68 boxes shown</span>
+<nav><a href="pages/f52r.html">Browse atlas</a><a href="pages/f52r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006176">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f52v.html" aria-label="Browse panel f52v">
+<img src="images/1006177.jpg" alt="Yale photograph, folio 52v"
+     width="2935" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f52v</div>
+<h3><a href="pages/f52v.html">Folio 52v</a></h3>
+<span class="badge">75 / 75 boxes shown</span>
+<nav><a href="pages/f52v.html">Browse atlas</a><a href="pages/f52v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006177">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f53r.html" aria-label="Browse panel f53r">
+<img src="images/1006178.jpg" alt="Yale photograph, folio 53r"
+     width="2793" height="3707" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f53r</div>
+<h3><a href="pages/f53r.html">Folio 53r</a></h3>
+<span class="badge">56 / 56 boxes shown</span>
+<nav><a href="pages/f53r.html">Browse atlas</a><a href="pages/f53r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006178">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f53v.html" aria-label="Browse panel f53v">
+<img src="images/1006179.jpg" alt="Yale photograph, folio 53v"
+     width="2940" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f53v</div>
+<h3><a href="pages/f53v.html">Folio 53v</a></h3>
+<span class="badge">75 / 75 boxes shown</span>
+<nav><a href="pages/f53v.html">Browse atlas</a><a href="pages/f53v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006179">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f54r.html" aria-label="Browse panel f54r">
+<img src="images/1006180.jpg" alt="Yale photograph, folio 54r"
+     width="2793" height="3718" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f54r</div>
+<h3><a href="pages/f54r.html">Folio 54r</a></h3>
+<span class="badge">111 / 111 boxes shown</span>
+<nav><a href="pages/f54r.html">Browse atlas</a><a href="pages/f54r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006180">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f54v.html" aria-label="Browse panel f54v">
+<img src="images/1006181.jpg" alt="Yale photograph, folio 54v"
+     width="2999" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f54v</div>
+<h3><a href="pages/f54v.html">Folio 54v</a></h3>
+<span class="badge">90 / 90 boxes shown</span>
+<nav><a href="pages/f54v.html">Browse atlas</a><a href="pages/f54v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006181">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f55r.html" aria-label="Browse panel f55r">
+<img src="images/1006182.jpg" alt="Yale photograph, folio 55r"
+     width="2793" height="3738" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f55r</div>
+<h3><a href="pages/f55r.html">Folio 55r</a></h3>
+<span class="badge">124 / 124 boxes shown</span>
+<nav><a href="pages/f55r.html">Browse atlas</a><a href="pages/f55r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006182">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f55v.html" aria-label="Browse panel f55v">
+<img src="images/1006183.jpg" alt="Yale photograph, folio 55v"
+     width="2979" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f55v</div>
+<h3><a href="pages/f55v.html">Folio 55v</a></h3>
+<span class="badge">105 / 105 boxes shown</span>
+<nav><a href="pages/f55v.html">Browse atlas</a><a href="pages/f55v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006183">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f56r.html" aria-label="Browse panel f56r">
+<img src="images/1006184.jpg" alt="Yale photograph, folio 56r"
+     width="2793" height="3707" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f56r</div>
+<h3><a href="pages/f56r.html">Folio 56r</a></h3>
+<span class="badge">99 / 99 boxes shown</span>
+<nav><a href="pages/f56r.html">Browse atlas</a><a href="pages/f56r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006184">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f56v.html" aria-label="Browse panel f56v">
+<img src="images/1006185.jpg" alt="Yale photograph, folio 56v"
+     width="2979" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f56v</div>
+<h3><a href="pages/f56v.html">Folio 56v</a></h3>
+<span class="badge">87 / 87 boxes shown</span>
+<nav><a href="pages/f56v.html">Browse atlas</a><a href="pages/f56v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006185">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f57r.html" aria-label="Browse panel f57r">
+<img src="images/1006186.jpg" alt="Yale photograph, folio 57r"
+     width="2823" height="3733" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f57r</div>
+<h3><a href="pages/f57r.html">Folio 57r</a></h3>
+<span class="badge">87 / 87 boxes shown</span>
+<nav><a href="pages/f57r.html">Browse atlas</a><a href="pages/f57r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006186">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f57v.html" aria-label="Browse panel f57v">
+<img src="images/1006187.jpg" alt="Yale photograph, folio 57v"
+     width="3028" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f57v</div>
+<h3><a href="pages/f57v.html">Folio 57v</a></h3>
+<span class="badge">173 / 175 boxes shown</span>
+<nav><a href="pages/f57v.html">Browse atlas</a><a href="pages/f57v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006187">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f58r.html" aria-label="Browse panel f58r">
+<img src="images/1006188.jpg" alt="Yale photograph, folio 58r"
+     width="2793" height="3749" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f58r</div>
+<h3><a href="pages/f58r.html">Folio 58r</a></h3>
+<span class="badge">364 / 367 boxes shown</span>
+<nav><a href="pages/f58r.html">Browse atlas</a><a href="pages/f58r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006188">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f58v.html" aria-label="Browse panel f58v">
+<img src="images/1006189.jpg" alt="Yale photograph, folio 58v"
+     width="2986" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f58v</div>
+<h3><a href="pages/f58v.html">Folio 58v</a></h3>
+<span class="badge">365 / 365 boxes shown</span>
+<nav><a href="pages/f58v.html">Browse atlas</a><a href="pages/f58v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006189">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f65r.html" aria-label="Browse panel f65r">
+<img src="images/1006190.jpg" alt="Yale photograph, folio 65r"
+     width="2793" height="3707" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f65r</div>
+<h3><a href="pages/f65r.html">Folio 65r</a></h3>
+<span class="badge">3 / 3 boxes shown</span>
+<nav><a href="pages/f65r.html">Browse atlas</a><a href="pages/f65r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006190">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f65v.html" aria-label="Browse panel f65v">
+<img src="images/1006191.jpg" alt="Yale photograph, folio 65v"
+     width="3010" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f65v</div>
+<h3><a href="pages/f65v.html">Folio 65v</a></h3>
+<span class="badge">45 / 45 boxes shown</span>
+<nav><a href="pages/f65v.html">Browse atlas</a><a href="pages/f65v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006191">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f66r.html" aria-label="Browse panel f66r">
+<img src="images/1006192.jpg" alt="Yale photograph, folio 66r"
+     width="2793" height="3707" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f66r</div>
+<h3><a href="pages/f66r.html">Folio 66r</a></h3>
+<span class="badge">345 / 347 boxes shown</span>
+<nav><a href="pages/f66r.html">Browse atlas</a><a href="pages/f66r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006192">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f66v.html" aria-label="Browse panel f66v">
+<img src="images/1006193.jpg" alt="Yale photograph, folio 66v"
+     width="2997" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f66v</div>
+<h3><a href="pages/f66v.html">Folio 66v</a></h3>
+<span class="badge">113 / 113 boxes shown</span>
+<nav><a href="pages/f66v.html">Browse atlas</a><a href="pages/f66v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006193">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f67r1.html" aria-label="Browse panel f67r1">
+<img src="images/1006194.jpg" alt="Yale photograph, folio 67r"
+     width="4972" height="3738" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f67r1</div>
+<h3><a href="pages/f67r1.html">Folio 67r</a></h3>
+<span class="badge">151 / 155 boxes shown</span>
+<nav><a href="pages/f67r1.html">Browse atlas</a><a href="pages/f67r1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006194">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f67r2.html" aria-label="Browse panel f67r2">
+<img src="images/1006194.jpg" alt="Yale photograph, folio 67r"
+     width="4972" height="3738" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f67r2</div>
+<h3><a href="pages/f67r2.html">Folio 67r</a></h3>
+<span class="badge">167 / 176 boxes shown</span>
+<nav><a href="pages/f67r2.html">Browse atlas</a><a href="pages/f67r2.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006194">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f67v2.html" aria-label="Browse panel f67v2">
+<img src="images/1006195.jpg" alt="Yale photograph, folio 67v"
+     width="5059" height="3753" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f67v2</div>
+<h3><a href="pages/f67v2.html">Folio 67v</a></h3>
+<span class="badge">48 / 61 boxes shown</span>
+<nav><a href="pages/f67v2.html">Browse atlas</a><a href="pages/f67v2.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006195">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f67v1.html" aria-label="Browse panel f67v1">
+<img src="images/1006195.jpg" alt="Yale photograph, folio 67v"
+     width="5059" height="3753" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f67v1</div>
+<h3><a href="pages/f67v1.html">Folio 67v</a></h3>
+<span class="badge">68 / 71 boxes shown</span>
+<nav><a href="pages/f67v1.html">Browse atlas</a><a href="pages/f67v1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006195">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f68r1.html" aria-label="Browse panel f68r1">
+<img src="images/1006196.jpg" alt="Yale photograph, folio 68r"
+     width="7993" height="3828" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f68r1</div>
+<h3><a href="pages/f68r1.html">Folio 68r</a></h3>
+<span class="badge">45 / 65 boxes shown</span>
+<nav><a href="pages/f68r1.html">Browse atlas</a><a href="pages/f68r1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006196">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f68r2.html" aria-label="Browse panel f68r2">
+<img src="images/1006196.jpg" alt="Yale photograph, folio 68r"
+     width="7993" height="3828" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f68r2</div>
+<h3><a href="pages/f68r2.html">Folio 68r</a></h3>
+<span class="badge">81 / 81 boxes shown</span>
+<nav><a href="pages/f68r2.html">Browse atlas</a><a href="pages/f68r2.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006196">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f68v3.html" aria-label="Browse panel f68v3">
+<img src="images/1006197.jpg" alt="Yale photograph, folio 68v"
+     width="8135" height="3843" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f68v3</div>
+<h3><a href="pages/f68v3.html">Folio 68v</a></h3>
+<span class="badge">138 / 159 boxes shown</span>
+<nav><a href="pages/f68v3.html">Browse atlas</a><a href="pages/f68v3.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006197">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f68v2.html" aria-label="Browse panel f68v2">
+<img src="images/1006197.jpg" alt="Yale photograph, folio 68v"
+     width="8135" height="3843" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f68v2</div>
+<h3><a href="pages/f68v2.html">Folio 68v</a></h3>
+<span class="badge">92 / 100 boxes shown</span>
+<nav><a href="pages/f68v2.html">Browse atlas</a><a href="pages/f68v2.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006197">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f68v1.html" aria-label="Browse panel f68v1">
+<img src="images/1006197.jpg" alt="Yale photograph, folio 68v"
+     width="8135" height="3843" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f68v1</div>
+<h3><a href="pages/f68v1.html">Folio 68v</a></h3>
+<span class="badge">95 / 96 boxes shown</span>
+<nav><a href="pages/f68v1.html">Browse atlas</a><a href="pages/f68v1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006197">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f69v.html" aria-label="Browse panel f69v">
+<img src="images/1006199.jpg" alt="Yale photograph, folio 69v and 70r"
+     width="8886" height="3876" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f69v</div>
+<h3><a href="pages/f69v.html">Folio 69v and 70r</a></h3>
+<span class="badge">134 / 137 boxes shown</span>
+<nav><a href="pages/f69v.html">Browse atlas</a><a href="pages/f69v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006199">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f70r1.html" aria-label="Browse panel f70r1">
+<img src="images/1006199.jpg" alt="Yale photograph, folio 69v and 70r"
+     width="8886" height="3876" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f70r1</div>
+<h3><a href="pages/f70r1.html">Folio 69v and 70r</a></h3>
+<span class="badge">85 / 112 boxes shown</span>
+<nav><a href="pages/f70r1.html">Browse atlas</a><a href="pages/f70r1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006199">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f71v.html" aria-label="Browse panel f71v">
+<img src="images/1006203.jpg" alt="Yale photograph, folio 71v and 72r"
+     width="8865" height="3018" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f71v</div>
+<h3><a href="pages/f71v.html">Folio 71v and 72r</a></h3>
+<span class="badge">15 / 100 boxes shown</span>
+<nav><a href="pages/f71v.html">Browse atlas</a><a href="pages/f71v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006203">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f73r.html" aria-label="Browse panel f73r">
+<img src="images/1006206.jpg" alt="Yale photograph, folio 73r"
+     width="2834" height="3761" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f73r</div>
+<h3><a href="pages/f73r.html">Folio 73r</a></h3>
+<span class="badge">95 / 96 boxes shown</span>
+<nav><a href="pages/f73r.html">Browse atlas</a><a href="pages/f73r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006206">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f75r.html" aria-label="Browse panel f75r">
+<img src="images/1006208.jpg" alt="Yale photograph, folio 75r"
+     width="2852" height="3759" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f75r</div>
+<h3><a href="pages/f75r.html">Folio 75r</a></h3>
+<span class="badge">421 / 422 boxes shown</span>
+<nav><a href="pages/f75r.html">Browse atlas</a><a href="pages/f75r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006208">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f76r.html" aria-label="Browse panel f76r">
+<img src="images/1006210.jpg" alt="Yale photograph, folio 76r"
+     width="2793" height="3769" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f76r</div>
+<h3><a href="pages/f76r.html">Folio 76r</a></h3>
+<span class="badge">555 / 556 boxes shown</span>
+<nav><a href="pages/f76r.html">Browse atlas</a><a href="pages/f76r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006210">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f77r.html" aria-label="Browse panel f77r">
+<img src="images/1006212.jpg" alt="Yale photograph, folio 77r"
+     width="2793" height="3752" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f77r</div>
+<h3><a href="pages/f77r.html">Folio 77r</a></h3>
+<span class="badge">325 / 325 boxes shown</span>
+<nav><a href="pages/f77r.html">Browse atlas</a><a href="pages/f77r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006212">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f78r.html" aria-label="Browse panel f78r">
+<img src="images/1006214.jpg" alt="Yale photograph, folio 78r"
+     width="2793" height="3761" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f78r</div>
+<h3><a href="pages/f78r.html">Folio 78r</a></h3>
+<span class="badge">294 / 294 boxes shown</span>
+<nav><a href="pages/f78r.html">Browse atlas</a><a href="pages/f78r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006214">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f79r.html" aria-label="Browse panel f79r">
+<img src="images/1006216.jpg" alt="Yale photograph, folio 79r"
+     width="2784" height="3755" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f79r</div>
+<h3><a href="pages/f79r.html">Folio 79r</a></h3>
+<span class="badge">389 / 389 boxes shown</span>
+<nav><a href="pages/f79r.html">Browse atlas</a><a href="pages/f79r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006216">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f80r.html" aria-label="Browse panel f80r">
+<img src="images/1006218.jpg" alt="Yale photograph, folio 80r"
+     width="2793" height="3733" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f80r</div>
+<h3><a href="pages/f80r.html">Folio 80r</a></h3>
+<span class="badge">431 / 441 boxes shown</span>
+<nav><a href="pages/f80r.html">Browse atlas</a><a href="pages/f80r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006218">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f81r.html" aria-label="Browse panel f81r">
+<img src="images/1006220.jpg" alt="Yale photograph, folio 81r"
+     width="2776" height="3737" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f81r</div>
+<h3><a href="pages/f81r.html">Folio 81r</a></h3>
+<span class="badge">207 / 207 boxes shown</span>
+<nav><a href="pages/f81r.html">Browse atlas</a><a href="pages/f81r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006220">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f82r.html" aria-label="Browse panel f82r">
+<img src="images/1006222.jpg" alt="Yale photograph, folio 82r"
+     width="2753" height="3745" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f82r</div>
+<h3><a href="pages/f82r.html">Folio 82r</a></h3>
+<span class="badge">271 / 290 boxes shown</span>
+<nav><a href="pages/f82r.html">Browse atlas</a><a href="pages/f82r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006222">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f84r.html" aria-label="Browse panel f84r">
+<img src="images/1006226.jpg" alt="Yale photograph, folio 84r"
+     width="2753" height="3745" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f84r</div>
+<h3><a href="pages/f84r.html">Folio 84r</a></h3>
+<span class="badge">361 / 362 boxes shown</span>
+<nav><a href="pages/f84r.html">Browse atlas</a><a href="pages/f84r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006226">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f87r.html" aria-label="Browse panel f87r">
+<img src="images/1006232.jpg" alt="Yale photograph, folio 87r"
+     width="2753" height="3745" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f87r</div>
+<h3><a href="pages/f87r.html">Folio 87r</a></h3>
+<span class="badge">98 / 98 boxes shown</span>
+<nav><a href="pages/f87r.html">Browse atlas</a><a href="pages/f87r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006232">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f87v.html" aria-label="Browse panel f87v">
+<img src="images/1043429.jpg" alt="Yale photograph, folio 87v"
+     width="2893" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f87v</div>
+<h3><a href="pages/f87v.html">Folio 87v</a></h3>
+<span class="badge">89 / 89 boxes shown</span>
+<nav><a href="pages/f87v.html">Browse atlas</a><a href="pages/f87v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1043429">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f88r.html" aria-label="Browse panel f88r">
+<img src="images/1037112.jpg" alt="Yale photograph, folio 88r"
+     width="2714" height="3735" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f88r</div>
+<h3><a href="pages/f88r.html">Folio 88r</a></h3>
+<span class="badge">147 / 150 boxes shown</span>
+<nav><a href="pages/f88r.html">Browse atlas</a><a href="pages/f88r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1037112">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f88v.html" aria-label="Browse panel f88v">
+<img src="images/1006233.jpg" alt="Yale photograph, folio 88v and 89r"
+     width="9078" height="3777" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f88v</div>
+<h3><a href="pages/f88v.html">Folio 88v and 89r</a></h3>
+<span class="badge">141 / 146 boxes shown</span>
+<nav><a href="pages/f88v.html">Browse atlas</a><a href="pages/f88v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006233">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f89r1.html" aria-label="Browse panel f89r1">
+<img src="images/1006233.jpg" alt="Yale photograph, folio 88v and 89r"
+     width="9078" height="3777" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f89r1</div>
+<h3><a href="pages/f89r1.html">Folio 88v and 89r</a></h3>
+<span class="badge">116 / 142 boxes shown</span>
+<nav><a href="pages/f89r1.html">Browse atlas</a><a href="pages/f89r1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006233">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f90v1.html" aria-label="Browse panel f90v1">
+<img src="images/1006237.jpg" alt="Yale photograph, folio 90v (part)"
+     width="2838" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f90v1</div>
+<h3><a href="pages/f90v1.html">Folio 90v (part)</a></h3>
+<span class="badge">96 / 96 boxes shown</span>
+<nav><a href="pages/f90v1.html">Browse atlas</a><a href="pages/f90v1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006237">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f93r.html" aria-label="Browse panel f93r">
+<img src="images/1006238.jpg" alt="Yale photograph, folio 93r"
+     width="2718" height="3758" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f93r</div>
+<h3><a href="pages/f93r.html">Folio 93r</a></h3>
+<span class="badge">152 / 152 boxes shown</span>
+<nav><a href="pages/f93r.html">Browse atlas</a><a href="pages/f93r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006238">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f94r.html" aria-label="Browse panel f94r">
+<img src="images/1006240.jpg" alt="Yale photograph, folio 94r"
+     width="2728" height="3754" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f94r</div>
+<h3><a href="pages/f94r.html">Folio 94r</a></h3>
+<span class="badge">82 / 82 boxes shown</span>
+<nav><a href="pages/f94r.html">Browse atlas</a><a href="pages/f94r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006240">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f94v.html" aria-label="Browse panel f94v">
+<img src="images/1006241.jpg" alt="Yale photograph, folio 94v and 95r"
+     width="7642" height="3801" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f94v</div>
+<h3><a href="pages/f94v.html">Folio 94v and 95r</a></h3>
+<span class="badge">99 / 101 boxes shown</span>
+<nav><a href="pages/f94v.html">Browse atlas</a><a href="pages/f94v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006241">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f95r1.html" aria-label="Browse panel f95r1">
+<img src="images/1006241.jpg" alt="Yale photograph, folio 94v and 95r"
+     width="7642" height="3801" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f95r1</div>
+<h3><a href="pages/f95r1.html">Folio 94v and 95r</a></h3>
+<span class="badge">103 / 103 boxes shown</span>
+<nav><a href="pages/f95r1.html">Browse atlas</a><a href="pages/f95r1.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006241">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f96r.html" aria-label="Browse panel f96r">
+<img src="images/1006244.jpg" alt="Yale photograph, folio 96r"
+     width="2699" height="3745" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f96r</div>
+<h3><a href="pages/f96r.html">Folio 96r</a></h3>
+<span class="badge">86 / 86 boxes shown</span>
+<nav><a href="pages/f96r.html">Browse atlas</a><a href="pages/f96r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006244">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f96v.html" aria-label="Browse panel f96v">
+<img src="images/1006245.jpg" alt="Yale photograph, folio 96v"
+     width="2858" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f96v</div>
+<h3><a href="pages/f96v.html">Folio 96v</a></h3>
+<span class="badge">61 / 61 boxes shown</span>
+<nav><a href="pages/f96v.html">Browse atlas</a><a href="pages/f96v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006245">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f99r.html" aria-label="Browse panel f99r">
+<img src="images/1006246.jpg" alt="Yale photograph, folio 99r"
+     width="2702" height="3765" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f99r</div>
+<h3><a href="pages/f99r.html">Folio 99r</a></h3>
+<span class="badge">196 / 197 boxes shown</span>
+<nav><a href="pages/f99r.html">Browse atlas</a><a href="pages/f99r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006246">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f100r.html" aria-label="Browse panel f100r">
+<img src="images/1006248.jpg" alt="Yale photograph, folio 100r"
+     width="2676" height="3756" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f100r</div>
+<h3><a href="pages/f100r.html">Folio 100r</a></h3>
+<span class="badge">111 / 111 boxes shown</span>
+<nav><a href="pages/f100r.html">Browse atlas</a><a href="pages/f100r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006248">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f100v.html" aria-label="Browse panel f100v">
+<img src="images/1006249.jpg" alt="Yale photograph, folio 100v and 101r"
+     width="7486" height="3715" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f100v</div>
+<h3><a href="pages/f100v.html">Folio 100v and 101r</a></h3>
+<span class="badge">88 / 91 boxes shown</span>
+<nav><a href="pages/f100v.html">Browse atlas</a><a href="pages/f100v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006249">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f102r2.html" aria-label="Browse panel f102r2">
+<img src="images/1006251.jpg" alt="Yale photograph, folio 101v (part) and 102r"
+     width="8176" height="3864" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f102r2</div>
+<h3><a href="pages/f102r2.html">Folio 101v (part) and 102r</a></h3>
+<span class="badge">129 / 134 boxes shown</span>
+<nav><a href="pages/f102r2.html">Browse atlas</a><a href="pages/f102r2.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006251">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f103r.html" aria-label="Browse panel f103r">
+<img src="images/1006254.jpg" alt="Yale photograph, folio 103r"
+     width="2688" height="3805" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f103r</div>
+<h3><a href="pages/f103r.html">Folio 103r</a></h3>
+<span class="badge">525 / 525 boxes shown</span>
+<nav><a href="pages/f103r.html">Browse atlas</a><a href="pages/f103r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006254">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f103v.html" aria-label="Browse panel f103v">
+<img src="images/1006255.jpg" alt="Yale photograph, folio 103v"
+     width="2762" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f103v</div>
+<h3><a href="pages/f103v.html">Folio 103v</a></h3>
+<span class="badge">373 / 449 boxes shown</span>
+<nav><a href="pages/f103v.html">Browse atlas</a><a href="pages/f103v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006255">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f104r.html" aria-label="Browse panel f104r">
+<img src="images/1006256.jpg" alt="Yale photograph, folio 104r"
+     width="2677" height="3811" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f104r</div>
+<h3><a href="pages/f104r.html">Folio 104r</a></h3>
+<span class="badge">438 / 438 boxes shown</span>
+<nav><a href="pages/f104r.html">Browse atlas</a><a href="pages/f104r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006256">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f105r.html" aria-label="Browse panel f105r">
+<img src="images/1006258.jpg" alt="Yale photograph, folio 105r"
+     width="2662" height="3771" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f105r</div>
+<h3><a href="pages/f105r.html">Folio 105r</a></h3>
+<span class="badge">369 / 370 boxes shown</span>
+<nav><a href="pages/f105r.html">Browse atlas</a><a href="pages/f105r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006258">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f106r.html" aria-label="Browse panel f106r">
+<img src="images/1006260.jpg" alt="Yale photograph, folio 106r"
+     width="2635" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f106r</div>
+<h3><a href="pages/f106r.html">Folio 106r</a></h3>
+<span class="badge">414 / 421 boxes shown</span>
+<nav><a href="pages/f106r.html">Browse atlas</a><a href="pages/f106r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006260">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f107r.html" aria-label="Browse panel f107r">
+<img src="images/1006262.jpg" alt="Yale photograph, folio 107r"
+     width="2641" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f107r</div>
+<h3><a href="pages/f107r.html">Folio 107r</a></h3>
+<span class="badge">487 / 488 boxes shown</span>
+<nav><a href="pages/f107r.html">Browse atlas</a><a href="pages/f107r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006262">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f108r.html" aria-label="Browse panel f108r">
+<img src="images/1006264.jpg" alt="Yale photograph, folio 108r"
+     width="2641" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f108r</div>
+<h3><a href="pages/f108r.html">Folio 108r</a></h3>
+<span class="badge">490 / 491 boxes shown</span>
+<nav><a href="pages/f108r.html">Browse atlas</a><a href="pages/f108r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006264">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f111r.html" aria-label="Browse panel f111r">
+<img src="images/1006266.jpg" alt="Yale photograph, folio 111r"
+     width="2622" height="3783" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f111r</div>
+<h3><a href="pages/f111r.html">Folio 111r</a></h3>
+<span class="badge">594 / 615 boxes shown</span>
+<nav><a href="pages/f111r.html">Browse atlas</a><a href="pages/f111r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006266">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f112r.html" aria-label="Browse panel f112r">
+<img src="images/1006268.jpg" alt="Yale photograph, folio 112r"
+     width="2602" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f112r</div>
+<h3><a href="pages/f112r.html">Folio 112r</a></h3>
+<span class="badge">394 / 396 boxes shown</span>
+<nav><a href="pages/f112r.html">Browse atlas</a><a href="pages/f112r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006268">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f112v.html" aria-label="Browse panel f112v">
+<img src="images/1006269.jpg" alt="Yale photograph, folio 112v"
+     width="2664" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f112v</div>
+<h3><a href="pages/f112v.html">Folio 112v</a></h3>
+<span class="badge">363 / 415 boxes shown</span>
+<nav><a href="pages/f112v.html">Browse atlas</a><a href="pages/f112v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006269">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f113r.html" aria-label="Browse panel f113r">
+<img src="images/1006270.jpg" alt="Yale photograph, folio 113r"
+     width="2582" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f113r</div>
+<h3><a href="pages/f113r.html">Folio 113r</a></h3>
+<span class="badge">494 / 518 boxes shown</span>
+<nav><a href="pages/f113r.html">Browse atlas</a><a href="pages/f113r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006270">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f114r.html" aria-label="Browse panel f114r">
+<img src="images/1006272.jpg" alt="Yale photograph, folio 114r"
+     width="2599" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f114r</div>
+<h3><a href="pages/f114r.html">Folio 114r</a></h3>
+<span class="badge">441 / 447 boxes shown</span>
+<nav><a href="pages/f114r.html">Browse atlas</a><a href="pages/f114r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006272">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f114v.html" aria-label="Browse panel f114v">
+<img src="images/1006273.jpg" alt="Yale photograph, folio 114v"
+     width="2671" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f114v</div>
+<h3><a href="pages/f114v.html">Folio 114v</a></h3>
+<span class="badge">330 / 362 boxes shown</span>
+<nav><a href="pages/f114v.html">Browse atlas</a><a href="pages/f114v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006273">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f115r.html" aria-label="Browse panel f115r">
+<img src="images/1006274.jpg" alt="Yale photograph, folio 115r"
+     width="2584" height="3786" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f115r</div>
+<h3><a href="pages/f115r.html">Folio 115r</a></h3>
+<span class="badge">420 / 444 boxes shown</span>
+<nav><a href="pages/f115r.html">Browse atlas</a><a href="pages/f115r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006274">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f115v.html" aria-label="Browse panel f115v">
+<img src="images/1006275.jpg" alt="Yale photograph, folio 115v"
+     width="2676" height="3697" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f115v</div>
+<h3><a href="pages/f115v.html">Folio 115v</a></h3>
+<span class="badge">380 / 399 boxes shown</span>
+<nav><a href="pages/f115v.html">Browse atlas</a><a href="pages/f115v.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006275">Yale original (online)</a></nav></div></article>
+
+<article class="card"><a href="pages/f116r.html" aria-label="Browse panel f116r">
+<img src="images/1006276.jpg" alt="Yale photograph, folio 116r"
+     width="2559" height="3787" loading="lazy"></a>
+<div class="card-body"><div class="eyebrow">Panel f116r</div>
+<h3><a href="pages/f116r.html">Folio 116r</a></h3>
+<span class="badge">523 / 538 boxes shown</span>
+<nav><a href="pages/f116r.html">Browse atlas</a><a href="pages/f116r.svg">SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006276">Yale original (online)</a></nav></div></article>
+</div>
+<details id="coverage"><summary>Coverage ledger / all 227 IVTFF panels</summary>
+<div class="table-scroll"><table><thead><tr><th>Panel</th><th>Availability</th><th>Registration</th>
+<th>Records</th><th>Shown</th><th>Skipped</th><th>Original photograph</th></tr></thead>
+<tbody><tr><th scope="row"><a href="pages/f1r.html">f1r</a></th><td>Available</td><td>ok</td><td>210</td><td>210</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006076">Yale 1r (online)</a></td></tr><tr><th scope="row"><a href="pages/f1v.html">f1v</a></th><td>Available with omissions</td><td>ok</td><td>90</td><td>89</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006077">Yale 1v (online)</a></td></tr><tr><th scope="row"><a href="pages/f2r.html">f2r</a></th><td>Available</td><td>ok</td><td>99</td><td>99</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006078">Yale 2r (online)</a></td></tr><tr><th scope="row"><a href="pages/f2v.html">f2v</a></th><td>Available</td><td>ok</td><td>61</td><td>61</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006079">Yale 2v (online)</a></td></tr><tr><th scope="row"><a href="pages/f3r.html">f3r</a></th><td>Available</td><td>ok</td><td>115</td><td>115</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006080">Yale 3r (online)</a></td></tr><tr><th scope="row"><a href="pages/f3v.html">f3v</a></th><td>Available</td><td>ok</td><td>83</td><td>83</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006081">Yale 3v (online)</a></td></tr><tr><th scope="row"><a href="pages/f4r.html">f4r</a></th><td>Available</td><td>ok</td><td>64</td><td>64</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006082">Yale 4r (online)</a></td></tr><tr><th scope="row"><a href="pages/f4v.html">f4v</a></th><td>Available</td><td>ok</td><td>83</td><td>83</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006083">Yale 4v (online)</a></td></tr><tr><th scope="row"><a href="pages/f5r.html">f5r</a></th><td>Available with omissions</td><td>ok</td><td>56</td><td>55</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006084">Yale 5r (online)</a></td></tr><tr><th scope="row"><a href="pages/f5v.html">f5v</a></th><td>Available</td><td>ok</td><td>45</td><td>45</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006085">Yale 5v (online)</a></td></tr><tr><th scope="row"><a href="pages/f6r.html">f6r</a></th><td>Available</td><td>ok</td><td>85</td><td>85</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006086">Yale 6r (online)</a></td></tr><tr><th scope="row"><a href="pages/f6v.html">f6v</a></th><td>Available</td><td>ok</td><td>115</td><td>115</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006087">Yale 6v (online)</a></td></tr><tr><th scope="row"><a href="pages/f7r.html">f7r</a></th><td>Available</td><td>ok</td><td>62</td><td>62</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006088">Yale 7r (online)</a></td></tr><tr><th scope="row"><a href="pages/f7v.html">f7v</a></th><td>Available</td><td>ok</td><td>73</td><td>73</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006089">Yale 7v (online)</a></td></tr><tr><th scope="row"><a href="pages/f8r.html">f8r</a></th><td>Available</td><td>ok</td><td>146</td><td>146</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006090">Yale 8r (online)</a></td></tr><tr><th scope="row"><a href="pages/f8v.html">f8v</a></th><td>Available</td><td>ok</td><td>119</td><td>119</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006091">Yale 8v (online)</a></td></tr><tr><th scope="row"><a href="pages/f9r.html">f9r</a></th><td>Available</td><td>ok</td><td>84</td><td>84</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006092">Yale 9r (online)</a></td></tr><tr><th scope="row"><a href="pages/f9v.html">f9v</a></th><td>Available</td><td>ok</td><td>84</td><td>84</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006093">Yale 9v (online)</a></td></tr><tr><th scope="row"><a href="pages/f10r.html">f10r</a></th><td>Available</td><td>ok</td><td>92</td><td>92</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006094">Yale 10r (online)</a></td></tr><tr><th scope="row"><a href="pages/f10v.html">f10v</a></th><td>Available</td><td>ok</td><td>53</td><td>53</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006095">Yale 10v (online)</a></td></tr><tr><th scope="row"><a href="pages/f11r.html">f11r</a></th><td>Available</td><td>ok</td><td>57</td><td>57</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006096">Yale 11r (online)</a></td></tr><tr><th scope="row"><a href="pages/f11v.html">f11v</a></th><td>Available</td><td>ok</td><td>48</td><td>48</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006097">Yale 11v (online)</a></td></tr><tr><th scope="row"><a href="pages/f13r.html">f13r</a></th><td>Available</td><td>ok</td><td>78</td><td>78</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006098">Yale 13r (online)</a></td></tr><tr><th scope="row"><a href="pages/f13v.html">f13v</a></th><td>Available</td><td>ok</td><td>67</td><td>67</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006099">Yale 13v (online)</a></td></tr><tr><th scope="row"><a href="pages/f14r.html">f14r</a></th><td>Available</td><td>ok</td><td>77</td><td>77</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006100">Yale 14r (online)</a></td></tr><tr><th scope="row"><a href="pages/f14v.html">f14v</a></th><td>Available</td><td>ok</td><td>68</td><td>68</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006101">Yale 14v (online)</a></td></tr><tr><th scope="row"><a href="pages/f15r.html">f15r</a></th><td>Available</td><td>ok</td><td>92</td><td>92</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006102">Yale 15r (online)</a></td></tr><tr><th scope="row"><a href="pages/f15v.html">f15v</a></th><td>Available</td><td>ok</td><td>71</td><td>71</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006103">Yale 15v (online)</a></td></tr><tr><th scope="row"><a href="pages/f16r.html">f16r</a></th><td>Available</td><td>ok</td><td>77</td><td>77</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006104">Yale 16r (online)</a></td></tr><tr><th scope="row"><a href="pages/f16v.html">f16v</a></th><td>Available</td><td>ok</td><td>73</td><td>73</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006105">Yale 16v (online)</a></td></tr><tr><th scope="row"><a href="pages/f17r.html">f17r</a></th><td>Available</td><td>ok</td><td>75</td><td>75</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006106">Yale 17r (online)</a></td></tr><tr><th scope="row"><a href="pages/f17v.html">f17v</a></th><td>Available</td><td>ok</td><td>134</td><td>134</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006107">Yale 17v (online)</a></td></tr><tr><th scope="row"><a href="pages/f18r.html">f18r</a></th><td>Available</td><td>ok</td><td>83</td><td>83</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006108">Yale 18r (online)</a></td></tr><tr><th scope="row"><a href="pages/f18v.html">f18v</a></th><td>Available</td><td>ok</td><td>71</td><td>71</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006109">Yale 18v (online)</a></td></tr><tr><th scope="row"><a href="pages/f19r.html">f19r</a></th><td>Available</td><td>ok</td><td>76</td><td>76</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006110">Yale 19r (online)</a></td></tr><tr><th scope="row"><a href="pages/f19v.html">f19v</a></th><td>Available</td><td>ok</td><td>77</td><td>77</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006111">Yale 19v (online)</a></td></tr><tr><th scope="row"><a href="pages/f20r.html">f20r</a></th><td>Available</td><td>ok</td><td>85</td><td>85</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006112">Yale 20r (online)</a></td></tr><tr><th scope="row"><a href="pages/f20v.html">f20v</a></th><td>Available</td><td>ok</td><td>89</td><td>89</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006113">Yale 20v (online)</a></td></tr><tr><th scope="row"><a href="pages/f21r.html">f21r</a></th><td>Available</td><td>ok</td><td>95</td><td>95</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006114">Yale 21r (online)</a></td></tr><tr><th scope="row"><a href="pages/f21v.html">f21v</a></th><td>Available</td><td>ok</td><td>56</td><td>56</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006115">Yale 21v (online)</a></td></tr><tr><th scope="row"><a href="pages/f22r.html">f22r</a></th><td>Available with omissions</td><td>ok</td><td>106</td><td>105</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006116">Yale 22r (online)</a></td></tr><tr><th scope="row"><a href="pages/f22v.html">f22v</a></th><td>Available</td><td>ok</td><td>75</td><td>75</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006117">Yale 22v (online)</a></td></tr><tr><th scope="row"><a href="pages/f23r.html">f23r</a></th><td>Available</td><td>ok</td><td>106</td><td>106</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006118">Yale 23r (online)</a></td></tr><tr><th scope="row"><a href="pages/f23v.html">f23v</a></th><td>Available</td><td>ok</td><td>89</td><td>89</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006119">Yale 23v (online)</a></td></tr><tr><th scope="row"><a href="pages/f24r.html">f24r</a></th><td>Available</td><td>ok</td><td>107</td><td>107</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006120">Yale 24r (online)</a></td></tr><tr><th scope="row"><a href="pages/f24v.html">f24v</a></th><td>Available</td><td>ok</td><td>80</td><td>80</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006121">Yale 24v (online)</a></td></tr><tr><th scope="row"><a href="pages/f25r.html">f25r</a></th><td>Available</td><td>ok</td><td>48</td><td>48</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006122">Yale 25r (online)</a></td></tr><tr><th scope="row"><a href="pages/f25v.html">f25v</a></th><td>Available</td><td>ok</td><td>57</td><td>57</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006123">Yale 25v (online)</a></td></tr><tr><th scope="row"><a href="pages/f26r.html">f26r</a></th><td>Available</td><td>ok</td><td>86</td><td>86</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006124">Yale 26r (online)</a></td></tr><tr><th scope="row"><a href="pages/f26v.html">f26v</a></th><td>Available</td><td>ok</td><td>90</td><td>90</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006125">Yale 26v (online)</a></td></tr><tr><th scope="row"><a href="pages/f27r.html">f27r</a></th><td>Available</td><td>ok</td><td>91</td><td>91</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006126">Yale 27r (online)</a></td></tr><tr><th scope="row"><a href="pages/f27v.html">f27v</a></th><td>Available</td><td>ok</td><td>58</td><td>58</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006127">Yale 27v (online)</a></td></tr><tr><th scope="row"><a href="pages/f28r.html">f28r</a></th><td>Available</td><td>ok</td><td>67</td><td>67</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006128">Yale 28r (online)</a></td></tr><tr><th scope="row"><a href="pages/f28v.html">f28v</a></th><td>Available</td><td>ok</td><td>68</td><td>68</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006129">Yale 28v (online)</a></td></tr><tr><th scope="row"><a href="pages/f29r.html">f29r</a></th><td>Available</td><td>ok</td><td>65</td><td>65</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006130">Yale 29r (online)</a></td></tr><tr><th scope="row"><a href="pages/f29v.html">f29v</a></th><td>Available with omissions</td><td>ok</td><td>95</td><td>94</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006131">Yale 29v (online)</a></td></tr><tr><th scope="row"><a href="pages/f30r.html">f30r</a></th><td>Available</td><td>ok</td><td>95</td><td>95</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006132">Yale 30r (online)</a></td></tr><tr><th scope="row"><a href="pages/f30v.html">f30v</a></th><td>Available</td><td>ok</td><td>63</td><td>63</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006133">Yale 30v (online)</a></td></tr><tr><th scope="row">f31r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>101</td><td>0</td><td>101</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006134">Yale 31r (online)</a></td></tr><tr><th scope="row"><a href="pages/f31v.html">f31v</a></th><td>Available</td><td>ok</td><td>108</td><td>108</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006135">Yale 31v (online)</a></td></tr><tr><th scope="row"><a href="pages/f32r.html">f32r</a></th><td>Available</td><td>ok</td><td>77</td><td>77</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006136">Yale 32r (online)</a></td></tr><tr><th scope="row"><a href="pages/f32v.html">f32v</a></th><td>Available with omissions</td><td>ok</td><td>85</td><td>79</td><td>6</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006137">Yale 32v (online)</a></td></tr><tr><th scope="row"><a href="pages/f33r.html">f33r</a></th><td>Available with omissions</td><td>ok</td><td>72</td><td>71</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006138">Yale 33r (online)</a></td></tr><tr><th scope="row"><a href="pages/f33v.html">f33v</a></th><td>Available with omissions</td><td>ok</td><td>109</td><td>98</td><td>11</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006139">Yale 33v (online)</a></td></tr><tr><th scope="row"><a href="pages/f34r.html">f34r</a></th><td>Available</td><td>ok</td><td>144</td><td>144</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006140">Yale 34r (online)</a></td></tr><tr><th scope="row"><a href="pages/f34v.html">f34v</a></th><td>Available</td><td>ok</td><td>115</td><td>115</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006141">Yale 34v (online)</a></td></tr><tr><th scope="row"><a href="pages/f35r.html">f35r</a></th><td>Available with omissions</td><td>ok</td><td>92</td><td>91</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006142">Yale 35r (online)</a></td></tr><tr><th scope="row"><a href="pages/f35v.html">f35v</a></th><td>Available</td><td>ok</td><td>87</td><td>87</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006143">Yale 35v (online)</a></td></tr><tr><th scope="row"><a href="pages/f36r.html">f36r</a></th><td>Available with omissions</td><td>ok</td><td>62</td><td>61</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006144">Yale 36r (online)</a></td></tr><tr><th scope="row"><a href="pages/f36v.html">f36v</a></th><td>Available</td><td>ok</td><td>71</td><td>71</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006145">Yale 36v (online)</a></td></tr><tr><th scope="row"><a href="pages/f37r.html">f37r</a></th><td>Available</td><td>ok</td><td>77</td><td>77</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006146">Yale 37r (online)</a></td></tr><tr><th scope="row"><a href="pages/f37v.html">f37v</a></th><td>Available</td><td>ok</td><td>88</td><td>88</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006147">Yale 37v (online)</a></td></tr><tr><th scope="row">f38r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>41</td><td>0</td><td>41</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006148">Yale 38r (online)</a></td></tr><tr><th scope="row"><a href="pages/f38v.html">f38v</a></th><td>Available</td><td>ok</td><td>65</td><td>65</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006149">Yale 38v (online)</a></td></tr><tr><th scope="row">f39r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>154</td><td>0</td><td>154</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006150">Yale 39r (online)</a></td></tr><tr><th scope="row"><a href="pages/f39v.html">f39v</a></th><td>Available with omissions</td><td>ok</td><td>142</td><td>135</td><td>7</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006151">Yale 39v (online)</a></td></tr><tr><th scope="row">f40r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>97</td><td>0</td><td>97</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006152">Yale 40r (online)</a></td></tr><tr><th scope="row"><a href="pages/f40v.html">f40v</a></th><td>Available</td><td>ok</td><td>106</td><td>106</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006153">Yale 40v (online)</a></td></tr><tr><th scope="row"><a href="pages/f41r.html">f41r</a></th><td>Available with omissions</td><td>ok</td><td>98</td><td>83</td><td>15</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006154">Yale 41r (online)</a></td></tr><tr><th scope="row"><a href="pages/f41v.html">f41v</a></th><td>Available</td><td>ok</td><td>68</td><td>68</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006155">Yale 41v (online)</a></td></tr><tr><th scope="row"><a href="pages/f42r.html">f42r</a></th><td>Available with omissions</td><td>ok</td><td>141</td><td>138</td><td>3</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006156">Yale 42r (online)</a></td></tr><tr><th scope="row"><a href="pages/f42v.html">f42v</a></th><td>Available</td><td>ok</td><td>113</td><td>113</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006157">Yale 42v (online)</a></td></tr><tr><th scope="row">f43r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>152</td><td>0</td><td>152</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006158">Yale 43r (online)</a></td></tr><tr><th scope="row"><a href="pages/f43v.html">f43v</a></th><td>Available with omissions</td><td>ok</td><td>154</td><td>153</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006159">Yale 43v (online)</a></td></tr><tr><th scope="row"><a href="pages/f44r.html">f44r</a></th><td>Available</td><td>ok</td><td>75</td><td>75</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006160">Yale 44r (online)</a></td></tr><tr><th scope="row"><a href="pages/f44v.html">f44v</a></th><td>Available</td><td>ok</td><td>96</td><td>96</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006161">Yale 44v (online)</a></td></tr><tr><th scope="row"><a href="pages/f45r.html">f45r</a></th><td>Available with omissions</td><td>ok</td><td>86</td><td>85</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006162">Yale 45r (online)</a></td></tr><tr><th scope="row"><a href="pages/f45v.html">f45v</a></th><td>Available</td><td>ok</td><td>87</td><td>87</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006163">Yale 45v (online)</a></td></tr><tr><th scope="row"><a href="pages/f46r.html">f46r</a></th><td>Available</td><td>ok</td><td>157</td><td>157</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006164">Yale 46r (online)</a></td></tr><tr><th scope="row"><a href="pages/f46v.html">f46v</a></th><td>Available</td><td>ok</td><td>111</td><td>111</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006165">Yale 46v (online)</a></td></tr><tr><th scope="row"><a href="pages/f47r.html">f47r</a></th><td>Available</td><td>ok</td><td>79</td><td>79</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006166">Yale 47r (online)</a></td></tr><tr><th scope="row"><a href="pages/f47v.html">f47v</a></th><td>Available</td><td>ok</td><td>85</td><td>85</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006167">Yale 47v (online)</a></td></tr><tr><th scope="row"><a href="pages/f48r.html">f48r</a></th><td>Available</td><td>ok</td><td>89</td><td>89</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006168">Yale 48r (online)</a></td></tr><tr><th scope="row"><a href="pages/f48v.html">f48v</a></th><td>Available with omissions</td><td>ok</td><td>126</td><td>125</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006169">Yale 48v (online)</a></td></tr><tr><th scope="row"><a href="pages/f49r.html">f49r</a></th><td>Available</td><td>ok</td><td>114</td><td>114</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006170">Yale 49r (online)</a></td></tr><tr><th scope="row"><a href="pages/f49v.html">f49v</a></th><td>Available</td><td>ok</td><td>162</td><td>162</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006171">Yale 49v (online)</a></td></tr><tr><th scope="row"><a href="pages/f50r.html">f50r</a></th><td>Available</td><td>ok</td><td>89</td><td>89</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006172">Yale 50r (online)</a></td></tr><tr><th scope="row"><a href="pages/f50v.html">f50v</a></th><td>Available</td><td>ok</td><td>98</td><td>98</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006173">Yale 50v (online)</a></td></tr><tr><th scope="row"><a href="pages/f51r.html">f51r</a></th><td>Available</td><td>ok</td><td>87</td><td>87</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006174">Yale 51r (online)</a></td></tr><tr><th scope="row"><a href="pages/f51v.html">f51v</a></th><td>Available</td><td>ok</td><td>79</td><td>79</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006175">Yale 51v (online)</a></td></tr><tr><th scope="row"><a href="pages/f52r.html">f52r</a></th><td>Available</td><td>ok</td><td>68</td><td>68</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006176">Yale 52r (online)</a></td></tr><tr><th scope="row"><a href="pages/f52v.html">f52v</a></th><td>Available</td><td>ok</td><td>75</td><td>75</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006177">Yale 52v (online)</a></td></tr><tr><th scope="row"><a href="pages/f53r.html">f53r</a></th><td>Available</td><td>ok</td><td>56</td><td>56</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006178">Yale 53r (online)</a></td></tr><tr><th scope="row"><a href="pages/f53v.html">f53v</a></th><td>Available</td><td>ok</td><td>75</td><td>75</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006179">Yale 53v (online)</a></td></tr><tr><th scope="row"><a href="pages/f54r.html">f54r</a></th><td>Available</td><td>ok</td><td>111</td><td>111</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006180">Yale 54r (online)</a></td></tr><tr><th scope="row"><a href="pages/f54v.html">f54v</a></th><td>Available</td><td>ok</td><td>90</td><td>90</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006181">Yale 54v (online)</a></td></tr><tr><th scope="row"><a href="pages/f55r.html">f55r</a></th><td>Available</td><td>ok</td><td>124</td><td>124</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006182">Yale 55r (online)</a></td></tr><tr><th scope="row"><a href="pages/f55v.html">f55v</a></th><td>Available</td><td>ok</td><td>105</td><td>105</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006183">Yale 55v (online)</a></td></tr><tr><th scope="row"><a href="pages/f56r.html">f56r</a></th><td>Available</td><td>ok</td><td>99</td><td>99</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006184">Yale 56r (online)</a></td></tr><tr><th scope="row"><a href="pages/f56v.html">f56v</a></th><td>Available</td><td>ok</td><td>87</td><td>87</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006185">Yale 56v (online)</a></td></tr><tr><th scope="row"><a href="pages/f57r.html">f57r</a></th><td>Available</td><td>ok</td><td>87</td><td>87</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006186">Yale 57r (online)</a></td></tr><tr><th scope="row"><a href="pages/f57v.html">f57v</a></th><td>Available with omissions</td><td>ok</td><td>175</td><td>173</td><td>2</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006187">Yale 57v (online)</a></td></tr><tr><th scope="row"><a href="pages/f58r.html">f58r</a></th><td>Available with omissions</td><td>ok</td><td>367</td><td>364</td><td>3</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006188">Yale 58r (online)</a></td></tr><tr><th scope="row"><a href="pages/f58v.html">f58v</a></th><td>Available</td><td>ok</td><td>365</td><td>365</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006189">Yale 58v (online)</a></td></tr><tr><th scope="row"><a href="pages/f65r.html">f65r</a></th><td>Available</td><td>ok</td><td>3</td><td>3</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006190">Yale 65r (online)</a></td></tr><tr><th scope="row"><a href="pages/f65v.html">f65v</a></th><td>Available</td><td>ok</td><td>45</td><td>45</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006191">Yale 65v (online)</a></td></tr><tr><th scope="row"><a href="pages/f66r.html">f66r</a></th><td>Available with omissions</td><td>ok</td><td>347</td><td>345</td><td>2</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006192">Yale 66r (online)</a></td></tr><tr><th scope="row"><a href="pages/f66v.html">f66v</a></th><td>Available</td><td>ok</td><td>113</td><td>113</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006193">Yale 66v (online)</a></td></tr><tr><th scope="row"><a href="pages/f67r1.html">f67r1</a></th><td>Available with omissions</td><td>ok</td><td>155</td><td>151</td><td>4</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006194">Yale 67r (online)</a></td></tr><tr><th scope="row"><a href="pages/f67r2.html">f67r2</a></th><td>Available with omissions</td><td>ok</td><td>176</td><td>167</td><td>9</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006194">Yale 67r (online)</a></td></tr><tr><th scope="row"><a href="pages/f67v2.html">f67v2</a></th><td>Available with omissions</td><td>ok</td><td>61</td><td>48</td><td>13</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006195">Yale 67v (online)</a></td></tr><tr><th scope="row"><a href="pages/f67v1.html">f67v1</a></th><td>Available with omissions</td><td>ok</td><td>71</td><td>68</td><td>3</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006195">Yale 67v (online)</a></td></tr><tr><th scope="row"><a href="pages/f68r1.html">f68r1</a></th><td>Available with omissions</td><td>ok</td><td>65</td><td>45</td><td>20</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006196">Yale 68r (online)</a></td></tr><tr><th scope="row"><a href="pages/f68r2.html">f68r2</a></th><td>Available</td><td>ok</td><td>81</td><td>81</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006196">Yale 68r (online)</a></td></tr><tr><th scope="row">f68r3</th><td>Registration rejected</td><td>geometry_check_failed</td><td>102</td><td>0</td><td>102</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006196">Yale 68r (online)</a></td></tr><tr><th scope="row"><a href="pages/f68v3.html">f68v3</a></th><td>Available with omissions</td><td>ok</td><td>159</td><td>138</td><td>21</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006197">Yale 68v (online)</a></td></tr><tr><th scope="row"><a href="pages/f68v2.html">f68v2</a></th><td>Available with omissions</td><td>ok</td><td>100</td><td>92</td><td>8</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006197">Yale 68v (online)</a></td></tr><tr><th scope="row"><a href="pages/f68v1.html">f68v1</a></th><td>Available with omissions</td><td>ok</td><td>96</td><td>95</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006197">Yale 68v (online)</a></td></tr><tr><th scope="row">f69r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>164</td><td>0</td><td>164</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006198">Yale 69r (online)</a></td></tr><tr><th scope="row"><a href="pages/f69v.html">f69v</a></th><td>Available with omissions</td><td>ok</td><td>137</td><td>134</td><td>3</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006199">Yale 69v and 70r (online)</a></td></tr><tr><th scope="row"><a href="pages/f70r1.html">f70r1</a></th><td>Available with omissions</td><td>ok</td><td>112</td><td>85</td><td>27</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006199">Yale 69v and 70r (online)</a></td></tr><tr><th scope="row">f70r2</th><td>Registration rejected</td><td>geometry_check_failed</td><td>248</td><td>0</td><td>248</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006199">Yale 69v and 70r (online)</a></td></tr><tr><th scope="row">f70v2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>141</td><td>0</td><td>141</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006200">Yale 70v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006201">Yale 70v (part) (online)</a></td></tr><tr><th scope="row">f70v1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>86</td><td>0</td><td>86</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006200">Yale 70v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006201">Yale 70v (part) (online)</a></td></tr><tr><th scope="row">f71r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>91</td><td>0</td><td>91</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006202">Yale 71r (online)</a></td></tr><tr><th scope="row"><a href="pages/f71v.html">f71v</a></th><td>Available with omissions</td><td>ok</td><td>100</td><td>15</td><td>85</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006203">Yale 71v and 72r (online)</a></td></tr><tr><th scope="row">f72r1</th><td>Registration rejected</td><td>not_enough_matches</td><td>105</td><td>0</td><td>105</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006203">Yale 71v and 72r (online)</a></td></tr><tr><th scope="row">f72r2</th><td>Registration rejected</td><td>not_enough_matches</td><td>111</td><td>0</td><td>111</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006203">Yale 71v and 72r (online)</a></td></tr><tr><th scope="row">f72r3</th><td>Registration rejected</td><td>not_enough_matches</td><td>169</td><td>0</td><td>169</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006203">Yale 71v and 72r (online)</a></td></tr><tr><th scope="row">f72v3</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>121</td><td>0</td><td>121</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006204">Yale 72v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006205">Yale 72v (part) (online)</a></td></tr><tr><th scope="row">f72v2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>110</td><td>0</td><td>110</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006204">Yale 72v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006205">Yale 72v (part) (online)</a></td></tr><tr><th scope="row">f72v1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>102</td><td>0</td><td>102</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006204">Yale 72v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006205">Yale 72v (part) (online)</a></td></tr><tr><th scope="row"><a href="pages/f73r.html">f73r</a></th><td>Available with omissions</td><td>ok</td><td>96</td><td>95</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006206">Yale 73r (online)</a></td></tr><tr><th scope="row">f73v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>97</td><td>0</td><td>97</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006207">Yale 73v (online)</a></td></tr><tr><th scope="row"><a href="pages/f75r.html">f75r</a></th><td>Available with omissions</td><td>ok</td><td>422</td><td>421</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006208">Yale 75r (online)</a></td></tr><tr><th scope="row">f75v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>358</td><td>0</td><td>358</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006209">Yale 75v (online)</a></td></tr><tr><th scope="row"><a href="pages/f76r.html">f76r</a></th><td>Available with omissions</td><td>ok</td><td>556</td><td>555</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006210">Yale 76r (online)</a></td></tr><tr><th scope="row">f76v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>400</td><td>0</td><td>400</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006211">Yale 76v (online)</a></td></tr><tr><th scope="row"><a href="pages/f77r.html">f77r</a></th><td>Available</td><td>ok</td><td>325</td><td>325</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006212">Yale 77r (online)</a></td></tr><tr><th scope="row">f77v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>335</td><td>0</td><td>335</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006213">Yale 77v (online)</a></td></tr><tr><th scope="row"><a href="pages/f78r.html">f78r</a></th><td>Available</td><td>ok</td><td>294</td><td>294</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006214">Yale 78r (online)</a></td></tr><tr><th scope="row">f78v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>292</td><td>0</td><td>292</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006215">Yale 78v (online)</a></td></tr><tr><th scope="row"><a href="pages/f79r.html">f79r</a></th><td>Available</td><td>ok</td><td>389</td><td>389</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006216">Yale 79r (online)</a></td></tr><tr><th scope="row">f79v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>355</td><td>0</td><td>355</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006217">Yale 79v (online)</a></td></tr><tr><th scope="row"><a href="pages/f80r.html">f80r</a></th><td>Available with omissions</td><td>ok</td><td>441</td><td>431</td><td>10</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006218">Yale 80r (online)</a></td></tr><tr><th scope="row">f80v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>378</td><td>0</td><td>378</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006219">Yale 80v (online)</a></td></tr><tr><th scope="row"><a href="pages/f81r.html">f81r</a></th><td>Available</td><td>ok</td><td>207</td><td>207</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006220">Yale 81r (online)</a></td></tr><tr><th scope="row">f81v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>258</td><td>0</td><td>258</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006221">Yale 81v (online)</a></td></tr><tr><th scope="row"><a href="pages/f82r.html">f82r</a></th><td>Available with omissions</td><td>ok</td><td>290</td><td>271</td><td>19</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006222">Yale 82r (online)</a></td></tr><tr><th scope="row">f82v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>313</td><td>0</td><td>313</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006223">Yale 82v (online)</a></td></tr><tr><th scope="row">f83r</th><td>Registration rejected</td><td>geometry_check_failed</td><td>341</td><td>0</td><td>341</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006224">Yale 83r (online)</a></td></tr><tr><th scope="row">f83v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>262</td><td>0</td><td>262</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006225">Yale 83v (online)</a></td></tr><tr><th scope="row"><a href="pages/f84r.html">f84r</a></th><td>Available with omissions</td><td>ok</td><td>362</td><td>361</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006226">Yale 84r (online)</a></td></tr><tr><th scope="row">f84v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>337</td><td>0</td><td>337</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006227">Yale 84v (online)</a></td></tr><tr><th scope="row">f85r1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>333</td><td>0</td><td>333</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006228">Yale 85r (part) (part of 85-86 foldout) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006229">Yale 85r (part) 86v (part) (part of 85-86 foldout) (online)</a></td></tr><tr><th scope="row">f85r2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>157</td><td>0</td><td>157</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006228">Yale 85r (part) (part of 85-86 foldout) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006229">Yale 85r (part) 86v (part) (part of 85-86 foldout) (online)</a></td></tr><tr><th scope="row">fRos</th><td>No local box source</td><td>missing_registration</td><td>0</td><td>0</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006231">Yale 85v and 86r (foldout) (online)</a></td></tr><tr><th scope="row">f86v4</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>189</td><td>0</td><td>189</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006229">Yale 85r (part) 86v (part) (part of 85-86 foldout) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006230">Yale 86v (part) (part of 85-86 foldout) (online)</a></td></tr><tr><th scope="row">f86v6</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>479</td><td>0</td><td>479</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006229">Yale 85r (part) 86v (part) (part of 85-86 foldout) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006230">Yale 86v (part) (part of 85-86 foldout) (online)</a></td></tr><tr><th scope="row">f86v5</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>381</td><td>0</td><td>381</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006229">Yale 85r (part) 86v (part) (part of 85-86 foldout) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006230">Yale 86v (part) (part of 85-86 foldout) (online)</a></td></tr><tr><th scope="row">f86v3</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>279</td><td>0</td><td>279</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006229">Yale 85r (part) 86v (part) (part of 85-86 foldout) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006230">Yale 86v (part) (part of 85-86 foldout) (online)</a></td></tr><tr><th scope="row"><a href="pages/f87r.html">f87r</a></th><td>Available</td><td>ok</td><td>98</td><td>98</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006232">Yale 87r (online)</a></td></tr><tr><th scope="row"><a href="pages/f87v.html">f87v</a></th><td>Available</td><td>ok</td><td>89</td><td>89</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1043429">Yale 87v (online)</a></td></tr><tr><th scope="row"><a href="pages/f88r.html">f88r</a></th><td>Available with omissions</td><td>ok</td><td>150</td><td>147</td><td>3</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1037112">Yale 88r (online)</a></td></tr><tr><th scope="row"><a href="pages/f88v.html">f88v</a></th><td>Available with omissions</td><td>ok</td><td>146</td><td>141</td><td>5</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006233">Yale 88v and 89r (online)</a></td></tr><tr><th scope="row"><a href="pages/f89r1.html">f89r1</a></th><td>Available with omissions</td><td>ok</td><td>142</td><td>116</td><td>26</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006233">Yale 88v and 89r (online)</a></td></tr><tr><th scope="row">f89r2</th><td>Registration rejected</td><td>geometry_check_failed</td><td>245</td><td>0</td><td>245</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006233">Yale 88v and 89r (online)</a></td></tr><tr><th scope="row">f89v2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>175</td><td>0</td><td>175</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006234">Yale 89v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006235">Yale 89v (part) and 90r (online)</a></td></tr><tr><th scope="row">f89v1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>159</td><td>0</td><td>159</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006234">Yale 89v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006235">Yale 89v (part) and 90r (online)</a></td></tr><tr><th scope="row">f90r1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>70</td><td>0</td><td>70</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006235">Yale 89v (part) and 90r (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006236">Yale 90r (online)</a></td></tr><tr><th scope="row">f90r2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>49</td><td>0</td><td>49</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006235">Yale 89v (part) and 90r (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006236">Yale 90r (online)</a></td></tr><tr><th scope="row">f90v2</th><td>Registration rejected</td><td>not_enough_matches</td><td>69</td><td>0</td><td>69</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006237">Yale 90v (part) (online)</a></td></tr><tr><th scope="row"><a href="pages/f90v1.html">f90v1</a></th><td>Available</td><td>ok</td><td>96</td><td>96</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006237">Yale 90v (part) (online)</a></td></tr><tr><th scope="row"><a href="pages/f93r.html">f93r</a></th><td>Available</td><td>ok</td><td>152</td><td>152</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006238">Yale 93r (online)</a></td></tr><tr><th scope="row">f93v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>88</td><td>0</td><td>88</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006239">Yale 93v (online)</a></td></tr><tr><th scope="row"><a href="pages/f94r.html">f94r</a></th><td>Available</td><td>ok</td><td>82</td><td>82</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006240">Yale 94r (online)</a></td></tr><tr><th scope="row"><a href="pages/f94v.html">f94v</a></th><td>Available with omissions</td><td>ok</td><td>101</td><td>99</td><td>2</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006241">Yale 94v and 95r (online)</a></td></tr><tr><th scope="row"><a href="pages/f95r1.html">f95r1</a></th><td>Available</td><td>ok</td><td>103</td><td>103</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006241">Yale 94v and 95r (online)</a></td></tr><tr><th scope="row">f95r2</th><td>Registration rejected</td><td>geometry_check_failed</td><td>79</td><td>0</td><td>79</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006241">Yale 94v and 95r (online)</a></td></tr><tr><th scope="row">f95v2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>64</td><td>0</td><td>64</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006242">Yale 95v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006243">Yale 95v (online)</a></td></tr><tr><th scope="row">f95v1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>117</td><td>0</td><td>117</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006242">Yale 95v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006243">Yale 95v (online)</a></td></tr><tr><th scope="row"><a href="pages/f96r.html">f96r</a></th><td>Available</td><td>ok</td><td>86</td><td>86</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006244">Yale 96r (online)</a></td></tr><tr><th scope="row"><a href="pages/f96v.html">f96v</a></th><td>Available</td><td>ok</td><td>61</td><td>61</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006245">Yale 96v (online)</a></td></tr><tr><th scope="row"><a href="pages/f99r.html">f99r</a></th><td>Available with omissions</td><td>ok</td><td>197</td><td>196</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006246">Yale 99r (online)</a></td></tr><tr><th scope="row">f99v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>175</td><td>0</td><td>175</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006247">Yale 99v (online)</a></td></tr><tr><th scope="row"><a href="pages/f100r.html">f100r</a></th><td>Available</td><td>ok</td><td>111</td><td>111</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006248">Yale 100r (online)</a></td></tr><tr><th scope="row"><a href="pages/f100v.html">f100v</a></th><td>Available with omissions</td><td>ok</td><td>91</td><td>88</td><td>3</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006249">Yale 100v and 101r (online)</a></td></tr><tr><th scope="row">f101r</th><td>No local box source</td><td>missing_registration</td><td>0</td><td>0</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006249">Yale 100v and 101r (online)</a></td></tr><tr><th scope="row">f101v</th><td>No local box source</td><td>missing_registration</td><td>0</td><td>0</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006250">Yale 101v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006251">Yale 101v (part) and 102r (online)</a></td></tr><tr><th scope="row">f102r1</th><td>Registration rejected</td><td>geometry_check_failed</td><td>109</td><td>0</td><td>109</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006251">Yale 101v (part) and 102r (online)</a></td></tr><tr><th scope="row"><a href="pages/f102r2.html">f102r2</a></th><td>Available with omissions</td><td>ok</td><td>134</td><td>129</td><td>5</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006251">Yale 101v (part) and 102r (online)</a></td></tr><tr><th scope="row">f102v2</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>184</td><td>0</td><td>184</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006252">Yale 102v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006253">Yale 102v (part) (online)</a></td></tr><tr><th scope="row">f102v1</th><td>Registration rejected</td><td>multiple_candidate_canvases</td><td>127</td><td>0</td><td>127</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006252">Yale 102v (part) (online)</a> / <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006253">Yale 102v (part) (online)</a></td></tr><tr><th scope="row"><a href="pages/f103r.html">f103r</a></th><td>Available</td><td>ok</td><td>525</td><td>525</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006254">Yale 103r (online)</a></td></tr><tr><th scope="row"><a href="pages/f103v.html">f103v</a></th><td>Available with omissions</td><td>ok</td><td>449</td><td>373</td><td>76</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006255">Yale 103v (online)</a></td></tr><tr><th scope="row"><a href="pages/f104r.html">f104r</a></th><td>Available</td><td>ok</td><td>438</td><td>438</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006256">Yale 104r (online)</a></td></tr><tr><th scope="row">f104v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>458</td><td>0</td><td>458</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006257">Yale 104v (online)</a></td></tr><tr><th scope="row"><a href="pages/f105r.html">f105r</a></th><td>Available with omissions</td><td>ok</td><td>370</td><td>369</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006258">Yale 105r (online)</a></td></tr><tr><th scope="row">f105v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>390</td><td>0</td><td>390</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006259">Yale 105v (online)</a></td></tr><tr><th scope="row"><a href="pages/f106r.html">f106r</a></th><td>Available with omissions</td><td>ok</td><td>421</td><td>414</td><td>7</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006260">Yale 106r (online)</a></td></tr><tr><th scope="row">f106v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>449</td><td>0</td><td>449</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006261">Yale 106v (online)</a></td></tr><tr><th scope="row"><a href="pages/f107r.html">f107r</a></th><td>Available with omissions</td><td>ok</td><td>488</td><td>487</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006262">Yale 107r (online)</a></td></tr><tr><th scope="row">f107v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>455</td><td>0</td><td>455</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006263">Yale 107v (online)</a></td></tr><tr><th scope="row"><a href="pages/f108r.html">f108r</a></th><td>Available with omissions</td><td>ok</td><td>491</td><td>490</td><td>1</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006264">Yale 108r (online)</a></td></tr><tr><th scope="row">f108v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>570</td><td>0</td><td>570</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006265">Yale 108v (online)</a></td></tr><tr><th scope="row"><a href="pages/f111r.html">f111r</a></th><td>Available with omissions</td><td>ok</td><td>615</td><td>594</td><td>21</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006266">Yale 111r (online)</a></td></tr><tr><th scope="row">f111v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>561</td><td>0</td><td>561</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006267">Yale 111v (online)</a></td></tr><tr><th scope="row"><a href="pages/f112r.html">f112r</a></th><td>Available with omissions</td><td>ok</td><td>396</td><td>394</td><td>2</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006268">Yale 112r (online)</a></td></tr><tr><th scope="row"><a href="pages/f112v.html">f112v</a></th><td>Available with omissions</td><td>ok</td><td>415</td><td>363</td><td>52</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006269">Yale 112v (online)</a></td></tr><tr><th scope="row"><a href="pages/f113r.html">f113r</a></th><td>Available with omissions</td><td>ok</td><td>518</td><td>494</td><td>24</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006270">Yale 113r (online)</a></td></tr><tr><th scope="row">f113v</th><td>Registration rejected</td><td>geometry_check_failed</td><td>482</td><td>0</td><td>482</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006271">Yale 113v (online)</a></td></tr><tr><th scope="row"><a href="pages/f114r.html">f114r</a></th><td>Available with omissions</td><td>ok</td><td>447</td><td>441</td><td>6</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006272">Yale 114r (online)</a></td></tr><tr><th scope="row"><a href="pages/f114v.html">f114v</a></th><td>Available with omissions</td><td>ok</td><td>362</td><td>330</td><td>32</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006273">Yale 114v (online)</a></td></tr><tr><th scope="row"><a href="pages/f115r.html">f115r</a></th><td>Available with omissions</td><td>ok</td><td>444</td><td>420</td><td>24</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006274">Yale 115r (online)</a></td></tr><tr><th scope="row"><a href="pages/f115v.html">f115v</a></th><td>Available with omissions</td><td>ok</td><td>399</td><td>380</td><td>19</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006275">Yale 115v (online)</a></td></tr><tr><th scope="row"><a href="pages/f116r.html">f116r</a></th><td>Available with omissions</td><td>ok</td><td>538</td><td>523</td><td>15</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006276">Yale 116r (online)</a></td></tr><tr><th scope="row">f116v</th><td>No local box source</td><td>missing_registration</td><td>0</td><td>0</td><td>0</td><td><a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006277">Yale 116v (online)</a></td></tr></tbody></table></div></details>
+<p class="muted">The word download has one row per runtime record, including skipped records.
+Native x0/y0 through x3/y3 follow the box corners clockwise from the viewer's top left.
+Blank native coordinates mean no accepted projection; viewer_index is never renumbered.</p>
+
+<footer class="sources"><h2>Sources &amp; limits</h2>
+<p>Photographs: <a href="https://collections.library.yale.edu/catalog/2002046">Yale Beinecke Library, MS 408 (online)</a>,
+derived from the pinned local facsimile PDF. Word boxes and original transcription labels:
+the public Voynichese viewer, preserved in the
+<a href="https://github.com/lrozanova/voynich-units/tree/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes">voynich-units snapshot (online)</a>,
+<code>956a7c4fc39981f4d116fa3f4edfccce6d065571</code>.</p>
+<p>This is not new OCR. The supplied labels are not assertions of exact glyph readings,
+and the outlines are not exact glyph boundaries. Only accepted affine registrations,
+in-frame four-corner projections, and boxes with at least 2 checkpoints near
+their viewer-coordinate center are shown. Omissions are deliberate; no boxes are invented.
+Photographs and navigation work offline. Only links marked online require a connection.</p>
+</footer></main></body></html>

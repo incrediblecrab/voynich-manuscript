@@ -1,0 +1,10 @@
+language,genre,archive_member,local_file,bytes,sha256
+Anglo-Saxon,technical,texts/Historical - Anglo-Saxon - Technical - Leechbook.txt,data/controls/leechbook.txt,5981,b80603d7730e10bcaa862de8ffd991eeb4cbe305c581e4d3d5446465a391f57a
+English,technical,texts/Historical - English - Technical - Secreta Alberti.txt,data/controls/historical-works/english-technical.txt,116642,196adff66a782e3257436c0656e8425d14ac7a4bbb2b2c95f3270a118f91535c
+Flemish,technical,texts/Historical - Flemish - Technical - Cruydeboeck.txt,data/controls/historical-works/flemish-technical.txt,74445,39bb4d06b4ebdf62aee09f7605d9f2e814ff95bfcf72998e74b089f5b73b884a
+German,technical,texts/Historical - German - Technical - German Herbarium.txt,data/controls/historical-works/german-technical.txt,87896,ca752c848efb3227c12c2e492635e0fc5fa2c9cd9ec38d274e3c2d4ac8c44c24
+Italian,technical,texts/Historical - Italian - Technical - Della Pittura.txt,data/controls/historical-works/italian-technical.txt,105179,b6cc68b3129f3dded3037c83780e1cc793b74c0fddf6270376adf3d3e061dbb5
+Latin,technical,texts/Historical - Latin - Technical - Pliny's Natural History.txt,data/controls/historical-works/latin-technical.txt,3046929,d4e458fa8598290a73eeb59827788de7ea3f14237c5cee152d5cb48fa28ad229
+Portuguese,technical,texts/Historical - Portuguese - Technical - Coloquios dos simples.txt,data/controls/historical-works/portuguese-technical.txt,30301,0ffa0c135741ae7acd0e4ea2d3810a6ea3f366a06a299e81fadf264d1a3236c6
+Spanish,technical,texts/Historical - Spanish - Technical - De Materia Medica.txt,data/controls/historical-works/spanish-technical.txt,7361,c5d54c5f42df19bd99170468491010e2eb88d6bdf616dcea27557fdcee1eafc7
+English,literary,texts/Historical - English - Literary - NT (KJV).txt,data/controls/kjv.txt,981258,05ddfff438a14394a1c2d563c4a8d1c5a8c27dd4808f7d5ab70d8a77a0ea1ac2

@@ -1,0 +1,17 @@
+edition,stratum,train_policy,test_policy,status,far_minus_near_bits,one_omitted_min_bits,one_omitted_max_bits,heldout_sheets
+ZL,A/hand1,S,S,ok,0.113811,0.059441,0.168384,11
+ZL,A/hand1,S,B,ok,0.057909,-0.010667,0.116684,11
+ZL,A/hand1,B,S,ok,0.146084,0.062443,0.219054,11
+ZL,A/hand1,B,B,ok,0.070761,-0.021554,0.148432,11
+ZL,B/hand2,S,S,insufficient_coverage,,,,
+ZL,B/hand2,S,B,insufficient_coverage,,,,
+ZL,B/hand2,B,S,insufficient_coverage,,,,
+ZL,B/hand2,B,B,insufficient_coverage,,,,
+IT,A/hand1,S,S,ok,0.114846,0.054402,0.170245,11
+IT,A/hand1,S,B,ok,0.057495,-0.023224,0.120882,11
+IT,A/hand1,B,S,ok,0.158404,0.067730,0.224191,11
+IT,A/hand1,B,B,ok,0.072648,-0.038194,0.162175,11
+IT,B/hand2,S,S,insufficient_coverage,,,,
+IT,B/hand2,S,B,insufficient_coverage,,,,
+IT,B/hand2,B,S,insufficient_coverage,,,,
+IT,B/hand2,B,B,insufficient_coverage,,,,

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>f71v | Voynich word atlas</title><style>
+:root { color-scheme: light; --ink: #26382f; --muted: #59675e; --paper: #f5f2e9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { max-width: 1440px; margin: auto; padding: 32px clamp(18px, 4vw, 60px) 60px; }
+a { color: #24594f; text-underline-offset: .2em; }
+a:hover { color: #933f20; }
+a:focus-visible { outline: 3px solid #b57530; outline-offset: 4px; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.15; }
+h1 { font-size: clamp(2.3rem, 5vw, 4.3rem); margin: .3em 0; }
+h2 { font-size: 2rem; margin-top: 1.6em; }
+h3 { font-size: 1.6rem; margin: .3em 0; }
+p { max-width: 78ch; }
+.eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .76rem; color: var(--muted); }
+.lede { font: 1.2rem/1.6 Georgia, serif; max-width: 65ch; }
+.muted, small { color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 24px 50px; padding: 24px 0;
+         margin: 28px 0; border-block: 1px solid #c8cebf; }
+.stats strong { display: block; font: 2rem/1.2 Georgia, serif; }
+.stats span { font-size: .86rem; color: var(--muted); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
+.card { background: #fffcf5; border: 1px solid #d2d5c7; border-radius: 5px; overflow: hidden; }
+.card img { width: 100%; height: 310px; object-fit: contain; display: block;
+            background: #e7e3d7; padding: 14px; }
+.card-body { padding: 20px; }
+.card nav { margin-bottom: 0; gap: 10px 18px; font-size: .9rem; }
+.badge { display: inline-block; border-radius: 3px; padding: 2px 8px;
+         background: #e4ebdc; font-size: .8rem; }
+.empty { padding: 24px; border: 1px solid #c8cebf; }
+details { margin-top: 24px; border-top: 1px solid #c8cebf; padding-top: 16px; }
+summary { cursor: pointer; font-weight: 600; }
+.table-scroll { overflow-x: auto; margin-top: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; text-align: left; }
+th, td { padding: 10px 14px 10px 0; border-bottom: 1px solid #d8dccf; vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.workspace { display: grid; grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+             align-items: start; gap: 28px; margin-top: 24px; }
+.plate { background: #e7e3d7; padding: 12px; border: 1px solid #c8cebf; }
+.plate object { display: block; width: 100%; height: auto; }
+.plate p { margin: 10px 4px 0; font-size: .85rem; }
+.reading h2 { margin: 0 0 16px; }
+.word-list { list-style: none; padding: 0; margin: 0; }
+.word-list li { border-bottom: 1px solid #d8dccf; scroll-margin-top: 24px; }
+.word-list a { display: flex; gap: 16px; padding: 8px; text-decoration: none; overflow-wrap: anywhere; }
+.word-list .number { min-width: 3em; color: var(--muted); font: .78rem/1.9 monospace; }
+.word-list li:target { background: #f6d98c; outline: 2px solid #ad7030; }
+.omissions { font-size: .85rem; }
+.omissions li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.sources { margin-top: 48px; padding-top: 12px; border-top: 1px solid #c8cebf; font-size: .9rem; }
+code { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .workspace { grid-template-columns: 1fr; }
+  main { padding-top: 20px; }
+  .stats { gap: 20px; }
+}
+</style></head>
+<body><main>
+<nav><a href="../index.html">All panels</a><a href="f71v.svg">Open native-coordinate SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006203">Yale original (online)</a></nav>
+<div class="eyebrow">The Voynich word atlas / Panel f71v</div>
+<h1>Folio 71v and 72r</h1>
+<p class="lede">15 of 100 runtime boxes shown.
+Hover over an outline to read its label. Click it to select the record below or alongside
+the photograph; a record link opens its highlighted outline.</p>
+<p class="muted">Native canvas 1006203 /
+8865 &times; 3018 pixels.
+Record numbers are the original zero-based viewer indices, including gaps.</p>
+<div class="workspace"><section class="plate" aria-label="Annotated photograph">
+<object type="image/svg+xml" data="f71v.svg" width="8865"
+        height="3018" aria-label="f71v annotated Yale photograph">
+<a href="f71v.svg">Open the annotated photograph</a></object>
+<p>Thin green outlines mark supported boxes. Browser zoom enlarges the photograph.</p>
+</section><section class="reading"><h2>Viewer labels</h2>
+<ol class="word-list"><li id="word-4"><a href="f71v.svg#box-4"><span class="number">#4</span><span>ateey</span></a></li><li id="word-5"><a href="f71v.svg#box-5"><span class="number">#5</span><span>daiin</span></a></li><li id="word-6"><a href="f71v.svg#box-6"><span class="number">#6</span><span>oteokeey</span></a></li><li id="word-39"><a href="f71v.svg#box-39"><span class="number">#39</span><span>chfaly</span></a></li><li id="word-58"><a href="f71v.svg#box-58"><span class="number">#58</span><span>shsky</span></a></li><li id="word-71"><a href="f71v.svg#box-71"><span class="number">#71</span><span>shepchol</span></a></li><li id="word-72"><a href="f71v.svg#box-72"><span class="number">#72</span><span>otor</span></a></li><li id="word-73"><a href="f71v.svg#box-73"><span class="number">#73</span><span>sheo</span></a></li><li id="word-84"><a href="f71v.svg#box-84"><span class="number">#84</span><span>otalody</span></a></li><li id="word-86"><a href="f71v.svg#box-86"><span class="number">#86</span><span>otar</span></a></li><li id="word-90"><a href="f71v.svg#box-90"><span class="number">#90</span><span>okeey</span></a></li><li id="word-91"><a href="f71v.svg#box-91"><span class="number">#91</span><span>okeosar</span></a></li><li id="word-95"><a href="f71v.svg#box-95"><span class="number">#95</span><span>cheekaiin</span></a></li><li id="word-96"><a href="f71v.svg#box-96"><span class="number">#96</span><span>okaiin</span></a></li><li id="word-97"><a href="f71v.svg#box-97"><span class="number">#97</span><span>okchor</span></a></li></ol>
+<details class="omissions"><summary>85 records not outlined</summary>
+<ul><li>#0 osheo: Too few nearby checkpoints</li><li>#1 parar: Too few nearby checkpoints</li><li>#2 oteeodaiin: Too few nearby checkpoints</li><li>#3 she: Too few nearby checkpoints</li><li>#7 dal: Too few nearby checkpoints</li><li>#8 al: Too few nearby checkpoints</li><li>#9 oteey: Too few nearby checkpoints</li><li>#10 teey: Too few nearby checkpoints</li><li>#11 dy: Too few nearby checkpoints</li><li>#12 otchy: Too few nearby checkpoints</li><li>#13 keey: Too few nearby checkpoints</li><li>#14 shseor: Too few nearby checkpoints</li><li>#15 ochey: Too few nearby checkpoints</li><li>#16 eodal: Too few nearby checkpoints</li><li>#17 sheeolody: Too few nearby checkpoints</li><li>#18 alody: Non-positive box area</li><li>#19 cheol: Too few nearby checkpoints</li><li>#20 otar: Too few nearby checkpoints</li><li>#21 otam: Too few nearby checkpoints</li><li>#22 oteodar: Too few nearby checkpoints</li><li>#23 chpchy: Too few nearby checkpoints</li><li>#24 cpar: Too few nearby checkpoints</li><li>#25 al: Too few nearby checkpoints</li><li>#26 aiin: Too few nearby checkpoints</li><li>#27 oteochor: Too few nearby checkpoints</li><li>#28 okeodaly: Too few nearby checkpoints</li><li>#29 oteey: Too few nearby checkpoints</li><li>#30 teeey: Too few nearby checkpoints</li><li>#31 okeey: Too few nearby checkpoints</li><li>#32 keor: Too few nearby checkpoints</li><li>#33 or: Too few nearby checkpoints</li><li>#34 arol: Too few nearby checkpoints</li><li>#35 cheols: Too few nearby checkpoints</li><li>#36 okaikaly: Too few nearby checkpoints</li><li>#37 char: Too few nearby checkpoints</li><li>#38 orom: Too few nearby checkpoints</li><li>#40 okolar: Too few nearby checkpoints</li><li>#41 otchody: Too few nearby checkpoints</li><li>#42 olcphy: Too few nearby checkpoints</li><li>#43 otaiin: Too few nearby checkpoints</li><li>#44 okaraiin: Too few nearby checkpoints</li><li>#45 okar: Too few nearby checkpoints</li><li>#46 ar: Too few nearby checkpoints</li><li>#47 aly: Too few nearby checkpoints</li><li>#48 opalar: Too few nearby checkpoints</li><li>#49 am: Too few nearby checkpoints</li><li>#50 dan: Too few nearby checkpoints</li><li>#51 opalor: Too few nearby checkpoints</li><li>#52 ar: Too few nearby checkpoints</li><li>#53 okol: Too few nearby checkpoints</li><li>#54 sheeor: Too few nearby checkpoints</li><li>#55 chal: Too few nearby checkpoints</li><li>#56 oteeos: Too few nearby checkpoints</li><li>#57 al: Too few nearby checkpoints</li><li>#59 okalar: Too few nearby checkpoints</li><li>#60 ar: Too few nearby checkpoints</li><li>#61 okeo: Too few nearby checkpoints</li><li>#62 dar: Too few nearby checkpoints</li><li>#63 oty: Too few nearby checkpoints</li><li>#64 oto: Too few nearby checkpoints</li><li>#65 kaiin: Too few nearby checkpoints</li><li>#66 chey: Too few nearby checkpoints</li><li>#67 tol: Too few nearby checkpoints</li><li>#68 otchr: Too few nearby checkpoints</li><li>#69 chtos: Too few nearby checkpoints</li><li>#70 cheor: Too few nearby checkpoints</li><li>#74 shopcho: Too few nearby checkpoints</li><li>#75 ar: Too few nearby checkpoints</li><li>#76 aly: Too few nearby checkpoints</li><li>#77 okeo: Too few nearby checkpoints</li><li>#78 cheey: Too few nearby checkpoints</li><li>#79 otal: Too few nearby checkpoints</li><li>#80 al: Too few nearby checkpoints</li><li>#81 shldy: Too few nearby checkpoints</li><li>#82 otaly: Too few nearby checkpoints</li><li>#83 ofacfom: Too few nearby checkpoints</li><li>#85 otalaiin: Too few nearby checkpoints</li><li>#87 shor: Too few nearby checkpoints</li><li>#88 sholshdy: Too few nearby checkpoints</li><li>#89 kal: Too few nearby checkpoints</li><li>#92 otaiin: Too few nearby checkpoints</li><li>#93 chkeeal: Too few nearby checkpoints</li><li>#94 okal: Too few nearby checkpoints</li><li>#98 dar: Too few nearby checkpoints</li><li>#99 oteey: Too few nearby checkpoints</li></ul></details></section></div>
+
+<footer class="sources"><h2>Sources &amp; limits</h2>
+<p>Photographs: <a href="https://collections.library.yale.edu/catalog/2002046">Yale Beinecke Library, MS 408 (online)</a>,
+derived from the pinned local facsimile PDF. Word boxes and original transcription labels:
+the public Voynichese viewer, preserved in the
+<a href="https://github.com/lrozanova/voynich-units/tree/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes">voynich-units snapshot (online)</a>,
+<code>956a7c4fc39981f4d116fa3f4edfccce6d065571</code>.</p>
+<p>This is not new OCR. The supplied labels are not assertions of exact glyph readings,
+and the outlines are not exact glyph boundaries. Only accepted affine registrations,
+in-frame four-corner projections, and boxes with at least 2 checkpoints near
+their viewer-coordinate center are shown. Omissions are deliberate; no boxes are invented.
+Photographs and navigation work offline. Only links marked online require a connection.</p>
+</footer></main></body></html>

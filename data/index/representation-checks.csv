@@ -1,0 +1,22 @@
+check,scope,items_checked,failures
+selection_identical_to_span_policy_S,"both editions, all strict analysis loci",768,0
+R6_matches_literal_sequential_replace,ZL: every plain-filter locus in file,12145,0
+R9_matches_literal_sequential_replace,ZL: every plain-filter locus in file,12145,0
+R0_reversible_and_raw_spans_exact,ZL: every token in analysis loci,2079,0
+R6_reversible_and_raw_spans_exact,ZL: every token in analysis loci,2079,0
+R9_reversible_and_raw_spans_exact,ZL: every token in analysis loci,2079,0
+raw_adjacency_internal_plus_between_equals_raw,"ZL A/hand1: sheets, all splits",19,0
+between_n_equals_R9_transitions,"ZL A/hand1: sheets, all splits",19,0
+R0_model_identical_to_page_transfer_Model,ZL A/hand1: all 26x26 pairs,676,0
+raw_adjacency_internal_plus_between_equals_raw,"ZL B/hand2: sheets, all splits",4,0
+between_n_equals_R9_transitions,"ZL B/hand2: sheets, all splits",4,0
+R6_matches_literal_sequential_replace,IT: every plain-filter locus in file,30805,0
+R9_matches_literal_sequential_replace,IT: every plain-filter locus in file,30805,0
+R0_reversible_and_raw_spans_exact,IT: every token in analysis loci,2106,0
+R6_reversible_and_raw_spans_exact,IT: every token in analysis loci,2106,0
+R9_reversible_and_raw_spans_exact,IT: every token in analysis loci,2106,0
+raw_adjacency_internal_plus_between_equals_raw,"IT A/hand1: sheets, all splits",19,0
+between_n_equals_R9_transitions,"IT A/hand1: sheets, all splits",19,0
+R0_model_identical_to_page_transfer_Model,IT A/hand1: all 26x26 pairs,676,0
+raw_adjacency_internal_plus_between_equals_raw,"IT B/hand2: sheets, all splits",4,0
+between_n_equals_R9_transitions,"IT B/hand2: sheets, all splits",4,0

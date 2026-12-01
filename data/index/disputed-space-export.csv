@@ -1,0 +1,15 @@
+annotation_id,site_id,page,locus,viewer_index,canvas_oid,start_EVA0,end_EVA0,ZL_only_after_letter_offsets,IT_EVA_slice,ZL_EVA_slice
+urn:uuid:601b2b4f-15d5-515d-a0e3-6e7bbfba5ebe,hs-0aa4351acb9a3803,f103r,"f103r.22,+P0",246,1006254,47,53,51,chepar,chep.ar
+urn:uuid:27d35132-6a0d-5a5f-bb90-adf4ae7ff84f,hs-a88b857b1bae6108,f108r,"f108r.48,+P0",461,1006264,7,13,12,qokeol,qokeo.l
+urn:uuid:34d9bee5-4da4-5220-9532-37548db3a1fe,hs-972fec2d421efddc,f115r,"f115r.26,+P0",262,1006274,14,21,20,qoteeos,qoteeo.s
+urn:uuid:bef6831e-f187-5c9e-b4f6-ac939d5903d3,hs-4a14c70e43eff4e5,f115r,"f115r.30,+P0",303,1006274,26,31,27,rchar,r.char
+urn:uuid:0cee139f-17fd-52a9-9981-fbbc5831307d,hs-18dbf31bd0590968,f115v,"f115v.15,+P0",136,1006275,44,47,45,rar,r.ar
+urn:uuid:8dca32e6-e471-5fb7-8bc8-8ce6fcd4a0e9,hs-2ca6d445ed5d4c92,f116r,"f116r.41,+P0",443,1006276,12,16,13,rain,r.ain
+urn:uuid:f5505163-6747-5da9-bb67-0e6cdde2623a,hs-2b13df766c571cbd,f24r,"f24r.20,+Pc",106,1006120,0,9,3,samchorly,sam.chorly
+urn:uuid:00e3eb32-2564-5476-b696-d4c4f4c6a211,hs-d5ef17db98b05cd0,f24v,"f24v.9,+P0",47,1006121,11,17,15,chorom,chor.om
+urn:uuid:88d9911e-910f-5da1-b9c8-10db37ec836e,hs-087475761e12f68b,f44v,"f44v.1,@P0",3,1006161,15,20,16,dchor,d.chor
+urn:uuid:ea9d33d9-aa36-51ff-9f93-82dce402c533,hs-53b4beb5d5eb1b08,f45r,"f45r.4,+P0",28,1006162,0,4,3,lory,lor.y
+urn:uuid:12f1e416-3f21-5c8a-a640-f57e06e6b38a,hs-398dbf6f59cfe1eb,f55r,"f55r.3,+P0",30,1006182,43,48,44,saiin,s.aiin
+urn:uuid:c8ef26fe-32ce-527c-b96f-be86271c0c7e,hs-422bc3f10d83abce,f67r1,"f67r1.1,@P0",7,1006194,44,49,45,oaiin,o.aiin
+urn:uuid:1b32e111-8f04-5bcc-8847-8130c7bc55af,hs-5c3bdad40d78fa6d,f68v3,"f68v3.1,@P0",6,1006197,37,46,41;42,sholschey,shol.s.chey
+urn:uuid:f62d81eb-a739-5197-b57d-e1bfdde9eb56,hs-4a59530df2e73313,f87r,"f87r.1,@P0",2,1006232,17,32,22;27,ypchocpheosaiin,ypcho.cpheo.saiin

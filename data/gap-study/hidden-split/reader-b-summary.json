@@ -1,0 +1,149 @@
+{
+  "gate": {
+    "conditions": {
+      "beats_each_baseline_by_margin": false,
+      "both_class_rates": true,
+      "class_counts": true,
+      "sheet_counts": true
+    },
+    "passes": false
+  },
+  "reader_controls": {
+    "balanced_score": 0.8888888888888888,
+    "by_sheet": {
+      "15/1": {
+        "negative": {
+          "correct": 3,
+          "none": 3,
+          "numeric": 0,
+          "total": 3,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 2,
+          "none": 0,
+          "numeric": 2,
+          "total": 3,
+          "uncertain": 1
+        }
+      },
+      "20/1": {
+        "negative": {
+          "correct": 6,
+          "none": 6,
+          "numeric": 0,
+          "total": 6,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 6,
+          "none": 0,
+          "numeric": 6,
+          "total": 6,
+          "uncertain": 0
+        }
+      },
+      "20/2": {
+        "negative": {
+          "correct": 8,
+          "none": 8,
+          "numeric": 0,
+          "total": 9,
+          "uncertain": 1
+        },
+        "positive": {
+          "correct": 8,
+          "none": 0,
+          "numeric": 8,
+          "total": 9,
+          "uncertain": 1
+        }
+      },
+      "20/6": {
+        "negative": {
+          "correct": 2,
+          "none": 2,
+          "numeric": 1,
+          "total": 3,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 3,
+          "none": 0,
+          "numeric": 3,
+          "total": 3,
+          "uncertain": 0
+        }
+      },
+      "3/1": {
+        "negative": {
+          "correct": 5,
+          "none": 5,
+          "numeric": 0,
+          "total": 6,
+          "uncertain": 1
+        },
+        "positive": {
+          "correct": 6,
+          "none": 0,
+          "numeric": 6,
+          "total": 6,
+          "uncertain": 0
+        }
+      },
+      "6/4": {
+        "negative": {
+          "correct": 5,
+          "none": 5,
+          "numeric": 0,
+          "total": 6,
+          "uncertain": 1
+        },
+        "positive": {
+          "correct": 5,
+          "none": 1,
+          "numeric": 5,
+          "total": 6,
+          "uncertain": 0
+        }
+      },
+      "7/2": {
+        "negative": {
+          "correct": 3,
+          "none": 3,
+          "numeric": 0,
+          "total": 3,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 2,
+          "none": 0,
+          "numeric": 2,
+          "total": 3,
+          "uncertain": 1
+        }
+      }
+    },
+    "classes": {
+      "negative": {
+        "correct": 32,
+        "none": 32,
+        "numeric": 1,
+        "total": 36,
+        "uncertain": 3
+      },
+      "positive": {
+        "correct": 32,
+        "none": 1,
+        "numeric": 32,
+        "total": 36,
+        "uncertain": 3
+      }
+    },
+    "sheets_per_class": {
+      "negative": 7,
+      "positive": 7
+    }
+  },
+  "target_candidates_not_reference": null
+}

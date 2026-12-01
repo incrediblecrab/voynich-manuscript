@@ -1,0 +1,1585 @@
+basic,line_1based,displayed_index_1based,first_input_index_1based,last_input_index_1based,displayed,gold_groups,original_response,patched_response
+True,6,4,4,5,okalols,l er,l er*,(ed mq*|l er)
+True,7,1,1,2,otedycthes,i ll,[?],i ll*
+True,18,5,5,6,loopchedam,mi no,[?],mi no*
+True,19,32,32,33,qokydsheedy,p er,[?],p er*
+True,20,23,23,24,ycheolotar,ia m,[?],ia m*
+True,20,34,35,36,soreysain,te m,[?],te m*
+True,25,1,1,2,ykeedaiinotal,il l,[?],il l*
+True,27,20,20,21,araiindleedain,ta qu,[?],ta qu*
+True,27,28,29,30,sheodol,an a,[?],(ap (dd|te)*|au (me|xb)|an a)
+True,28,21,21,22,keolyqokedy,ip i,[?],ip i*
+True,29,6,6,7,qokchedyqoteed,h is,[?],h is*
+True,35,2,2,3,shedarqokeeol,ap tu,[?],ap tu*
+True,35,28,29,30,tairchey,ra c,[?],ra c*
+True,35,30,32,33,doreosshol,bo s,[?],(bu ge*|bo s)
+True,45,10,10,11,chckhyshr,e ac,[?],e ac*
+True,47,9,9,10,otedainqokchey,um f,[?],um f*
+True,49,10,10,11,lsheeeosaledy,ex ae,[?],(ev ie*|ex ae)
+True,49,20,21,22,oteedylsedor,r av,[?],r av*
+True,49,22,24,25,kaiinqokee,ia tu,[?],ia tu*
+True,50,1,1,2,dalaiinareol,da ta,[?],da ta*
+True,54,19,19,20,chedydaryeey,e qu,[?],e qu*
+True,55,21,21,22,olkedychdy,d a,d a*,(ua ii*|d a)
+True,56,26,26,27,qoeyokain,ee u,[?],ee u*
+True,63,12,12,13,shamsolkiin,at oq,[?],at oq*
+True,64,9,9,10,ocheeeyqoedar,cc ep,[?],cc ep*
+True,65,1,1,2,chckhyardy,e ti,[?],e ti*
+True,71,27,27,28,qoteedyycheeey,r ic,[?],r ic*
+True,71,28,29,30,olchdckheed,an us,[?],an us*
+True,72,22,22,23,shdarrchdar,ae te,[?],ae te*
+True,74,4,4,5,dsheedarchey,em c,[?],em c*
+True,74,19,20,21,lshdaiinychal,er in,[?],er in*
+True,75,6,6,7,leodydy,mi n,[?],(mn ci*|mp oi|mi n)
+True,81,6,6,7,ytcheeesqokain,sn u,[?],sn u*
+True,90,35,36,37,sheskair,al ia,[?],(al ia*|ap ya)
+True,92,13,13,14,keamrshedy,if fe,[?],if fe*
+True,93,26,27,28,fchedamqokeey,uo s,[?],uo s*
+True,93,30,32,33,cheololyo,a ni,[?],a ni*
+True,94,1,1,2,odyorary,di st,[?],(oi ot*|(di|tt) st|oo tt)
+True,96,6,6,7,toiinchedy,rn e,[?],rn e*
+True,100,14,14,15,daledsoreey,da tu,[?],(da tu*|dz su)
+True,101,3,3,4,aiinqolcheey,o bu,[?],o bu*
+True,101,25,26,27,cheyopes,c ul,[?],c ul*
+True,102,25,26,27,opchearolshy,ne it,[?],ne it*
+True,112,23,23,24,qokeyykair,v ia,[?],v ia*
+True,116,12,12,13,kshoopchod,si ni,[?],si ni*
+True,116,17,18,19,alctheody,o li,[?],o li*
+True,116,19,21,22,solkalaiiineey,on mu,[?],on mu*
+True,119,19,20,21,otodokaiin,ui t,[?],ui t*
+True,124,10,10,11,lchedytaiir,e rc,[?],(ca ac*|e rc|cp gc)
+True,125,4,4,5,lcheartcheedy,ce rr,[?],ce rr*
+True,125,34,35,36,odarokaiin,de t,[?],(de|ts) t*
+True,126,10,10,11,reedyqokar,or m,[?],or m*
+True,129,5,5,6,lseedaiinkdy,al ii,[?],al ii*
+True,134,4,4,5,darainlkail,de sc,[?],de sc*
+True,134,17,19,20,oseeeyaiin,nc o,[?],nc o*
+True,137,19,19,20,chckhedysaireal,ae du,[?],ae du*
+True,143,27,27,28,keolkedol,iu sl,[?],(ia il*|iu sl|ip ul)
+True,144,15,15,16,lteedytedy,os ae,[?],(os ae*|ou ge|or re)
+True,149,3,3,4,okedysheody,c p,c p*,(c p*|ea ri)
+True,150,27,27,28,ltoryqopchedy,ob re,[?],ob re*
+True,151,40,40,41,daiinarain,n te,[?],n te*
+True,154,33,33,34,ysheeosqokain,rd u,[?],rd u*
+True,155,15,15,16,aiiineodyqotaiin,mi t,[?],mi t*
+True,161,1,1,2,dshedookchedy,ex h,[?],ex h*
+True,161,15,16,17,otedyqokiin,i tq,[?],i tq*
+True,162,10,10,11,shedydaiin,i n,i n*,(i n*|aa cr)
+True,163,28,28,29,qolksol,pr a,[?],pr a*
+True,164,27,27,28,allfcheesy,ab ul,[?],(ab ul*|o zl)
+True,164,30,31,32,psheylsal,be an,[?],be an*
+True,165,17,17,18,qokaiinlsol,t ae,[?],t ae*
+True,165,29,30,31,odarotar,de m,[?],(de|ts) m*
+True,170,9,9,10,qokchedykes,h il,[?],(lp vl*|la il|h il)
+True,171,32,32,33,lteeesdaledy,on de,[?],on de*
+True,173,12,12,13,qoteeolsoleain,iu sn,[?],iu sn*
+True,173,30,31,32,qoleedainqokeedy,du r,[?],du r*
+True,174,28,28,29,lkeedychedain,ss im,[?],(sr em*|ss im)
+True,181,2,2,3,qopcheeyopchy,ru nt,[?],ru nt*
+True,181,9,10,11,lchaiinlcheedal,ca ch,[?],ca ch*
+True,182,31,31,32,araiinaiiredam,ta no,[?],ta no*
+True,184,30,31,32,lseeodyshedy,ad i,[?],(ap re*|ad i)
+True,184,32,34,35,yealqokar,cu m,[?],cu m*
+True,184,34,37,38,lkchedairsaleol,ol ia,[?],ol ia*
+True,185,6,8,9,qokeeyoltedy,s ce,[?],s ce*
+True,191,20,20,21,ytchedalychdor,ss im,[?],ss im*
+True,191,38,39,40,lchedysheey,e t,e t*,(ca ru*|e t)
+True,201,17,17,18,qoaiinqokeedy,ea r,[?],ea r*
+True,201,28,29,30,arokeey,e s,e s*,(ti iu*|e s)
+True,211,24,24,25,amlkedar,o sp,[?],o sp*
+True,212,6,6,7,lsyotos,at us,[?],(mv|at) us*
+True,217,9,9,10,okrkeod,ec in,[?],ec in*
+True,219,1,1,2,shaiinykedo,x ix,[?],x ix*
+True,223,5,5,6,cheoddshs,en er,[?],en er*
+True,224,7,7,8,kaimokeedy,io r,[?],io r*
+True,225,1,1,2,qoyaiin,et o,[?],((mb|et) o*|mi ca)
+True,225,7,8,9,lteedyqokshes,or pl,[?],or pl*
+True,226,4,4,5,chedykcheal,e nu,[?],(e nu*|ea lu)
+True,230,34,36,37,tedyokal,re l,[?],re l*
+True,232,10,10,11,ckhodyodaiin,um ta,[?],um (dr|ta)*
+True,232,21,22,23,airealchdy,qu a,[?],qu a*
+True,237,16,16,17,daiinlkeol,n sa,[?],n sa*
+True,238,4,4,5,otdotaiin,un t,[?],(uf ra*|un t)
+True,240,2,2,3,paiinqokar,ua m,[?],ua m*
+True,246,35,35,36,qokeedykaim,r io,[?],(tu vo*|ts io|r io)
+True,247,23,23,24,okchykeed,g is,[?],(ex is*|g is)
+True,247,27,28,29,dairqokeor,n ti,[?],n ti*
+True,247,29,31,32,qokeosared,to ta,[?],(tu va*|to ta)
+True,247,38,41,42,oteedyoledaiin,r et,[?],r et*
+True,248,12,12,13,ytlkear,ab ie,[?],ab ie*
+True,249,7,7,8,olqokeeod,a tp,[?],a tp*
+True,249,19,20,21,olkainodeody,u ti,[?],u ti*
+True,254,24,25,26,ysheydaiin,re n,[?],(re n*|rp cr)
+True,254,33,35,36,tchdarokaiin,re t,[?],re t*
+True,257,32,32,33,daryeeolar,qu e,[?],(qu es*|qs ms|qu e)
+True,265,6,6,7,chedytshr,e cc,[?],e cc*
+True,266,8,8,9,solesydar,sc e,[?],(sp ge*|sl ce|sc e)
+True,266,10,11,12,shedyleal,i mu,[?],i mu*
+True,267,8,8,9,sheodyotcheeedy,p ro,[?],p ro*
+True,267,10,11,12,kchsalaim,ix io,[?],(nr ao*|ix io)
+True,267,15,17,18,chodyredair,em ol,[?],em ol*
+True,268,17,17,18,dainods,n tr,[?],n tr*
+True,272,19,19,20,lssqokain,ar u,[?],ar u*
+True,272,27,28,29,chedydal,e n,e n*,(ea ca*|e n)
+True,275,8,8,9,ydyqokal,ci l,[?],ci l*
+True,275,25,26,27,oteedyodyeed,r os,[?],r os*
+True,287,11,11,12,dairsheam,n af,[?],n af*
+True,287,29,30,31,shorar,v e,v e*,(ai os*|v e)
+True,289,1,1,2,cheyol,c a,c a*,(ep ce*|c a)
+True,293,33,33,34,seeardar,mr e,[?],(mu te*|mr e)
+True,294,14,14,15,ytamolkeeor,at ur,[?],at ur*
+True,294,19,20,21,ckhdamoiiineey,ur qu,[?],ur qu*
+True,295,5,5,6,orodeor,a ti,[?],(si mi*|a ti)
+True,305,9,9,10,dalmchedy,di e,[?],di e*
+True,306,7,7,8,daiinlsheeor,n er,[?],n er*
+True,313,10,11,12,laiinqoksheo,ma pu,[?],ma pu*
+True,313,21,23,24,qofchedokeedy,ca r,[?],(ca r*|cx ir)
+True,314,7,7,8,sheolchdy,r a,r a*,(au ci*|r a|ap ai)
+True,319,20,20,21,ytgqol,ag a,[?],ag a*
+True,322,12,12,13,torlpchdy,ro xi,[?],ro xi*
+True,327,33,33,34,kcheeodydar,nd e,[?],(nu oe*|np ce|nd e)
+True,335,4,4,5,dchedamaiiinas,po mp,[?],po mp*
+True,336,4,4,5,kedamoteedy,io r,[?],io r*
+True,337,10,10,11,lkcheeodshail,op ac,[?],(os ec*|op ac)
+True,343,14,14,15,darokol,e q,e q*,(e q*|di ie|dg a)
+True,345,19,19,20,chyshedy,et i,[?],et i*
+True,345,28,29,30,qokearoteey,te s,[?],te s*
+True,346,24,25,26,cphmoteees,gi un,[?],gi un*
+True,352,16,16,17,olokar,a m,a m*,(ei is*|a m|eg e)
+True,353,6,6,7,lkchaldar,on e,[?],(sx ae*|od me|on e)
+True,353,10,11,12,sainkshol,m se,[?],m se*
+True,355,22,22,23,araiinqoar,ta es,[?],ta es*
+True,356,19,19,20,airokedy,o c,o c*,(qi ie*|o c)
+True,362,28,28,29,opeedycheol,ur a,[?],(us ia*|ur a)
+True,364,8,8,9,rdqoteos,on io,[?],on io*
+True,365,4,4,5,sholdshaiin,s ea,[?],s ea*
+True,370,2,2,3,qokeedyor,r a,r a*,(ts co*|r a)
+True,370,4,5,6,ycheeodyotain,id u,[?],id u*
+True,372,21,21,22,chrolcheeal,ec am,[?],ec am*
+True,377,3,3,4,saiinkaiin,l ia,[?],l ia*
+True,377,4,5,6,chedyshs,e ar,[?],(ea rr*|e ar)
+True,377,36,38,39,tedchr,ra ec,[?],(ra ec*|rp pc)
+True,379,33,33,34,cthairchedy,la e,[?],la e*
+True,382,15,15,16,pchdydcheear,ti pr,[?],ti pr*
+True,382,21,22,23,qokeedysolkeod,r on,[?],r on*
+True,383,30,31,32,shololeedy,s er,[?],s er*
+True,384,8,8,9,chedyaiirm,e ni,[?],e ni*
+True,392,3,3,4,qoldyoltdar,di ce,[?],di ce*
+True,393,18,18,19,okeedyar,r e,r e*,(es cs*|r e)
+True,395,21,21,22,leorolyor,mi no,[?],mi no*
+True,395,30,32,33,okarshar,m g,m g*,(m g*|ed fs)
+True,397,30,30,31,chckhyqokee,e tu,[?],e tu*
+True,397,31,32,33,sedorshedy,mv i,[?],(mv i*|mx fe)
+True,397,32,34,35,qopoldaiin,re n,[?],(re n*|ri mr)
+True,398,5,5,6,kesdar,il e,[?],(il e*|ip me)
+True,402,16,17,18,kedalsain,is m,[?],(iz ae*|is m)
+True,402,19,21,22,ykeeedotos,ib us,[?],ib us*
+True,402,32,35,36,ainardaiin,o tr,[?],o tr*
+True,403,20,20,21,otyqodam,p er,[?],p er*
+True,403,29,30,31,shalyqokar,aa m,[?],aa m*
+True,405,10,10,11,dalyeodylkeol,vi sa,[?],vi sa*
+True,405,14,15,16,qopchoorchdy,ri gi,[?],ri gi*
+True,406,17,17,18,ckheesshedy,ut i,[?],(uu ge*|ut i)
+True,412,12,12,13,okchdyreedy,b or,[?],b or*
+True,412,17,18,19,okolpaiin,q ua,[?],q ua*
+True,412,22,24,25,sheedykchdy,u ni,[?],(as li*|u ni)
+True,412,27,30,31,chailoteod,ec un,[?],ec un*
+True,413,27,27,28,ytainoair,ae da,[?],ae da*
+True,413,29,30,31,lchearodol,ce te,[?],ce (dd|te)*
+True,415,10,10,11,okyopedol,p ul,[?],p ul*
+True,415,27,28,29,shedyopchaim,i no,[?],i no*
+True,420,11,11,12,shedycpheody,i gi,[?],i gi*
+True,421,10,10,11,oteeyorchaly,s ga,[?],s ga*
+True,422,31,32,33,opgsched,ug la,[?],ug la*
+True,424,32,33,34,aiiineeylkeedar,mu sm,[?],mu sm*
+True,426,11,11,12,chedyshar,e g,e g*,(ea rs*|e g)
+True,428,11,11,12,qokchdydaiin,b n,b n*,(ln cr*|b n)
+True,433,7,7,8,lchaiintcheoy,ca rb,[?],ca rb*
+True,433,11,12,13,ordorod,a bi,[?],(sn si*|sf oi|a bi|sm dn)
+True,434,19,19,20,shckheslchedy,fl e,[?],fl e*
+True,434,21,22,23,qokalshey,l i,l i*,(td ee*|l i)
+True,436,29,29,30,ocholqokeedy,ce r,[?],ce r*
+True,444,13,13,14,qotedyopeols,i ug,[?],i ug*
+True,444,37,38,39,chckhylchey,e c,e c*,(e c*|ay c)
+True,445,37,37,38,ololkal,a l,a l*,(ei sn*|ee in|a l)
+True,446,29,29,30,cthedpcheey,la tu,[?],la tu*
+True,446,31,32,33,ykeeedyqokey,io v,[?],io v*
+True,447,4,4,5,chschees,er et,[?],er et*
+True,451,18,18,19,shedolshedy,al i,[?],(ax ee*|al i|aa ie)
+True,453,5,5,6,darotaiin,e t,e t*,(di ra*|e t)
+True,453,11,13,14,okainted,u ra,[?],u ra*
+True,454,3,3,4,qokarpal,m un,[?],m un*
+True,454,7,8,9,ododyain,tm o,[?],(ti ce*|tm o|dn oe)
+True,455,1,1,2,dleoor,qu a,[?],(qp do*|qu a)
+True,465,22,22,23,qdaiiinyshor,mf ro,[?],mf ro*
+True,471,23,23,24,qokedychedy,i e,i e*,(ta ie*|i e)
+True,474,34,34,35,koyolkedal,ib us,[?],ib us*
+True,475,5,5,6,sheedydain,u n,u n*,(as cm*|u n)
+True,475,10,11,12,otaiinkoiin,t in,[?],t in*
+True,479,24,24,25,orotain,a u,a u*,(si re*|a u)
+True,480,12,12,13,cheedarqotary,em it,[?],em it*
+True,480,15,16,17,olyardy,ns n,[?],(et ti*|nd oi|ns n)
+True,481,2,2,3,tcheeqokar,ru m,[?],ru m*
+True,481,13,14,15,olkedalqoky,us p,[?],us p*
+True,489,17,17,18,ytanchedy,as e,[?],as e*
+True,489,31,32,33,sedyolkeey,me s,[?],me s*
+True,491,6,6,7,oloksdy,a ev,[?],(ei iv*|eg mi|a ev)
+True,492,2,2,3,qokcheykeod,f in,[?],(lp in*|f in)
+True,494,31,31,32,qokeedykedal,r is,[?],(ts is*|tu vs|r is)
+True,495,20,20,21,chcthedary,sp o,[?],(sp (mt|vy|dt)*|sa tt|sz ot|sp o)
+True,495,30,31,32,ysholseey,re mu,[?],(ri au*|re mu)
+True,502,25,25,26,ytgoleeor,ag er,[?],ag er*
+True,502,34,35,36,shedyldy,i mi,[?],i mi*
+True,510,29,29,30,cheeortey,er re,[?],er re*
+True,523,8,8,9,oltedaiinkd,ct in,[?],ct in*
+True,529,35,35,36,shedypcho,i ti,[?],(aa li*|i ti)
+True,530,29,29,30,qolledy,a me,[?],a me*
+True,532,5,5,6,tchairchckhy,ra e,[?],ra e*
+True,538,35,36,37,keedyqotedy,ir i,[?],ir i*
+True,540,9,9,10,dallkeeos,n sd,[?],(db id*|n sd)
+True,548,13,13,14,cheesraiin,et i,[?],et i*
+True,549,16,16,17,darokar,e m,e m*,(e m*|di is|dg e)
+True,550,31,31,32,oteyshedy,v i,v i*,(v i*|up re)
+True,551,11,11,12,chedysoledaiin,e st,[?],e st*
+True,557,17,17,18,dsheedydar,er e,[?],(es ce*|er e)
+True,558,5,5,6,qokeeychey,s c,s c*,(tu ie*|s c)
+True,559,5,5,6,olkeodysheckhy,ui b,[?],ui b*
+True,560,6,6,7,opchedaiinshey,nt i,[?],nt i*
+True,560,10,11,12,qokchodalyor,li vo,[?],(li vo*|li ho)
+True,565,16,16,17,lkeeosshedain,sd am,[?],(sd am*|ss gm)
+True,568,21,21,22,chcthdardal,se n,[?],(sn ta*|se n)
+True,575,30,30,31,qokodal,ti n,[?],(mg (da|tn)*|ti n|ti o)
+True,576,7,7,8,okshalchody,on em,[?],(od cm*|on em)
+True,577,1,1,2,rcheartal,te rn,[?],te rn*
+True,577,2,3,4,olchiirchedy,ag e,[?],ag e*
+True,577,6,8,9,orqoeeody,a ed,[?],a ed*
+True,578,4,4,5,oteedyteedy,us ar,[?],(us ar*|r rr|uu gr)
+True,579,3,3,4,qokeedysorain,r te,[?],r te*
+True,579,15,16,17,okainaiiinod,u mi,[?],u mi*
+True,581,26,26,27,seardaiin,me n,[?],(me n*|mp tr)
+True,585,14,14,15,ainykcheeo,o ls,[?],o ls*
+True,586,32,32,33,qoltsheey,a cu,[?],a cu*
+True,587,13,13,14,tmqokar,ri m,[?],ri m*
+True,587,29,30,31,ocheesain,cu m,[?],(cp qe*|cu m|ct o)
+True,593,4,4,5,chckhysolr,e sc,[?],e sc*
+True,593,31,33,34,opchylaiin,nt ma,[?],(nt ma*|ny o)
+True,594,22,22,23,sheedainolkeedy,au r,[?],au r*
+True,595,5,5,6,tchdyorchedam,ri go,[?],ri go*
+True,595,14,15,16,qordyold,pi en,[?],pi en*
+True,603,22,22,23,odeeosraiin,td i,[?],td i*
+True,604,33,33,34,seedarlsy,mm at,[?],mm (mv|at)*
+True,605,8,8,9,okdrchaiin,en ta,[?],en ta*
+True,605,15,16,17,shedyopchedaiin,i nt,[?],i nt*
+True,606,3,3,4,cpheedyshedy,gr i,[?],(gs re*|gr i)
+True,606,14,15,16,rdamoeor,or di,[?],or di*
+True,606,29,31,32,qokedyotody,i um,[?],i um*
+True,607,4,4,5,cheyoteed,c us,[?],c us*
+True,608,19,19,20,cthereeo,lp os,[?],lp os*
+True,608,25,26,27,qopoqoro,ri pi,[?],ri pi*
+True,613,4,4,5,rchealolkeedy,tu r,[?],tu r*
+True,617,26,26,27,sheeychal,t en,[?],(au in*|t en)
+True,618,12,12,13,sedartdal,mp ra,[?],mp ra*
+True,624,36,36,37,qotesqokal,il l,[?],il l*
+True,626,9,9,10,aryeeyqoteey,bu s,[?],bu s*
+True,626,11,12,13,qokarkeody,m ii,[?],m ii*
+True,626,12,14,15,soledyaredar,se tp,[?],se tp*
+True,628,4,4,5,shedyolyain,i ne,[?],i ne*
+True,628,22,23,24,chckheealoteey,am s,[?],am s*
+True,629,5,5,6,otedainol,um a,[?],um a*
+True,629,11,12,13,qokalotdain,l um,[?],l um*
+True,635,22,22,23,okaiirpedaiin,ec ut,[?],ec ut*
+True,636,2,2,3,qokaiinchdam,t er,[?],t er*
+True,637,2,2,3,lshdaiinqoteedaiin,er il,[?],er il*
+True,638,3,3,4,qokaintaiin,u ra,[?],u ra*
+True,638,5,6,7,ydyotal,ci l,[?],ci l*
+True,639,12,12,13,olkeeorraiin,ur i,[?],ur i*
+True,639,32,33,34,dysoleey,n su,[?],n su*
+True,640,10,10,11,oreedqoky,ss p,[?],ss p*
+True,646,5,5,6,solkoosan,oi ns,[?],oi ns*
+True,654,12,12,13,otchairar,ra e,[?],(ux qs*|ra e)
+True,655,28,29,30,okalaiin,l o,l o*,(l o*|ed ma)
+True,656,26,26,27,qopedledy,ra me,[?],(rp qe*|ra me)
+True,656,27,28,29,qokdainales,tm al,[?],tm al*
+True,658,14,14,15,qodaiinqokaiin,er t,[?],er t*
+True,659,39,39,40,teodcheol,rn a,[?],(rn a*|ru pa)
+True,664,10,10,11,ykarol,is a,[?],(id oe*|is a)
+True,665,8,8,9,olkaiinokiiin,t ef,[?],t ef*
+True,669,12,12,13,qokeorsoler,ti sh,[?],ti sh*
+True,675,33,33,34,saleainlkedy,in se,[?],in se*
+True,676,24,24,25,otchychedy,g e,g e*,(g e*|ux ie)
+True,679,6,6,7,qokearolkaiin,te t,[?],te t*
+True,679,7,8,9,qokedyopchar,i ns,[?],i ns*
+True,680,27,27,28,otmkchol,ui ne,[?],ui ne*
+True,686,8,8,9,qopchamlchedy,rt e,[?],rt e*
+True,687,7,7,8,shedypar,i us,[?],i us*
+True,688,11,11,12,otsheodypchair,di ta,[?],(dn la*|di ta)
+True,688,21,22,23,daiindaro,n di,[?],n di*
+True,688,33,36,37,chedyqockhain,e ve,[?],e ve*
+True,694,15,15,16,aldaiinolkedy,ar d,[?],ar d*
+True,695,7,7,8,oleealytoly,em ad,[?],em ad*
+True,695,9,10,11,otedysheey,i t,i t*,(i t*|ua ru)
+True,696,12,12,13,ledarqokeedy,mp r,[?],mp r*
+True,697,9,9,10,chedyoeor,e di,[?],e di*
+True,703,2,2,3,teomlkcheedy,rb or,[?],rb or*
+True,703,17,18,19,fcheeoolchdam,us ar,[?],us ar*
+True,705,32,33,34,ainqoreor,o pi,[?],o pi*
+True,711,35,35,36,oliinqokain,eq u,[?],eq u*
+True,715,4,4,5,dleallshdy,qu ei,[?],qu ei*
+True,720,1,1,2,otsheedainqokeedy,du r,[?],du r*
+True,720,33,34,35,lsharqokaiis,es tv,[?],es tv*
+True,724,8,8,9,otdaiinol,ur a,[?],ur a*
+True,728,20,20,21,qopcheeyleoly,ru mp,[?],ru mp*
+True,731,11,11,12,pallkain,un d,[?],un d*
+True,731,31,32,33,soleainotdaly,sn ul,[?],sn ul*
+True,732,2,2,3,ralcphm,on gi,[?],on gi*
+True,732,28,29,30,aiinpchdy,o ti,[?],o ti*
+True,733,17,17,18,cheeyshedy,d i,d i*,(d i*|eu re)
+True,740,2,2,3,solkeedyqokaiin,or t,[?],or t*
+True,742,10,10,11,oldeedy,a mr,[?],a mr*
+True,742,16,17,18,soledaraiin,sp o,[?],(sa ta*|sz i|sp da|sp o)
+True,744,8,8,9,saleoyqoteedy,ib r,[?],ib r*
+True,752,29,29,30,kchdysod,ni mi,[?],ni (mi|zn)*
+True,753,4,4,5,pairledain,ua mm,[?],ua mm*
+True,753,16,17,18,otedylke,i sp,[?],i sp*
+True,755,15,15,16,olkalkeeedy,l io,[?],(l io*|ud so)
+True,755,31,32,33,opesckhedal,ul us,[?],ul us*
+True,760,4,4,5,darled,e ma,[?],e ma*
+True,760,24,25,26,dcheodypcheey,pi tu,[?],(pn lu*|pi tu)
+True,767,12,12,13,qoarchey,es c,[?],(es c*|ed te)
+True,768,28,29,30,lyeolqokal,fa l,[?],fa l*
+True,769,10,10,11,chedyqotoiin,e in,[?],e in*
+True,769,21,22,23,qokeeyofcheedaiin,s pl,[?],s pl*
+True,769,30,32,33,darqopdaiin,e rr,[?],e rr*
+True,771,2,2,3,sheodyshees,p at,[?],(an rt*|p at)
+True,771,6,7,8,darofchedair,e pl,[?],(di ul*|e pl)
+True,778,18,18,19,opedaiinytal,ut an,[?],ut an*
+True,779,14,14,15,karchctheody,is si,[?],is si*
+True,781,29,29,30,otaldar,l e,l e*,(ud me*|l e)
+True,787,1,1,2,shckhdallkedaiin,fa st,[?],fa st*
+True,787,17,18,19,shdalqokeey,aa s,[?],aa s*
+True,787,22,24,25,okalpan,l us,[?],l us*
+True,787,27,30,31,qopchschedy,rr e,[?],(rx le*|rr e)
+True,788,6,6,7,kedaiiinsheedy,iq u,[?],iq u*
+True,789,30,30,31,soralroiin,tn on,[?],tn on*
+True,790,5,5,6,ykdyokcheed,ii ns,[?],ii ns*
+True,791,24,24,25,orqockhey,a ve,[?],a ve*
+True,796,9,9,10,otedyotcheey,i ru,[?],i ru*
+True,796,13,14,15,okeeyolcheed,s as,[?],s as*
+True,796,20,22,23,chedyolcheeor,e ar,[?],e ar*
+True,798,28,28,29,chckhytcheody,e ri,[?],e ri*
+True,799,18,18,19,otchmral,ri on,[?],ri on*
+True,805,28,28,29,qotedyshedy,i i,i i*,(ia re*|i i)
+True,805,32,33,34,sokgqokedy,yg i,[?],yg i*
+True,806,20,20,21,otaintor,u ro,[?],u ro*
+True,809,12,12,13,lsorychedy,ab e,[?],(ab e*|ao ie)
+True,810,3,3,4,ofcheeydy,pu n,[?],(pu ci*|pu n)
+True,810,20,21,22,otalol,l a,l a*,(ud me*|l a)
+True,814,24,24,25,qokeedyoledal,r es,[?],r es*
+True,814,28,29,30,olkarsheoy,m ab,[?],(m ab*|ud fb)
+True,816,11,11,12,dartedal,e rs,[?],e rs*
+True,816,34,35,36,alainlkain,ae d,[?],ae d*
+True,825,20,20,21,cheeyal,d o,d o*,(eu cn*|d o)
+True,826,3,3,4,cheeychody,d em,[?],(d em*|eu im)
+True,832,1,1,2,dareodylkom,di st,[?],di st*
+True,832,10,11,12,qokainshcthe,u mp,[?],u mp*
+True,832,13,15,16,teeolqokar,ru m,[?],ru m*
+True,832,15,18,19,otshodolydy,di ni,[?],di ni*
+True,833,15,15,16,yaimdar,co e,[?],co e*
+True,834,11,11,12,qokeeyredar,s op,[?],s op*
+True,840,7,7,8,shcthalyytchar,ma ss,[?],ma ss*
+True,840,28,29,30,ydyoky,ci p,[?],ci p*
+True,840,30,32,33,qokaiinqockhdy,t vi,[?],t vi*
+True,841,27,27,28,qockhdarshdor,ve am,[?],ve am*
+True,843,4,4,5,okshoiinchan,on es,[?],on es*
+True,843,6,7,8,qockhdalshor,va v,[?],va v*
+True,843,13,15,16,olodyosheody,em fi,[?],em fi*
+True,843,19,22,23,otedyshody,i q,i q*,(i q*|ua rm)
+True,849,13,14,15,sheyaiires,i nl,[?],i nl*
+True,850,8,8,9,ofchdamaiin,pr o,[?],pr o*
+True,851,5,5,6,dalpchol,n te,[?],(n te*|md xe)
+True,852,19,20,21,saiinopdam,l ur,[?],l ur*
+True,853,13,13,14,dyychol,n ie,[?],n ie*
+True,860,7,7,8,darorchaiin,e ga,[?],(do ea*|di ta|e ga)
+True,860,10,11,12,tdalqokaiin,ra t,[?],ra t*
+True,860,33,35,36,sedyolkeedy,me r,[?],me r*
+True,862,26,26,27,qolshedyysheeey,xe rc,[?],xe rc*
+True,862,33,34,35,otardar,m e,m e*,(ud oe*|m e)
+True,863,17,17,18,qokeedyqotedal,r is,[?],r is*
+True,863,32,33,34,aramoiinyr,tt hy,[?],tt hy*
+True,870,15,15,16,sheedychol,u a,u a*,(as ie*|u a)
+True,870,26,27,28,ytodylsod,am ai,[?],am ai*
+True,871,10,10,11,qokaiinoshor,t fo,[?],t fo*
+True,871,29,30,31,osheesyy,fl o,[?],(fu gt*|ft ct|fl o)
+True,873,8,8,9,lsharofchedy,es pe,[?],es pe*
+True,878,31,31,32,olkainyam,u ct,[?],u ct*
+True,879,30,30,31,qokaroshey,m fe,[?],m fe*
+True,880,30,30,31,sarorchey,vo c,[?],(vi te*|vo c|c ge)
+True,881,26,26,27,otedallke,us sp,[?],us sp*
+True,882,9,9,10,daiinqoteols,n ig,[?],n ig*
+True,886,23,24,25,ycheoshol,iu s,[?],(ip fe*|iu s)
+True,886,33,35,36,daiinaree,n tu,[?],n tu*
+True,887,11,11,12,daryeoolchody,qu am,[?],qu am*
+True,888,26,26,27,yeeedyqokeey,co s,[?],co s*
+True,889,3,3,4,qokeeyshckheol,s fa,[?],s fa*
+True,889,6,7,8,aiireesolchaiir,nt ac,[?],(nt ac*|nu gc)
+True,894,12,12,13,okeeyol,s a,s a*,(eu ce*|s a)
+True,896,20,20,21,shodysheedy,q u,q u*,(q u*|ai rr)
+True,901,36,36,37,chedyqopchaiin,e ra,[?],e ra*
+True,902,10,10,11,lkainareear,d tr,[?],d tr*
+True,903,26,26,27,qofcheeedyykchor,co lo,[?],co lo*
+True,903,27,28,29,tdydleey,ri qu,[?],ri qu*
+True,903,28,30,31,cholar,a e,a e*,(ei ms*|a e)
+True,904,35,35,36,osedyqdol,ne md,[?],ne md*
+True,909,23,23,24,sheeyksho,t si,[?],t si*
+True,909,27,28,29,pchdarsheol,te r,[?],te r*
+True,910,22,22,23,chaiirolkaiin,ec t,[?],ec t*
+True,910,24,25,26,lsedyyeos,ae co,[?],ae co*
+True,911,30,30,31,rchalydaiin,ta n,[?],(tn cr*|ta n|td fr|ox hr)
+True,912,15,15,16,sheedycthol,u le,[?],u le*
+True,912,26,27,28,dairokedain,n em,[?],(fi im*|n em)
+True,916,6,6,7,otedaiinokody,ut em,[?],ut em*
+True,916,13,14,15,olsheeodyor,id a,[?],(iu oo*|ip co|id a)
+True,919,31,31,32,tmotchaly,ri ra,[?],ri ra*
+True,920,19,19,20,lsaiiinqokeedy,ac r,[?],ac r*
+True,920,22,23,24,lkeesor,st a,[?],(sp qo*|su (mo|zc)|st a)
+True,926,14,14,15,sheeychedy,t e,t e*,(t e*|au ie)
+True,930,30,30,31,rdainkcheor,om ni,[?],om ni*
+True,931,10,10,11,chcthaimkshey,so se,[?],so se*
+True,940,11,11,12,chedydaiin,e n,e n*,(e n*|ea cr)
+True,946,20,21,22,kchosoliin,ni sq,[?],(ns eq*|ni sq)
+True,947,28,28,29,dairokchedy,n h,n h*,(fi ne*|fg e|n h)
+True,947,34,35,36,darsain,e m,e m*,(e m*|dr o)
+True,951,15,15,16,olkainoldo,u ef,[?],u ef*
+True,951,21,22,23,reedaiinypcheeol,ol lu,[?],ol lu*
+True,965,24,24,25,shedydal,i n,i n*,(aa ca*|i n)
+True,966,1,1,2,okedoofchain,ex pe,[?],ex pe*
+True,968,26,26,27,otedairotedy,ul i,[?],ul i*
+True,974,5,6,7,ofeedshedal,qu es,[?],(qs as*|qu es)
+True,976,8,8,9,rcheedyol,tr a,[?],(ts ce*|tr a)
+True,978,4,4,5,lchealqotaiin,cu t,[?],cu t*
+True,982,11,11,12,olchrshedy,ac i,[?],(ac i*|ex fe)
+True,982,12,13,14,schdypchair,li ta,[?],(li ta*|ln la)
+True,982,26,28,29,chedydaiin,e n,e n*,(e n*|ea cr)
+True,984,19,19,20,okeedyqoedar,r ep,[?],r ep*
+True,985,5,5,6,dalqolchain,n be,[?],n be*
+True,985,8,9,10,olsharchey,is c,[?],(id te*|is c)
+True,985,22,24,25,sheyolkdor,i um,[?],i um*
+True,993,8,8,9,qokaiinytail,t ac,[?],t ac*
+True,994,20,20,21,osedoropeesy,nv ul,[?],nv ul*
+True,994,23,24,25,tootchdy,ri b,[?],ri b*
+True,1000,2,2,3,oreoraireey,si qu,[?],si qu*
+True,1001,17,17,18,pchdyksheos,ti so,[?],ti so*
+True,1001,28,29,30,cphalchdy,gn a,[?],(gd ci*|gn a)
+True,1007,28,29,30,cthododdal,li ta,[?],li ta*
+True,1008,18,18,19,okedykary,c it,[?],(ea it*|c it|ep vt)
+True,1009,30,30,31,qokarchdy,m a,m a*,(td ti*|m a)
+True,1011,22,22,23,qokchedyor,h a,h a*,(la co*|h a)
+True,1012,32,32,33,qokeykoly,v id,[?],(tp id*|v id)
+True,1017,33,33,34,ypchoksolkeor,lg oi,[?],lg oi*
+True,1018,14,14,15,oltdaiiinchedy,cf e,[?],cf e*
+True,1019,28,28,29,chedychees,e et,[?],(e et*|ea it)
+True,1020,14,14,15,ykalotchy,in g,[?],in g*
+True,1021,3,3,4,aiiindarokchair,me na,[?],me na*
+True,1027,14,14,15,qolkchedam,a no,[?],(a no*|mi oo)
+True,1027,26,27,28,qoarqoky,es p,[?],es p*
+True,1027,31,33,34,odeeyqotar,tu m,[?],tu m*
+True,1028,35,35,36,keedychedy,ir e,[?],(ir e*|is ie)
+True,1029,12,12,13,shomlshdam,at er,[?],at er*
+True,1029,30,31,32,ckhoiincheey,un d,[?],un d*
+True,1039,14,14,15,tchdorol,rm a,[?],(rn se*|rx be|rf oe|rm a)
+True,1042,20,20,21,otesoly,ul et,[?],(up (md|st)*|ul et)
+True,1047,7,7,8,tchedsolar,ra ss,[?],(ra ss*|rz es)
+True,1047,22,23,24,saleainokeaiin,in eh,[?],in eh*
+True,1047,24,26,27,ochamlkchy,ct ot,[?],ct ot*
+True,1049,6,6,7,kanshol,is s,[?],is s*
+True,1055,6,6,7,kshaiinsshdy,sa gi,[?],sa gi*
+True,1055,11,12,13,resylsedair,oc al,[?],oc al*
+True,1055,24,26,27,lchdaiinchedy,cr e,[?],cr e*
+True,1055,26,29,30,qokedyoltaim,i co,[?],i co*
+True,1057,23,23,24,cthordain,lo n,[?],(li om*|lo n)
+True,1058,26,26,27,shiinokain,aq u,[?],aq u*
+True,1059,35,37,38,qokcheylkches,f ol,[?],f ol*
+True,1066,14,15,16,darpchdy,e ti,[?],e ti*
+True,1066,23,25,26,shedyshedar,i ap,[?],(i ap*|aa rp)
+True,1066,33,36,37,raiinlchol,i ce,[?],i ce*
+True,1074,4,4,5,shedyy,i o,i o*,(aa ct*|i o)
+True,1074,21,22,23,qoteoyqokain,ib u,[?],ib u*
+True,1080,6,7,8,tshainqolchaiin,ce ba,[?],ce ba*
+True,1080,18,20,21,seardaiin,me n,[?],(me n*|mp tr)
+True,1081,25,25,26,chcharedy,ex te,[?],ex te*
+True,1084,8,8,9,sheodyotchor,p ro,[?],p ro*
+True,1084,15,16,17,yteeychey,au c,[?],(au ie*|au c)
+True,1084,22,24,25,aireseo,o qu,[?],(o qu*|qp mu)
+True,1085,16,16,17,ykeolar,ia e,[?],(ip es*|iu ms|ia e)
+True,1086,30,30,31,cphdyaiirey,gi ne,[?],gi ne*
+True,1092,25,25,26,otyry,p ot,p ot*,(p ot*|uy o)
+True,1094,23,23,24,sheskedaiiin,al iq,[?],(al iq*|ap yq)
+True,1099,9,9,10,pesotaiin,ul t,[?],ul t*
+True,1101,40,40,41,ockhealfeeol,lu xu,[?],lu xu*
+True,1102,1,1,2,okedylsear,c ae,[?],c ae*
+True,1103,7,7,8,cthochcthaiin,li sa,[?],li sa*
+True,1103,11,12,13,qokearolyeeeody,te nd,[?],te nd*
+True,1107,9,10,11,olkairshody,ua q,[?],ua q*
+True,1107,20,22,23,oteeescheey,un d,[?],un d*
+True,1110,35,35,36,oteeydleedain,s qu,[?],s qu*
+True,1118,31,32,33,qolcheeyshedy,bu i,[?],(bu re*|bu i)
+True,1119,9,9,10,yteedarotol,am q,[?],am q*
+True,1120,27,28,29,olshallshod,in ei,[?],in ei*
+True,1121,23,23,24,ltesykeol,ol ia,[?],(ol ia*|oc ia)
+True,1122,12,12,13,qotedalsheol,is r,[?],(iz ea*|is r)
+True,1123,10,12,13,yeeyshedy,cu i,[?],(cu i*|cu re)
+True,1128,11,11,12,qokainocthain,u be,[?],u be*
+True,1128,35,36,37,aiinqopcheor,o ri,[?],o ri*
+True,1133,12,12,13,shedyaiin,i o,i o*,(aa ca*|i o)
+True,1139,2,2,3,otarodys,m or,[?],m or*
+True,1139,14,15,16,soleesqokol,st q,[?],st q*
+True,1141,6,6,7,lcheedainlody,cu mm,[?],cu mm*
+True,1144,4,4,5,lkchossolaly,os sa,[?],os sa*
+True,1149,4,4,5,darkeed,e is,[?],e is*
+True,1149,7,8,9,oaiinschdal,da la,[?],da la*
+True,1149,11,13,14,ychoiinchey,in c,[?],in c*
+True,1149,27,30,31,yaiiinoteeo,cc us,[?],cc us*
+True,1151,17,17,18,olyeedyreom,nr ob,[?],nr ob*
+True,1157,5,5,6,opchylyeedy,nt fr,[?],(nt fr*|ny cr)
+True,1157,22,23,24,sheedyqokdair,u to,[?],u to*
+True,1159,19,19,20,sheckhydshal,b en,[?],b en*
+True,1160,3,3,4,shctheolals,mu mq,[?],(mp eq*|mu mq|ma ar)
+True,1161,23,24,25,sheedydaiin,u n,u n*,(as cr*|u n)
+True,1169,37,37,38,qokeodychor,ti d,[?],(tn io*|ti d)
+True,1170,23,23,24,dcheedyalain,pr ae,[?],pr ae*
+True,1176,20,20,21,kchaindytedol,ne gl,[?],ne gl*
+True,1178,19,19,20,oleeeschedy,en e,[?],en e*
+True,1180,11,11,12,qokeeykeor,s ii,[?],(tu ii*|s ii)
+True,1180,22,23,24,kshoddaiin,si n,[?],(si n*|si mr)
+True,1187,21,21,22,oteyqooiin,v en,[?],v en*
+True,1188,1,1,2,cheyodyal,c on,[?],c on*
+True,1190,18,18,19,opostedam,us ro,[?],us ro*
+True,1191,7,7,8,otainaldar,u ae,[?],u ae*
+True,1192,11,11,12,octheocthdy,bu li,[?],(bp bi*|bu li)
+True,1199,9,9,10,otcheoqokar,ru m,[?],ru m*
+True,1199,18,19,20,tchylses,rt al,[?],(rt al*|ry ml)
+True,1199,22,24,25,okalkedal,l is,[?],(l is*|ed ss)
+True,1199,35,38,39,cheeyto,d ri,[?],(eu ai*|d ri)
+True,1200,5,5,6,darotsheey,e du,[?],(di cu*|e du)
+True,1201,32,33,34,daraiinqokar,da m,[?],da m*
+True,1210,30,30,31,okaiindleal,t qu,[?],t qu*
+True,1211,16,16,17,qolfchees,a ut,[?],(a ut*|mi zt)
+True,1212,6,6,7,olchalqokaiin,an t,[?],an t*
+True,1214,15,15,16,opchychedy,nt e,[?],(nt e*|ux ie)
+True,1214,17,18,19,kyaiin,it o,[?],it o*
+True,1219,5,5,6,qopairykcheody,ra li,[?],ra li*
+True,1220,18,18,19,okedylsedy,c ae,[?],c ae*
+True,1220,22,23,24,kchdyqokaiin,ni t,[?],ni t*
+True,1224,5,5,6,otainshctheedy,u mr,[?],u mr*
+True,1225,14,14,15,shedyqokeedain,i tu,[?],i tu*
+True,1225,36,37,38,chodydalo,em di,[?],em di*
+True,1226,16,16,17,opcheeskar,nt is,[?],(nu ys*|nt is)
+True,1233,10,10,11,sheeypar,t us,[?],t us*
+True,1234,10,10,11,kainokeey,ie s,[?],ie s*
+True,1235,21,21,22,qokdarqokeedy,te r,[?],te r*
+True,1240,5,5,6,opchdorcheeos,nm ed,[?],(nf td*|nm ed|nn gd)
+True,1240,24,25,26,okchalsokain,nq u,[?],(nn ye*|nq u)
+True,1241,14,14,15,ddalqolkeal,ma pu,[?],ma pu*
+True,1241,23,24,25,osolchaim,ni co,[?],(ne eo*|ni co|dr ao)
+True,1242,1,1,2,chckheypo,d ui,[?],d ui*
+True,1242,11,12,13,olkeeychol,s a,s a*,(uu ie*|s a)
+True,1243,1,1,2,qokeedyolg,r eg,[?],r eg*
+True,1244,4,4,5,solkeedtsheody,os ci,[?],os ci*
+True,1251,32,32,33,shckhysolkody,c om,[?],c om*
+True,1252,7,8,9,ollchdaiin,a cr,[?],(eb er*|a cr)
+True,1253,2,2,3,tdalchdo,ra ef,[?],ra ef*
+True,1253,5,6,7,qokaintair,u ra,[?],u ra*
+True,1254,2,3,4,teeockhedal,rs us,[?],(rs us*|ru ls)
+True,1255,14,14,15,qokeeylkche,s op,[?],s op*
+True,1256,26,26,27,toroddy,ro ti,[?],ro ti*
+True,1260,15,15,16,peorarey,ui te,[?],ui te*
+True,1260,24,25,26,olcheyyoiiin,ae cq,[?],ae cq*
+True,1261,8,8,9,qokaiinodydam,t or,[?],t or*
+True,1262,18,18,19,keeochol,is a,[?],(is a*|iu ce)
+True,1263,8,8,9,okchedaiinsolky,nt ot,[?],nt ot*
+True,1264,29,30,31,otylchedy,p e,p e*,(uy e*|p e)
+True,1271,5,5,6,lkodlsain,si ae,[?],si ae*
+True,1271,18,19,20,ranol,os a,[?],os a*
+True,1277,28,28,29,sheeesshey,an i,[?],an i*
+True,1278,28,28,29,shdainchey,am c,[?],am c*
+True,1279,4,4,5,otainlsd,u mv,[?],u (mv|an)*
+True,1279,18,19,20,ocheosdain,co n,[?],(cu mm*|cp nm|co n)
+True,1279,24,26,27,lkeyshor,se v,[?],(se v*|sp ro)
+True,1281,11,11,12,okarshedy,m i,m i*,(m i*|ed fe)
+True,1281,23,25,26,okarrshedam,m fo,[?],m fo*
+True,1286,36,36,37,sheolsair,r ma,r ma*,(au aa*|r ma|ap za|ag o)
+True,1287,6,6,7,okedylshair,c ea,[?],c ea*
+True,1287,32,33,34,reeorqotedy,or i,[?],or i*
+True,1290,3,3,4,dalsaredy,n ve,[?],((mq|dr) te*|n ve)
+True,1294,27,27,28,sareodychcthaiin,vi sa,[?],vi sa*
+True,1297,21,21,22,oleedaiinchol,el a,[?],el a*
+True,1298,19,19,20,otedyosam,i nt,[?],i nt*
+True,1298,26,27,28,sheedysheol,u r,u r*,(as ra*|u r)
+True,1304,2,2,3,qoolsolkear,eq ue,[?],(eq ue*|ee oe)
+True,1304,7,8,9,tsheeyqotal,cu l,[?],cu l*
+True,1304,16,18,19,qoteedyqotl,r ib,[?],r ib*
+True,1304,21,24,25,ckheeodokeeor,up er,[?],up er*
+True,1304,28,32,33,lpchedarololy,xp ed,[?],xp ed*
+True,1304,29,34,35,keeedfcheed,ib us,[?],ib us*
+True,1305,5,5,6,salaimtedal,io rs,[?],io rs*
+True,1305,21,22,23,olotchdy,a b,a b*,(ei ri*|a b)
+True,1309,9,9,10,ainytcheol,o sa,[?],o sa*
+True,1315,26,26,27,dshdaiinoty,er p,[?],er p*
+True,1316,5,5,6,oriinotear,sq ue,[?],sq ue*
+True,1316,9,10,11,qokeeychedy,s e,s e*,(tu ie*|s e)
+True,1318,6,6,7,chdydaledy,a de,[?],a de*
+True,1318,24,25,26,saiinorol,l se,[?],l se*
+True,1322,38,39,40,sheedydaiin,u n,u n*,(as cr*|u n)
+True,1323,6,6,7,oloked,a ea,[?],(ei ia*|a ea)
+True,1323,16,17,18,otsheoopcheeody,du nd,[?],du nd*
+True,1323,31,33,34,lkedchey,sa c,[?],(sa c*|sp pe)
+True,1325,12,12,13,qolchorqokeedy,bo r,[?],bo r*
+True,1330,16,16,17,ykeeosokedam,id eo,[?],(id eo*|is yo)
+True,1330,22,23,24,olshodyolcho,im ai,[?],im ai*
+True,1331,23,23,24,otedyqokair,i ta,[?],i ta*
+True,1333,20,20,21,areeyshcthdar,tu me,[?],tu me*
+True,1334,35,35,36,qokololkair,q ua,[?],q ua*
+True,1335,30,30,31,cheolodaiiin,a df,[?],a (df|tc)*
+True,1348,27,27,28,sheeosychaim,ad io,[?],ad io*
+True,1349,18,18,19,aiintshedol,o cl,[?],o cl*
+True,1351,26,26,27,okeddar,ea e,[?],(ep me*|ea e)
+True,1352,4,4,5,oparyqol,ut a,[?],ut a*
+True,1352,12,13,14,keedaiinqokal,il l,[?],il l*
+True,1352,20,22,23,opedyqotey,ue v,[?],ue v*
+True,1356,32,32,33,ychomshedy,it i,[?],it i*
+True,1357,12,12,13,cheamol,ef a,[?],ef a*
+True,1358,23,23,24,ysheeolqokeey,ru s,[?],ru s*
+True,1358,29,30,31,ychodychdy,im a,[?],(ii ii*|im a)
+True,1358,36,38,39,daredyqokar,de m,[?],de m*
+True,1367,7,7,8,solkeedyotain,or u,[?],or u*
+True,1368,26,26,27,ytchedaiinpchedy,st te,[?],st te*
+True,1368,30,31,32,okeedychedy,r e,r e*,(es ie*|r e)
+True,1370,6,6,7,leamqol,mf a,[?],mf a*
+True,1370,17,18,19,okaiinopeeo,t us,[?],t us*
+True,1371,1,1,2,pchedyqoteedy,te r,[?],te r*
+True,1372,16,16,17,okarreeody,m od,[?],m od*
+True,1372,25,26,27,kcheeeodyar,nd e,[?],nd e*
+True,1376,26,26,27,qotedainol,im a,[?],im a*
+True,1377,13,13,14,laiinotol,ma q,[?],ma q*
+True,1377,27,28,29,qokytor,p ro,[?],(mg ao*|p ro)
+True,1379,5,5,6,salaryokch,it ex,[?],it ex*
+True,1379,32,33,34,daryeeychedy,qu e,[?],(qu ie*|qu e)
+True,1381,9,9,10,darshckhes,e fl,[?],e fl*
+True,1381,35,36,37,solchedamtedy,go re,[?],go re*
+True,1382,13,13,14,qokedyareol,i ta,[?],i ta*
+True,1387,10,10,11,chckharam,as o,[?],(ad ot*|as o)
+True,1388,13,13,14,amytar,o as,[?],o as*
+True,1388,34,35,36,shiinpeeedy,aq uo,[?],aq uo*
+True,1389,35,35,36,sheydaiin,i n,i n*,(i n*|ap cr)
+True,1394,13,13,14,otlqoeear,ub er,[?],ub er*
+True,1396,4,4,5,oteeyqokdaiin,s tr,[?],s tr*
+True,1396,13,14,15,keeloshain,if fe,[?],if fe*
+True,1397,13,13,14,shckhainyshy,fe rt,[?],fe rt*
+True,1404,31,34,35,ofeoar,qu e,[?],(qp ds*|qu e)
+True,1406,5,5,6,otedyol,i a,i a*,(ua ce*|i a)
+True,1406,10,11,12,qokaiinchesy,t ec,[?],t ec*
+True,1406,19,21,22,tsheesotody,ct um,[?],ct um*
+True,1407,26,26,27,chckhylsey,e ae,[?],(e ae*|ay me)
+True,1408,1,1,2,qokchedydar,h e,h e*,(la ce*|h e)
+True,1414,2,2,3,otoool,ui de,[?],ui de*
+True,1414,26,28,29,ltalokar,on m,[?],on m*
+True,1415,8,8,9,ykamqokeedy,it r,[?],it r*
+True,1415,21,22,23,yotchaly,o ra,[?],(ci ra*|o ra)
+True,1421,32,34,35,shedychedy,i e,i e*,(i e*|aa ie)
+True,1423,2,2,3,sheeodyqopcheor,ad ri,[?],ad ri*
+True,1423,15,16,17,shololsheod,s in,[?],s in*
+True,1423,30,32,33,cheeorlchey,er c,[?],er c*
+True,1429,9,9,10,aiiineedarchedy,mm e,[?],mm e*
+True,1430,19,19,20,shedyqokair,i ta,[?],i ta*
+True,1431,13,13,14,kcheerqokedy,nh i,[?],nh i*
+True,1431,22,23,24,rchearolkar,te m,[?],te m*
+True,1433,18,18,19,dololdaiin,be n,[?],(be n*|bi mr|(me|xb) er)
+True,1433,25,26,27,tchearypchdy,re li,[?],re li*
+True,1434,10,10,11,qokeedyky,r it,[?],(tu vt*|ts it|r it)
+True,1434,19,20,21,daiinlcha,n cd,[?],n cd*
+True,1434,23,25,26,pchopsheeol,ti bu,[?],(ti bu*|ux yu)
+True,1438,21,21,22,qoeorsheedy,ei u,[?],(ei u*|eu fr)
+True,1440,38,38,39,shedysheey,i t,i t*,(i t*|aa ru)
+True,1445,5,5,6,saleeeyqokeor,ic ti,[?],ic ti*
+True,1445,21,22,23,charyqokain,et u,[?],et u*
+True,1445,28,30,31,qotedyshar,i g,i g*,(ia rs*|i g)
+True,1447,7,7,8,qokarcheol,m a,m a*,(m a*|td ta)
+True,1447,15,16,17,lkeesol,su me,[?],(sp qe*|su (me|zb)|st a)
+True,1448,24,24,25,chckheeorychdl,ar ix,[?],ar ix*
+True,1449,31,31,32,odeeytedy,tu re,[?],(tu ae*|tu re)
+True,1450,35,35,36,qokychdy,p a,p a*,(p a*|mg ii)
+True,1452,10,10,11,lkailokain,sc u,[?],sc u*
+True,1456,15,15,16,qokeorqoeod,ti en,[?],ti en*
+True,1460,32,32,33,sheedychol,u a,u a*,(as ie*|u a)
+True,1461,12,12,13,qokaraleedy,m ar,[?],m ar*
+True,1461,23,24,25,qokeedyor,r a,r a*,(ts co*|r a)
+True,1467,18,18,19,qoeeoror,er a,[?],(eu so*|es oo|er a)
+True,1467,31,32,33,okaiinychedam,t io,[?],t io*
+True,1468,23,23,24,aiiindalsheol,ma r,[?],ma r*
+True,1472,7,7,8,ytchedaiindar,st e,[?],st e*
+True,1477,2,2,3,qoesydaiin,ec n,[?],(ec n*|el cr|ep gr)
+True,1477,3,4,5,cholsoleeey,a sc,[?],(eq ec*|a sc)
+True,1478,6,6,7,dareeydal,du n,[?],(du ca*|du n)
+True,1478,24,25,26,ltalchedy,on e,[?],(on e*|od e)
+True,1479,7,7,8,fcheainqol,un a,[?],un a*
+True,1479,40,41,42,cheedydar,d e,d e*,(es ce*|d e)
+True,1481,30,30,31,opchypeedy,nt ur,[?],nt ur*
+True,1482,33,33,34,chcthsdol,sv a,[?],(sr (me|xb)*|sv a)
+True,1491,18,18,19,olyolokcheos,ne no,[?],ne no*
+True,1492,13,13,14,qolddy,a mi,[?],(a mi*|dn n)
+True,1493,23,23,24,qopchdarolyo,re ni,[?],re ni*
+True,1498,8,8,9,reeorsaraiin,or va,[?],or va*
+True,1500,4,4,5,qoteeylkeal,s su,[?],s su*
+True,1501,16,16,17,lseoyqoeed,ab es,[?],ab es*
+True,1502,33,33,34,otoiinqokaiin,un t,[?],un t*
+True,1506,27,27,28,olkeeorroy,ur ob,[?],ur ob*
+True,1506,29,30,31,qokdaldar,ta e,[?],(tn ae*|mg de|ta e)
+True,1507,17,17,18,shdarchckhey,ae d,[?],ae d*
+True,1514,18,18,19,darytals,e aq,[?],((mt|vy|dt) rq*|e aq)
+True,1517,1,1,2,orcholdaiin,ge n,[?],(gi mr*|ge n|sx er)
+True,1518,20,20,21,lcheamchedy,cf e,[?],cf e*
+True,1524,30,30,31,qokainsoledar,u sp,[?],u sp*
+True,1526,3,3,4,lesor,ml a,[?],(mp (mo|zc)*|ml a)
+True,1527,22,22,23,daledykchy,de nt,[?],(da lt*|de nt)
+True,1527,28,29,30,rchaiindar,ta e,[?],ta e*
+True,1528,28,28,29,qokchdyoledain,b em,[?],b em*
+True,1532,5,5,6,olsheardal,ie n,[?],(ip ta*|ie n)
+True,1541,29,29,30,olrol,ec a,[?],(a oe*|ec a)
+True,1550,9,9,10,olshearokeedy,ie r,[?],ie r*
+True,1554,30,30,31,keeeyshedy,ic i,[?],ic i*
+True,1562,15,16,17,seolchey,ma c,[?],(ma c*|mu c|mp ae)
+True,1562,16,18,19,chdaiinqokol,er q,[?],er q*
+True,1568,4,4,5,ykodycheol,im a,[?],(im a*|ii ia)
+True,1569,13,13,14,okeealdairdy,em fi,[?],em fi*
+True,1569,25,26,27,dchodqotain,pi u,[?],pi u*
+True,1571,15,15,16,lkedyochaiin,se ca,[?],se ca*
+True,1571,21,22,23,qalsokain,mq u,[?],(mq u*|mn ye)
+True,1576,25,25,26,arlkom,e st,[?],(tb it*|e st)
+True,1577,35,35,36,qokeedainsain,tu m,[?],tu m*
+True,1579,23,23,24,damtshdy,n ci,[?],n ci*
+True,1580,15,15,16,odyeeosaiin,od o,[?],(ou (dg|na)*|os l|od o)
+True,1587,35,35,36,okeeylchdy,s ci,[?],s ci*
+True,1588,2,2,3,aileqochdar,yp he,[?],yp he*
+True,1588,22,23,24,ltoryaiin,ob o,[?],(oo ca*|ob o|oi ya)
+True,1589,21,21,22,kdychctheol,ii sa,[?],ii sa*
+True,1589,34,35,36,okalqoeedy,l er,[?],l er*
+True,1590,26,26,27,kchoraiiinal,no mn,[?],no mn*
+True,1592,38,38,39,yteeesoaly,an da,[?],an da*
+True,1593,8,8,9,otedyschdy,i li,[?],i li*
+True,1600,19,19,20,qokeedyol,r a,r a*,(ts ce*|r a)
+True,1605,2,2,3,otardair,m n,m n*,(m n*|ud oo)
+True,1605,21,22,23,sorealokeedy,tu r,[?],tu r*
+True,1605,34,36,37,otedysheedy,i u,i u*,(i u*|ua rr)
+True,1606,13,13,14,okalotody,l um,[?],l um*
+True,1607,16,16,17,chckhedaiinor,at a,[?],at a*
+True,1607,22,23,24,darykeeol,e iu,[?],((mt|vy|dt) iu*|e iu)
+True,1608,13,13,14,qockhotdy,vi ri,[?],vi ri*
+True,1608,22,23,24,shedylkeam,i sf,[?],i sf*
+True,1609,14,15,16,oseosopcheam,no nf,[?],no nf*
+True,1615,34,34,35,okeeesokaiin,en t,[?],en t*
+True,1616,18,18,19,ytcheeeoshedy,sv i,[?],sv i*
+True,1616,20,21,22,solkedysorair,oe ta,[?],oe ta*
+True,1617,24,24,25,chedyqopchedam,e ro,[?],e ro*
+True,1618,25,25,26,qokainaiiry,u nt,[?],u nt*
+True,1620,14,14,15,kshedylkaiin,se c,[?],se c*
+True,1620,16,17,18,ockhorokar,lo m,[?],lo m*
+True,1626,7,7,8,okeeyqodl,s ex,[?],s ex*
+True,1626,11,12,13,dainshoiiin,n aq,[?],n aq*
+True,1629,18,18,19,okcheeodolcheedy,np ar,[?],np ar*
+True,1634,28,28,29,qoaiinpeedy,ea ur,[?],ea ur*
+True,1635,21,21,22,qockhoshckhy,vi c,[?],vi c*
+True,1636,6,6,7,otdainodar,um de,[?],um (de|ts)*
+True,1637,34,34,35,oldchal,en en,[?],(en en*|a pn)
+True,1638,12,13,14,areorqokain,ti u,[?],ti u*
+False,6,4,4,5,okalols,l er,(l|en) er*,(ed mq*|(l|en) er)
+False,7,1,1,2,otedycthes,i ll,[?],(i|ue) ll*
+False,18,5,5,6,loopchedam,mi no,[?],mi no*
+False,19,32,32,33,qokydsheedy,p er,[?],(p|tt) er*
+False,20,23,23,24,ycheolotar,ia m,[?],ia (m|us)*
+False,20,34,35,36,soreysain,te m,[?],te (m|me)*
+False,25,1,1,2,ykeedaiinotal,il l,[?],il (l|un)*
+False,27,20,20,21,araiindleedain,ta qu,[?],ta qu*
+False,27,28,29,30,sheodol,an a,[?],(ap (dd|te)*|au (me|xb)|an (a|db))
+False,28,21,21,22,keolyqokedy,ip i,[?],ip (i|te)*
+False,29,6,6,7,qokchedyqoteed,h is,[?],(h|le) is*
+False,35,2,2,3,shedarqokeeol,ap tu,[?],ap tu*
+False,35,28,29,30,tairchey,ra c,[?],ra (c|ee)*
+False,35,30,32,33,doreosshol,bo s,[?],(bu ge*|bo (s|ae))
+False,45,10,10,11,chckhyshr,e ac,[?],(e|at) ac*
+False,47,9,9,10,otedainqokchey,um f,[?],um (f|le)*
+False,49,10,10,11,lsheeeosaledy,ex ae,[?],(ev ie*|ex ae)
+False,49,20,21,22,oteedylsedor,r av,[?],(r|ur) av*
+False,49,22,24,25,kaiinqokee,ia tu,[?],ia tu*
+False,50,1,1,2,dalaiinareol,da ta,[?],da ta*
+False,54,19,19,20,chedydaryeey,e qu,[?],(e|ee) qu*
+False,55,21,21,22,olkedychdy,d a,(d|ue) (a|ei)*,(ua ii*|(d|ue) (a|ei))
+False,56,26,26,27,qoeyokain,ee u,[?],ee (u|ee)*
+False,63,12,12,13,shamsolkiin,at oq,[?],at oq*
+False,64,9,9,10,ocheeeyqoedar,cc ep,[?],cc ep*
+False,65,1,1,2,chckhyardy,e ti,[?],(e|at) ti*
+False,71,27,27,28,qoteedyycheeey,r ic,[?],(r|ir) ic*
+False,71,28,29,30,olchdckheed,an us,[?],an us*
+False,72,22,22,23,shdarrchdar,ae te,[?],ae te*
+False,74,4,4,5,dsheedarchey,em c,[?],em (c|ee)*
+False,74,19,20,21,lshdaiinychal,er in,[?],er in*
+False,75,6,6,7,leodydy,mi n,[?],(mn ci*|mp oi|mi (n|mt))
+False,81,6,6,7,ytcheeesqokain,sn u,[?],sn (u|te)*
+False,90,35,36,37,sheskair,al ia,[?],(al ia*|ap ya)
+False,92,13,13,14,keamrshedy,if fe,[?],if fe*
+False,93,26,27,28,fchedamqokeey,uo s,[?],uo (s|tu)*
+False,93,30,32,33,cheololyo,a ni,[?],(a|ea) ni*
+False,94,1,1,2,odyorary,di st,[?],(oi ot*|(di|tt) st|oo tt)
+False,96,6,6,7,toiinchedy,rn e,[?],rn (e|ee)*
+False,100,14,14,15,daledsoreey,da tu,[?],(da tu*|dz su)
+False,101,3,3,4,aiinqolcheey,o bu,[?],o bu*
+False,101,25,26,27,cheyopes,c ul,[?],(c|ee) ul*
+False,102,25,26,27,opchearolshy,ne it,[?],ne it*
+False,112,23,23,24,qokeyykair,v ia,[?],(v|te) ia*
+False,116,12,12,13,kshoopchod,si ni,[?],si ni*
+False,116,17,18,19,alctheody,o li,[?],o li*
+False,116,19,21,22,solkalaiiineey,on mu,[?],on mu*
+False,119,19,20,21,otodokaiin,ui t,[?],ui (t|ea)*
+False,124,10,10,11,lchedytaiir,e rc,[?],(ca ac*|(e|ce) rc|cp gc)
+False,125,4,4,5,lcheartcheedy,ce rr,[?],ce rr*
+False,125,34,35,36,odarokaiin,de t,[?],(de|ts) (t|ea)*
+False,126,10,10,11,reedyqokar,or m,[?],or (m|ts)*
+False,129,5,5,6,lseedaiinkdy,al ii,[?],al ii*
+False,134,4,4,5,darainlkail,de sc,[?],de sc*
+False,134,17,19,20,oseeeyaiin,nc o,[?],nc o*
+False,137,19,19,20,chckhedysaireal,ae du,[?],ae du*
+False,143,27,27,28,keolkedol,iu sl,[?],(ia il*|iu sl|ip ul)
+False,144,15,15,16,lteedytedy,os ae,[?],(os ae*|ou ge|or re)
+False,149,3,3,4,okedysheody,c p,(c|ee) (p|ai)*,((c|ee) (p|ai)*|ea ri)
+False,150,27,27,28,ltoryqopchedy,ob re,[?],ob re*
+False,151,40,40,41,daiinarain,n te,[?],(n|ma|vq) te*
+False,154,33,33,34,ysheeosqokain,rd u,[?],rd (u|te)*
+False,155,15,15,16,aiiineodyqotaiin,mi t,[?],mi (t|ia)*
+False,161,1,1,2,dshedookchedy,ex h,[?],ex (h|ne)*
+False,161,15,16,17,otedyqokiin,i tq,[?],(i|ue) tq*
+False,162,10,10,11,shedydaiin,i n,(i|ae) (n|ma|vq)*,((i|ae) (n|ma|vq)*|aa cr)
+False,163,28,28,29,qolksol,pr a,[?],pr (a|db)*
+False,164,27,27,28,allfcheesy,ab ul,[?],(ab ul*|o zl)
+False,164,30,31,32,psheylsal,be an,[?],be an*
+False,165,17,17,18,qokaiinlsol,t ae,[?],(t|ta) ae*
+False,165,29,30,31,odarotar,de m,[?],(de|ts) (m|us)*
+False,170,9,9,10,qokchedykes,h il,[?],(lp vl*|la il|(h|le) il)
+False,171,32,32,33,lteeesdaledy,on de,[?],on de*
+False,173,12,12,13,qoteeolsoleain,iu sn,[?],iu sn*
+False,173,30,31,32,qoleedainqokeedy,du r,[?],du (r|tr)*
+False,174,28,28,29,lkeedychedain,ss im,[?],(sr em*|ss im)
+False,181,2,2,3,qopcheeyopchy,ru nt,[?],ru nt*
+False,181,9,10,11,lchaiinlcheedal,ca ch,[?],ca ch*
+False,182,31,31,32,araiinaiiredam,ta no,[?],ta no*
+False,184,30,31,32,lseeodyshedy,ad i,[?],(ap re*|ad (i|ae))
+False,184,32,34,35,yealqokar,cu m,[?],cu (m|ts)*
+False,184,34,37,38,lkchedairsaleol,ol ia,[?],ol ia*
+False,185,6,8,9,qokeeyoltedy,s ce,[?],(s|tu) ce*
+False,191,20,20,21,ytchedalychdor,ss im,[?],ss im*
+False,191,38,39,40,lchedysheey,e t,(e|ce) (t|au)*,(ca ru*|(e|ce) (t|au))
+False,201,17,17,18,qoaiinqokeedy,ea r,[?],ea (r|tr)*
+False,201,28,29,30,arokeey,e s,e (s|eu)*,(ti iu*|e (s|eu))
+False,211,24,24,25,amlkedar,o sp,[?],o sp*
+False,212,6,6,7,lsyotos,at us,[?],(mv|at) us*
+False,217,9,9,10,okrkeod,ec in,[?],ec in*
+False,219,1,1,2,shaiinykedo,x ix,[?],(x|aa) ix*
+False,223,5,5,6,cheoddshs,en er,[?],en er*
+False,224,7,7,8,kaimokeedy,io r,[?],io (r|er)*
+False,225,1,1,2,qoyaiin,et o,[?],((mb|et) o*|mi ca)
+False,225,7,8,9,lteedyqokshes,or pl,[?],or pl*
+False,226,4,4,5,chedykcheal,e nu,[?],((e|ee) nu*|ea lu)
+False,230,34,36,37,tedyokal,re l,[?],re (l|en)*
+False,232,10,10,11,ckhodyodaiin,um ta,[?],um (dr|ta)*
+False,232,21,22,23,airealchdy,qu a,[?],qu (a|ei)*
+False,237,16,16,17,daiinlkeol,n sa,[?],(n|ma|vq) sa*
+False,238,4,4,5,otdotaiin,un t,[?],(uf ra*|un (t|ua))
+False,240,2,2,3,paiinqokar,ua m,[?],ua (m|ts)*
+False,246,35,35,36,qokeedykaim,r io,[?],(tu vo*|ts io|(r|tr) io)
+False,247,23,23,24,okchykeed,g is,[?],(ex is*|(g|nt) is)
+False,247,27,28,29,dairqokeor,n ti,[?],(n|ma) ti*
+False,247,29,31,32,qokeosared,to ta,[?],(tu va*|to ta)
+False,247,38,41,42,oteedyoledaiin,r et,[?],(r|ur) et*
+False,248,12,12,13,ytlkear,ab ie,[?],ab ie*
+False,249,7,7,8,olqokeeod,a tp,[?],(a|db) tp*
+False,249,19,20,21,olkainodeody,u ti,[?],(u|ue) ti*
+False,254,24,25,26,ysheydaiin,re n,[?],(re (n|ma|vq)*|rp cr)
+False,254,33,35,36,tchdarokaiin,re t,[?],re (t|ea)*
+False,257,32,32,33,daryeeolar,qu e,[?],(qu es*|qs ms|qu e)
+False,265,6,6,7,chedytshr,e cc,[?],(e|ee) cc*
+False,266,8,8,9,solesydar,sc e,[?],(sp ge*|sl ce|sc (e|ms|vc))
+False,266,10,11,12,shedyleal,i mu,[?],(i|ae) mu*
+False,267,8,8,9,sheodyotcheeedy,p ro,[?],(p|ai) ro*
+False,267,10,11,12,kchsalaim,ix io,[?],(nr ao*|ix io)
+False,267,15,17,18,chodyredair,em ol,[?],em ol*
+False,268,17,17,18,dainods,n tr,[?],(n|me|vz) tr*
+False,272,19,19,20,lssqokain,ar u,[?],ar (u|te)*
+False,272,27,28,29,chedydal,e n,(e|ee) (n|mn|vb)*,(ea ca*|(e|ee) (n|mn|vb))
+False,275,8,8,9,ydyqokal,ci l,[?],ci (l|tn)*
+False,275,25,26,27,oteedyodyeed,r os,[?],(r|ur) os*
+False,287,11,11,12,dairsheam,n af,[?],(n|ma) af*
+False,287,29,30,31,shorar,v e,(v|ao) e*,(ai os*|(v|ao) e)
+False,289,1,1,2,cheyol,c a,(c|ee) (a|db)*,(ep ce*|(c|ee) (a|db))
+False,293,33,33,34,seeardar,mr e,[?],(mu te*|mr (e|ms|vc))
+False,294,14,14,15,ytamolkeeor,at ur,[?],at ur*
+False,294,19,20,21,ckhdamoiiineey,ur qu,[?],ur qu*
+False,295,5,5,6,orodeor,a ti,[?],(si mi*|(a|dc) ti)
+False,305,9,9,10,dalmchedy,di e,[?],di (e|ee)*
+False,306,7,7,8,daiinlsheeor,n er,[?],(n|ma|vq) er*
+False,313,10,11,12,laiinqoksheo,ma pu,[?],ma pu*
+False,313,21,23,24,qofchedokeedy,ca r,[?],(ca (r|er)*|cx ir)
+False,314,7,7,8,sheolchdy,r a,(r|aa) (a|ei)*,(au ci*|(r|aa) (a|ei)|ap ai)
+False,319,20,20,21,ytgqol,ag a,[?],ag (a|me|eb)*
+False,322,12,12,13,torlpchdy,ro xi,[?],ro xi*
+False,327,33,33,34,kcheeodydar,nd e,[?],(nu oe*|np ce|nd (e|ms|vc))
+False,335,4,4,5,dchedamaiiinas,po mp,[?],po mp*
+False,336,4,4,5,kedamoteedy,io r,[?],io (r|ur)*
+False,337,10,10,11,lkcheeodshail,op ac,[?],(os ec*|op ac)
+False,343,14,14,15,darokol,e q,(e|ms|vc) (q|ee)*,((e|ms|vc) (q|ee)*|di ie|dg (a|db))
+False,345,19,19,20,chyshedy,et i,[?],et (i|ae)*
+False,345,28,29,30,qokearoteey,te s,[?],te (s|uu)*
+False,346,24,25,26,cphmoteees,gi un,[?],gi un*
+False,352,16,16,17,olokar,a m,(a|db) (m|es)*,(ei is*|(a|db) (m|es)|eg e)
+False,353,6,6,7,lkchaldar,on e,[?],(sx ae*|od me|on (e|ms|vc))
+False,353,10,11,12,sainkshol,m se,[?],(m|me) se*
+False,355,22,22,23,araiinqoar,ta es,[?],ta es*
+False,356,19,19,20,airokedy,o c,o (c|ee)*,(qi ie*|o (c|ee))
+False,362,28,28,29,opeedycheol,ur a,[?],(us ia*|ur (a|ea))
+False,364,8,8,9,rdqoteos,on io,[?],on io*
+False,365,4,4,5,sholdshaiin,s ea,[?],(s|ae) ea*
+False,370,2,2,3,qokeedyor,r a,(r|tr) (a|dc)*,(ts co*|(r|tr) (a|dc))
+False,370,4,5,6,ycheeodyotain,id u,[?],id (u|ue)*
+False,372,21,21,22,chrolcheeal,ec am,[?],ec am*
+False,377,3,3,4,saiinkaiin,l ia,[?],(l|ma) ia*
+False,377,4,5,6,chedyshs,e ar,[?],(ea rr*|(e|ee) ar)
+False,377,36,38,39,tedchr,ra ec,[?],(ra ec*|rp pc)
+False,379,33,33,34,cthairchedy,la e,[?],la (e|ee)*
+False,382,15,15,16,pchdydcheear,ti pr,[?],ti pr*
+False,382,21,22,23,qokeedysolkeod,r on,[?],(r|tr) on*
+False,383,30,31,32,shololeedy,s er,[?],(s|ae) er*
+False,384,8,8,9,chedyaiirm,e ni,[?],(e|ee) ni*
+False,392,3,3,4,qoldyoltdar,di ce,[?],di ce*
+False,393,18,18,19,okeedyar,r e,(r|er) e*,(es cs*|(r|er) e)
+False,395,21,21,22,leorolyor,mi no,[?],mi no*
+False,395,30,32,33,okarshar,m g,(m|es) (g|as)*,((m|es) (g|as)*|ed fs)
+False,397,30,30,31,chckhyqokee,e tu,[?],(e|at) tu*
+False,397,31,32,33,sedorshedy,mv i,[?],(mv (i|ae)*|mx fe)
+False,397,32,34,35,qopoldaiin,re n,[?],(re (n|ma|vq)*|ri mr)
+False,398,5,5,6,kesdar,il e,[?],(il (e|ms|vc)*|ip me)
+False,402,16,17,18,kedalsain,is m,[?],(iz ae*|is (m|me))
+False,402,19,21,22,ykeeedotos,ib us,[?],ib us*
+False,402,32,35,36,ainardaiin,o tr,[?],o tr*
+False,403,20,20,21,otyqodam,p er,[?],(p|ut) er*
+False,403,29,30,31,shalyqokar,aa m,[?],aa (m|ts)*
+False,405,10,10,11,dalyeodylkeol,vi sa,[?],vi sa*
+False,405,14,15,16,qopchoorchdy,ri gi,[?],ri gi*
+False,406,17,17,18,ckheesshedy,ut i,[?],(uu ge*|ut (i|ae))
+False,412,12,12,13,okchdyreedy,b or,[?],(b|ni) or*
+False,412,17,18,19,okolpaiin,q ua,[?],(q|ee) ua*
+False,412,22,24,25,sheedykchdy,u ni,[?],(as li*|(u|ar) ni)
+False,412,27,30,31,chailoteod,ec un,[?],ec un*
+False,413,27,27,28,ytainoair,ae da,[?],ae da*
+False,413,29,30,31,lchearodol,ce te,[?],ce (dd|te)*
+False,415,10,10,11,okyopedol,p ul,[?],(p|et) ul*
+False,415,27,28,29,shedyopchaim,i no,[?],(i|ae) no*
+False,420,11,11,12,shedycpheody,i gi,[?],(i|ae) gi*
+False,421,10,10,11,oteeyorchaly,s ga,[?],(s|uu) ga*
+False,422,31,32,33,opgsched,ug la,[?],ug la*
+False,424,32,33,34,aiiineeylkeedar,mu sm,[?],mu sm*
+False,426,11,11,12,chedyshar,e g,(e|ee) (g|as)*,(ea rs*|(e|ee) (g|as))
+False,428,11,11,12,qokchdydaiin,b n,(b|li) (n|ma|vq)*,(ln cr*|(b|li) (n|ma|vq))
+False,433,7,7,8,lchaiintcheoy,ca rb,[?],ca rb*
+False,433,11,12,13,ordorod,a bi,[?],(sn si*|sf oi|(a|dc) bi|sm dn)
+False,434,19,19,20,shckheslchedy,fl e,[?],fl (e|ce)*
+False,434,21,22,23,qokalshey,l i,(l|tn) (i|ae)*,(td ee*|(l|tn) (i|ae))
+False,436,29,29,30,ocholqokeedy,ce r,[?],ce (r|tr)*
+False,444,13,13,14,qotedyopeols,i ug,[?],(i|ie) ug*
+False,444,37,38,39,chckhylchey,e c,(e|at) (c|ce)*,((e|at) (c|ce)*|ay (c|ee))
+False,445,37,37,38,ololkal,a l,(a|db) (l|un)*,(ei sn*|ee in|(a|db) (l|un))
+False,446,29,29,30,cthedpcheey,la tu,[?],la tu*
+False,446,31,32,33,ykeeedyqokey,io v,[?],io (v|te)*
+False,447,4,4,5,chschees,er et,[?],er et*
+False,451,18,18,19,shedolshedy,al i,[?],(ax ee*|al (i|ae)|aa ie)
+False,453,5,5,6,darotaiin,e t,(e|ms|vc) (t|ua)*,(di ra*|(e|ms|vc) (t|ua))
+False,453,11,13,14,okainted,u ra,[?],(u|ee) ra*
+False,454,3,3,4,qokarpal,m un,[?],(m|ts) un*
+False,454,7,8,9,ododyain,tm o,[?],(ti ce*|tm o|dn oe)
+False,455,1,1,2,dleoor,qu a,[?],(qp do*|qu (a|dc))
+False,465,22,22,23,qdaiiinyshor,mf ro,[?],mf ro*
+False,471,23,23,24,qokedychedy,i e,(i|te) (e|ee)*,(ta ie*|(i|te) (e|ee))
+False,474,34,34,35,koyolkedal,ib us,[?],ib us*
+False,475,5,5,6,sheedydain,u n,(u|ar) (n|me|vz)*,(as cm*|(u|ar) (n|me|vz))
+False,475,10,11,12,otaiinkoiin,t in,[?],(t|ua) in*
+False,479,24,24,25,orotain,a u,(a|dc) (u|ue)*,(si re*|(a|dc) (u|ue))
+False,480,12,12,13,cheedarqotary,em it,[?],em it*
+False,480,15,16,17,olyardy,ns n,[?],(et ti*|nd oi|ns (n|mt))
+False,481,2,2,3,tcheeqokar,ru m,[?],ru (m|ts)*
+False,481,13,14,15,olkedalqoky,us p,[?],us (p|tt)*
+False,489,17,17,18,ytanchedy,as e,[?],as (e|ee)*
+False,489,31,32,33,sedyolkeey,me s,[?],me (s|uu)*
+False,491,6,6,7,oloksdy,a ev,[?],(ei iv*|eg mi|(a|db) ev)
+False,492,2,2,3,qokcheykeod,f in,[?],(lp in*|(f|le) in)
+False,494,31,31,32,qokeedykedal,r is,[?],(ts is*|tu vs|(r|tr) is)
+False,495,20,20,21,chcthedary,sp o,[?],(sp (mt|vy|dt)*|sa tt|sz ot|sp o)
+False,495,30,31,32,ysholseey,re mu,[?],(ri au*|re mu)
+False,502,25,25,26,ytgoleeor,ag er,[?],ag er*
+False,502,34,35,36,shedyldy,i mi,[?],(i|ae) mi*
+False,510,29,29,30,cheeortey,er re,[?],er re*
+False,523,8,8,9,oltedaiinkd,ct in,[?],ct in*
+False,529,35,35,36,shedypcho,i ti,[?],(aa li*|(i|ae) ti)
+False,530,29,29,30,qolledy,a me,[?],(a|me|eb) me*
+False,532,5,5,6,tchairchckhy,ra e,[?],ra (e|at)*
+False,538,35,36,37,keedyqotedy,ir i,[?],ir (i|ie)*
+False,540,9,9,10,dallkeeos,n sd,[?],(db id*|(n|mn|vb) sd)
+False,548,13,13,14,cheesraiin,et i,[?],et (i|oa)*
+False,549,16,16,17,darokar,e m,(e|ms|vc) (m|es)*,((e|ms|vc) (m|es)*|di is|dg e)
+False,550,31,31,32,oteyshedy,v i,(v|ue) (i|ae)*,((v|ue) (i|ae)*|up re)
+False,551,11,11,12,chedysoledaiin,e st,[?],(e|ee) st*
+False,557,17,17,18,dsheedydar,er e,[?],(es ce*|er (e|ms|vc))
+False,558,5,5,6,qokeeychey,s c,(s|tu) (c|ee)*,(tu ie*|(s|tu) (c|ee))
+False,559,5,5,6,olkeodysheckhy,ui b,[?],ui b*
+False,560,6,6,7,opchedaiinshey,nt i,[?],nt (i|ae)*
+False,560,10,11,12,qokchodalyor,li vo,[?],(li vo*|li ho)
+False,565,16,16,17,lkeeosshedain,sd am,[?],(sd am*|ss gm)
+False,568,21,21,22,chcthdardal,se n,[?],(sn ta*|se (n|mn|vb))
+False,575,30,30,31,qokodal,ti n,[?],(mg (da|tn)*|ti (n|mn|vb)|ti o)
+False,576,7,7,8,okshalchody,on em,[?],(od cm*|on em)
+False,577,1,1,2,rcheartal,te rn,[?],te rn*
+False,577,2,3,4,olchiirchedy,ag e,[?],ag (e|ee)*
+False,577,6,8,9,orqoeeody,a ed,[?],(a|dc) ed*
+False,578,4,4,5,oteedyteedy,us ar,[?],(us ar*|(r|ur) rr|uu gr)
+False,579,3,3,4,qokeedysorain,r te,[?],(r|tr) te*
+False,579,15,16,17,okainaiiinod,u mi,[?],(u|ee) mi*
+False,581,26,26,27,seardaiin,me n,[?],(me (n|ma|vq)*|mp tr)
+False,585,14,14,15,ainykcheeo,o ls,[?],o ls*
+False,586,32,32,33,qoltsheey,a cu,[?],(a|me|eb) cu*
+False,587,13,13,14,tmqokar,ri m,[?],ri (m|ts)*
+False,587,29,30,31,ocheesain,cu m,[?],(cp qe*|cu (m|me)|ct o)
+False,593,4,4,5,chckhysolr,e sc,[?],(e|at) sc*
+False,593,31,33,34,opchylaiin,nt ma,[?],(nt ma*|ny o)
+False,594,22,22,23,sheedainolkeedy,au r,[?],au (r|ur)*
+False,595,5,5,6,tchdyorchedam,ri go,[?],ri go*
+False,595,14,15,16,qordyold,pi en,[?],pi en*
+False,603,22,22,23,odeeosraiin,td i,[?],td (i|oa)*
+False,604,33,33,34,seedarlsy,mm at,[?],mm (mv|at)*
+False,605,8,8,9,okdrchaiin,en ta,[?],en ta*
+False,605,15,16,17,shedyopchedaiin,i nt,[?],(i|ae) nt*
+False,606,3,3,4,cpheedyshedy,gr i,[?],(gs re*|gr (i|ae))
+False,606,14,15,16,rdamoeor,or di,[?],or di*
+False,606,29,31,32,qokedyotody,i um,[?],(i|te) um*
+False,607,4,4,5,cheyoteed,c us,[?],(c|ee) us*
+False,608,19,19,20,cthereeo,lp os,[?],lp os*
+False,608,25,26,27,qopoqoro,ri pi,[?],ri pi*
+False,613,4,4,5,rchealolkeedy,tu r,[?],tu (r|ur)*
+False,617,26,26,27,sheeychal,t en,[?],(au in*|(t|au) en)
+False,618,12,12,13,sedartdal,mp ra,[?],mp ra*
+False,624,36,36,37,qotesqokal,il l,[?],il (l|tn)*
+False,626,9,9,10,aryeeyqoteey,bu s,[?],bu (s|iu)*
+False,626,11,12,13,qokarkeody,m ii,[?],(m|ts) ii*
+False,626,12,14,15,soledyaredar,se tp,[?],se tp*
+False,628,4,4,5,shedyolyain,i ne,[?],(i|ae) ne*
+False,628,22,23,24,chckheealoteey,am s,[?],am (s|uu)*
+False,629,5,5,6,otedainol,um a,[?],um (a|db)*
+False,629,11,12,13,qokalotdain,l um,[?],(l|tn) um*
+False,635,22,22,23,okaiirpedaiin,ec ut,[?],ec ut*
+False,636,2,2,3,qokaiinchdam,t er,[?],(t|ta) er*
+False,637,2,2,3,lshdaiinqoteedaiin,er il,[?],er il*
+False,638,3,3,4,qokaintaiin,u ra,[?],(u|te) ra*
+False,638,5,6,7,ydyotal,ci l,[?],ci (l|un)*
+False,639,12,12,13,olkeeorraiin,ur i,[?],ur (i|oa)*
+False,639,32,33,34,dysoleey,n su,[?],(n|mt) su*
+False,640,10,10,11,oreedqoky,ss p,[?],ss (p|tt)*
+False,646,5,5,6,solkoosan,oi ns,[?],oi ns*
+False,654,12,12,13,otchairar,ra e,[?],(ux qs*|ra e)
+False,655,28,29,30,okalaiin,l o,(l|en) o*,((l|en) o*|ed ma)
+False,656,26,26,27,qopedledy,ra me,[?],(rp qe*|ra me)
+False,656,27,28,29,qokdainales,tm al,[?],tm al*
+False,658,14,14,15,qodaiinqokaiin,er t,[?],er (t|ta)*
+False,659,39,39,40,teodcheol,rn a,[?],(rn (a|ea)*|ru pa)
+False,664,10,10,11,ykarol,is a,[?],(id oe*|is (a|db))
+False,665,8,8,9,olkaiinokiiin,t ef,[?],(t|ua) ef*
+False,669,12,12,13,qokeorsoler,ti sh,[?],ti sh*
+False,675,33,33,34,saleainlkedy,in se,[?],in se*
+False,676,24,24,25,otchychedy,g e,(g|rt) (e|ee)*,((g|rt) (e|ee)*|ux ie)
+False,679,6,6,7,qokearolkaiin,te t,[?],te (t|ua)*
+False,679,7,8,9,qokedyopchar,i ns,[?],(i|te) ns*
+False,680,27,27,28,otmkchol,ui ne,[?],ui ne*
+False,686,8,8,9,qopchamlchedy,rt e,[?],rt (e|ce)*
+False,687,7,7,8,shedypar,i us,[?],(i|ae) us*
+False,688,11,11,12,otsheodypchair,di ta,[?],(dn la*|di ta)
+False,688,21,22,23,daiindaro,n di,[?],(n|ma|vq) di*
+False,688,33,36,37,chedyqockhain,e ve,[?],(e|ee) ve*
+False,694,15,15,16,aldaiinolkedy,ar d,[?],ar (d|ue)*
+False,695,7,7,8,oleealytoly,em ad,[?],em ad*
+False,695,9,10,11,otedysheey,i t,(i|ue) (t|au)*,((i|ue) (t|au)*|ua ru)
+False,696,12,12,13,ledarqokeedy,mp r,[?],mp (r|tr)*
+False,697,9,9,10,chedyoeor,e di,[?],(e|ee) di*
+False,703,2,2,3,teomlkcheedy,rb or,[?],rb or*
+False,703,17,18,19,fcheeoolchdam,us ar,[?],us ar*
+False,705,32,33,34,ainqoreor,o pi,[?],o pi*
+False,711,35,35,36,oliinqokain,eq u,[?],eq (u|te)*
+False,715,4,4,5,dleallshdy,qu ei,[?],qu ei*
+False,720,1,1,2,otsheedainqokeedy,du r,[?],du (r|tr)*
+False,720,33,34,35,lsharqokaiis,es tv,[?],es tv*
+False,724,8,8,9,otdaiinol,ur a,[?],ur (a|db)*
+False,728,20,20,21,qopcheeyleoly,ru mp,[?],ru mp*
+False,731,11,11,12,pallkain,un d,[?],un (d|se)*
+False,731,31,32,33,soleainotdaly,sn ul,[?],sn ul*
+False,732,2,2,3,ralcphm,on gi,[?],on gi*
+False,732,28,29,30,aiinpchdy,o ti,[?],o ti*
+False,733,17,17,18,cheeyshedy,d i,(d|eu) (i|ae)*,((d|eu) (i|ae)*|eu re)
+False,740,2,2,3,solkeedyqokaiin,or t,[?],or (t|ta)*
+False,742,10,10,11,oldeedy,a mr,[?],(a|db) mr*
+False,742,16,17,18,soledaraiin,sp o,[?],(sa ta*|sz (i|oa)|sp da|sp o)
+False,744,8,8,9,saleoyqoteedy,ib r,[?],ib (r|ir)*
+False,752,29,29,30,kchdysod,ni mi,[?],ni (mi|zn)*
+False,753,4,4,5,pairledain,ua mm,[?],ua mm*
+False,753,16,17,18,otedylke,i sp,[?],(i|ue) sp*
+False,755,15,15,16,olkalkeeedy,l io,[?],((l|un) io*|ud so)
+False,755,31,32,33,opesckhedal,ul us,[?],ul us*
+False,760,4,4,5,darled,e ma,[?],(e|ms|vc) ma*
+False,760,24,25,26,dcheodypcheey,pi tu,[?],(pn lu*|pi tu)
+False,767,12,12,13,qoarchey,es c,[?],(es (c|ee)*|ed te)
+False,768,28,29,30,lyeolqokal,fa l,[?],fa (l|tn)*
+False,769,10,10,11,chedyqotoiin,e in,[?],(e|ee) in*
+False,769,21,22,23,qokeeyofcheedaiin,s pl,[?],(s|tu) pl*
+False,769,30,32,33,darqopdaiin,e rr,[?],(e|ms|vc) rr*
+False,771,2,2,3,sheodyshees,p at,[?],(an rt*|(p|ai) at)
+False,771,6,7,8,darofchedair,e pl,[?],(di ul*|(e|ms|vc) pl)
+False,778,18,18,19,opedaiinytal,ut an,[?],ut an*
+False,779,14,14,15,karchctheody,is si,[?],is si*
+False,781,29,29,30,otaldar,l e,(l|un) (e|ms|vc)*,(ud me*|(l|un) (e|ms|vc))
+False,787,1,1,2,shckhdallkedaiin,fa st,[?],fa st*
+False,787,17,18,19,shdalqokeey,aa s,[?],aa (s|tu)*
+False,787,22,24,25,okalpan,l us,[?],(l|en) us*
+False,787,27,30,31,qopchschedy,rr e,[?],(rx le*|rr (e|ee))
+False,788,6,6,7,kedaiiinsheedy,iq u,[?],iq (u|ar)*
+False,789,30,30,31,soralroiin,tn on,[?],tn on*
+False,790,5,5,6,ykdyokcheed,ii ns,[?],ii ns*
+False,791,24,24,25,orqockhey,a ve,[?],(a|dc) ve*
+False,796,9,9,10,otedyotcheey,i ru,[?],(i|ue) ru*
+False,796,13,14,15,okeeyolcheed,s as,[?],(s|eu) as*
+False,796,20,22,23,chedyolcheeor,e ar,[?],(e|ee) ar*
+False,798,28,28,29,chckhytcheody,e ri,[?],(e|at) ri*
+False,799,18,18,19,otchmral,ri on,[?],ri on*
+False,805,28,28,29,qotedyshedy,i i,(i|ie) (i|ae)*,(ia re*|(i|ie) (i|ae))
+False,805,32,33,34,sokgqokedy,yg i,[?],yg (i|te)*
+False,806,20,20,21,otaintor,u ro,[?],(u|ue) ro*
+False,809,12,12,13,lsorychedy,ab e,[?],(ab (e|ee)*|ao ie)
+False,810,3,3,4,ofcheeydy,pu n,[?],(pu ci*|pu (n|mt))
+False,810,20,21,22,otalol,l a,(l|un) (a|db)*,(ud me*|(l|un) (a|db))
+False,814,24,24,25,qokeedyoledal,r es,[?],(r|tr) es*
+False,814,28,29,30,olkarsheoy,m ab,[?],((m|us) ab*|ud fb)
+False,816,11,11,12,dartedal,e rs,[?],(e|ms|vc) rs*
+False,816,34,35,36,alainlkain,ae d,[?],ae (d|se)*
+False,825,20,20,21,cheeyal,d o,(d|eu) o*,(eu cn*|(d|eu) o)
+False,826,3,3,4,cheeychody,d em,[?],((d|eu) em*|eu im)
+False,832,1,1,2,dareodylkom,di st,[?],di st*
+False,832,10,11,12,qokainshcthe,u mp,[?],(u|te) mp*
+False,832,13,15,16,teeolqokar,ru m,[?],ru (m|ts)*
+False,832,15,18,19,otshodolydy,di ni,[?],di ni*
+False,833,15,15,16,yaimdar,co e,[?],co (e|ms|vc)*
+False,834,11,11,12,qokeeyredar,s op,[?],(s|tu) op*
+False,840,7,7,8,shcthalyytchar,ma ss,[?],ma ss*
+False,840,28,29,30,ydyoky,ci p,[?],ci (p|et)*
+False,840,30,32,33,qokaiinqockhdy,t vi,[?],(t|ta) vi*
+False,841,27,27,28,qockhdarshdor,ve am,[?],ve am*
+False,843,4,4,5,okshoiinchan,on es,[?],on es*
+False,843,6,7,8,qockhdalshor,va v,[?],va (v|ao)*
+False,843,13,15,16,olodyosheody,em fi,[?],em fi*
+False,843,19,22,23,otedyshody,i q,(i|ue) (q|am)*,((i|ue) (q|am)*|ua rm)
+False,849,13,14,15,sheyaiires,i nl,[?],(i|ae) nl*
+False,850,8,8,9,ofchdamaiin,pr o,[?],pr o*
+False,851,5,5,6,dalpchol,n te,[?],((n|mn|vb) te*|md xe)
+False,852,19,20,21,saiinopdam,l ur,[?],(l|ma) ur*
+False,853,13,13,14,dyychol,n ie,[?],(n|mt) ie*
+False,860,7,7,8,darorchaiin,e ga,[?],(do ea*|di ta|(e|ms|vc) ga)
+False,860,10,11,12,tdalqokaiin,ra t,[?],ra (t|ta)*
+False,860,33,35,36,sedyolkeedy,me r,[?],me (r|ur)*
+False,862,26,26,27,qolshedyysheeey,xe rc,[?],xe rc*
+False,862,33,34,35,otardar,m e,(m|us) (e|ms|vc)*,(ud oe*|(m|us) (e|ms|vc))
+False,863,17,17,18,qokeedyqotedal,r is,[?],(r|tr) is*
+False,863,32,33,34,aramoiinyr,tt hy,[?],tt hy*
+False,870,15,15,16,sheedychol,u a,(u|ar) (a|ee)*,(as ie*|(u|ar) (a|ee))
+False,870,26,27,28,ytodylsod,am ai,[?],am ai*
+False,871,10,10,11,qokaiinoshor,t fo,[?],(t|ta) fo*
+False,871,29,30,31,osheesyy,fl o,[?],(fu gt*|ft ct|fl o)
+False,873,8,8,9,lsharofchedy,es pe,[?],es pe*
+False,878,31,31,32,olkainyam,u ct,[?],(u|ue) ct*
+False,879,30,30,31,qokaroshey,m fe,[?],(m|ts) fe*
+False,880,30,30,31,sarorchey,vo c,[?],(vi te*|vo (c|ee)|(c|ms) ge)
+False,881,26,26,27,otedallke,us sp,[?],us sp*
+False,882,9,9,10,daiinqoteols,n ig,[?],(n|ma|vq) ig*
+False,886,23,24,25,ycheoshol,iu s,[?],(ip fe*|iu (s|ae))
+False,886,33,35,36,daiinaree,n tu,[?],(n|ma|vq) tu*
+False,887,11,11,12,daryeoolchody,qu am,[?],qu am*
+False,888,26,26,27,yeeedyqokeey,co s,[?],co (s|tu)*
+False,889,3,3,4,qokeeyshckheol,s fa,[?],(s|tu) fa*
+False,889,6,7,8,aiireesolchaiir,nt ac,[?],(nt ac*|nu gc)
+False,894,12,12,13,okeeyol,s a,(s|eu) (a|db)*,(eu ce*|(s|eu) (a|db))
+False,896,20,20,21,shodysheedy,q u,(q|am) (u|ar)*,((q|am) (u|ar)*|ai rr)
+False,901,36,36,37,chedyqopchaiin,e ra,[?],(e|ee) ra*
+False,902,10,10,11,lkainareear,d tr,[?],(d|se) tr*
+False,903,26,26,27,qofcheeedyykchor,co lo,[?],co lo*
+False,903,27,28,29,tdydleey,ri qu,[?],ri qu*
+False,903,28,30,31,cholar,a e,(a|ee) e*,(ei ms*|(a|ee) e)
+False,904,35,35,36,osedyqdol,ne md,[?],ne md*
+False,909,23,23,24,sheeyksho,t si,[?],(t|au) si*
+False,909,27,28,29,pchdarsheol,te r,[?],te (r|aa)*
+False,910,22,22,23,chaiirolkaiin,ec t,[?],ec (t|ua)*
+False,910,24,25,26,lsedyyeos,ae co,[?],ae co*
+False,911,30,30,31,rchalydaiin,ta n,[?],(tn cr*|ta (n|ma|vq)|td fr|ox hr)
+False,912,15,15,16,sheedycthol,u le,[?],(u|ar) le*
+False,912,26,27,28,dairokedain,n em,[?],(fi im*|(n|ma) em)
+False,916,6,6,7,otedaiinokody,ut em,[?],ut em*
+False,916,13,14,15,olsheeodyor,id a,[?],(iu oo*|ip co|id (a|dc))
+False,919,31,31,32,tmotchaly,ri ra,[?],ri ra*
+False,920,19,19,20,lsaiiinqokeedy,ac r,[?],ac (r|tr)*
+False,920,22,23,24,lkeesor,st a,[?],(sp qo*|su (mo|zc)|st (a|dc))
+False,926,14,14,15,sheeychedy,t e,(t|au) (e|ee)*,((t|au) (e|ee)*|au ie)
+False,930,30,30,31,rdainkcheor,om ni,[?],om ni*
+False,931,10,10,11,chcthaimkshey,so se,[?],so se*
+False,940,11,11,12,chedydaiin,e n,(e|ee) (n|ma|vq)*,((e|ee) (n|ma|vq)*|ea cr)
+False,946,20,21,22,kchosoliin,ni sq,[?],(ns eq*|ni sq)
+False,947,28,28,29,dairokchedy,n h,(n|ma) (h|ne)*,(fi ne*|fg (e|ee)|(n|ma) (h|ne))
+False,947,34,35,36,darsain,e m,(e|ms|vc) (m|me)*,((e|ms|vc) (m|me)*|dr o)
+False,951,15,15,16,olkainoldo,u ef,[?],(u|ue) ef*
+False,951,21,22,23,reedaiinypcheeol,ol lu,[?],ol lu*
+False,965,24,24,25,shedydal,i n,(i|ae) (n|mn|vb)*,(aa ca*|(i|ae) (n|mn|vb))
+False,966,1,1,2,okedoofchain,ex pe,[?],ex pe*
+False,968,26,26,27,otedairotedy,ul i,[?],ul (i|ue)*
+False,974,5,6,7,ofeedshedal,qu es,[?],(qs as*|qu es)
+False,976,8,8,9,rcheedyol,tr a,[?],(ts ce*|tr (a|db))
+False,978,4,4,5,lchealqotaiin,cu t,[?],cu (t|ia)*
+False,982,11,11,12,olchrshedy,ac i,[?],(ac (i|ae)*|ex fe)
+False,982,12,13,14,schdypchair,li ta,[?],(li ta*|ln la)
+False,982,26,28,29,chedydaiin,e n,(e|ee) (n|ma|vq)*,((e|ee) (n|ma|vq)*|ea cr)
+False,984,19,19,20,okeedyqoedar,r ep,[?],(r|er) ep*
+False,985,5,5,6,dalqolchain,n be,[?],(n|mn|vb) be*
+False,985,8,9,10,olsharchey,is c,[?],(id te*|is (c|ee))
+False,985,22,24,25,sheyolkdor,i um,[?],(i|ae) um*
+False,993,8,8,9,qokaiinytail,t ac,[?],(t|ta) ac*
+False,994,20,20,21,osedoropeesy,nv ul,[?],nv ul*
+False,994,23,24,25,tootchdy,ri b,[?],ri (b|ri)*
+False,1000,2,2,3,oreoraireey,si qu,[?],si qu*
+False,1001,17,17,18,pchdyksheos,ti so,[?],ti so*
+False,1001,28,29,30,cphalchdy,gn a,[?],(gd ci*|gn (a|ei))
+False,1007,28,29,30,cthododdal,li ta,[?],li ta*
+False,1008,18,18,19,okedykary,c it,[?],(ea it*|(c|ee) it|ep vt)
+False,1009,30,30,31,qokarchdy,m a,(m|ts) (a|ei)*,(td ti*|(m|ts) (a|ei))
+False,1011,22,22,23,qokchedyor,h a,(h|le) (a|dc)*,(la co*|(h|le) (a|dc))
+False,1012,32,32,33,qokeykoly,v id,[?],(tp id*|(v|te) id)
+False,1017,33,33,34,ypchoksolkeor,lg oi,[?],lg oi*
+False,1018,14,14,15,oltdaiiinchedy,cf e,[?],cf (e|ee)*
+False,1019,28,28,29,chedychees,e et,[?],((e|ee) et*|ea it)
+False,1020,14,14,15,ykalotchy,in g,[?],in (g|rt)*
+False,1021,3,3,4,aiiindarokchair,me na,[?],me na*
+False,1027,14,14,15,qolkchedam,a no,[?],((a|me|eb) no*|mi oo)
+False,1027,26,27,28,qoarqoky,es p,[?],es (p|tt)*
+False,1027,31,33,34,odeeyqotar,tu m,[?],tu (m|is)*
+False,1028,35,35,36,keedychedy,ir e,[?],(ir (e|ee)*|is ie)
+False,1029,12,12,13,shomlshdam,at er,[?],at er*
+False,1029,30,31,32,ckhoiincheey,un d,[?],un (d|eu)*
+False,1039,14,14,15,tchdorol,rm a,[?],(rn se*|rx be|rf oe|rm (a|db))
+False,1042,20,20,21,otesoly,ul et,[?],(up (md|st)*|ul et)
+False,1047,7,7,8,tchedsolar,ra ss,[?],(ra ss*|rz es)
+False,1047,22,23,24,saleainokeaiin,in eh,[?],in eh*
+False,1047,24,26,27,ochamlkchy,ct ot,[?],ct ot*
+False,1049,6,6,7,kanshol,is s,[?],is (s|ae)*
+False,1055,6,6,7,kshaiinsshdy,sa gi,[?],sa gi*
+False,1055,11,12,13,resylsedair,oc al,[?],oc al*
+False,1055,24,26,27,lchdaiinchedy,cr e,[?],cr (e|ee)*
+False,1055,26,29,30,qokedyoltaim,i co,[?],(i|te) co*
+False,1057,23,23,24,cthordain,lo n,[?],(li om*|lo (n|me|vz))
+False,1058,26,26,27,shiinokain,aq u,[?],aq (u|ee)*
+False,1059,35,37,38,qokcheylkches,f ol,[?],(f|le) ol*
+False,1066,14,15,16,darpchdy,e ti,[?],(e|ms|vc) ti*
+False,1066,23,25,26,shedyshedar,i ap,[?],((i|ae) ap*|aa rp)
+False,1066,33,36,37,raiinlchol,i ce,[?],(i|oa) ce*
+False,1074,4,4,5,shedyy,i o,(i|ae) o*,(aa ct*|(i|ae) o)
+False,1074,21,22,23,qoteoyqokain,ib u,[?],ib (u|te)*
+False,1080,6,7,8,tshainqolchaiin,ce ba,[?],ce ba*
+False,1080,18,20,21,seardaiin,me n,[?],(me (n|ma|vq)*|mp tr)
+False,1081,25,25,26,chcharedy,ex te,[?],ex te*
+False,1084,8,8,9,sheodyotchor,p ro,[?],(p|ai) ro*
+False,1084,15,16,17,yteeychey,au c,[?],(au ie*|au (c|ee))
+False,1084,22,24,25,aireseo,o qu,[?],(o qu*|qp mu)
+False,1085,16,16,17,ykeolar,ia e,[?],(ip es*|iu ms|ia e)
+False,1086,30,30,31,cphdyaiirey,gi ne,[?],gi ne*
+False,1092,25,25,26,otyry,p ot,(p|ut) ot*,((p|ut) ot*|uy o)
+False,1094,23,23,24,sheskedaiiin,al iq,[?],(al iq*|ap yq)
+False,1099,9,9,10,pesotaiin,ul t,[?],ul (t|ua)*
+False,1101,40,40,41,ockhealfeeol,lu xu,[?],lu xu*
+False,1102,1,1,2,okedylsear,c ae,[?],(c|ee) ae*
+False,1103,7,7,8,cthochcthaiin,li sa,[?],li sa*
+False,1103,11,12,13,qokearolyeeeody,te nd,[?],te nd*
+False,1107,9,10,11,olkairshody,ua q,[?],ua (q|am)*
+False,1107,20,22,23,oteeescheey,un d,[?],un (d|eu)*
+False,1110,35,35,36,oteeydleedain,s qu,[?],(s|uu) qu*
+False,1118,31,32,33,qolcheeyshedy,bu i,[?],(bu re*|bu (i|ae))
+False,1119,9,9,10,yteedarotol,am q,[?],am (q|ue)*
+False,1120,27,28,29,olshallshod,in ei,[?],in ei*
+False,1121,23,23,24,ltesykeol,ol ia,[?],(ol ia*|oc ia)
+False,1122,12,12,13,qotedalsheol,is r,[?],(iz ea*|is (r|aa))
+False,1123,10,12,13,yeeyshedy,cu i,[?],(cu (i|ae)*|cu re)
+False,1128,11,11,12,qokainocthain,u be,[?],(u|te) be*
+False,1128,35,36,37,aiinqopcheor,o ri,[?],o ri*
+False,1133,12,12,13,shedyaiin,i o,(i|ae) o*,(aa ca*|(i|ae) o)
+False,1139,2,2,3,otarodys,m or,[?],(m|us) or*
+False,1139,14,15,16,soleesqokol,st q,[?],st (q|te)*
+False,1141,6,6,7,lcheedainlody,cu mm,[?],cu mm*
+False,1144,4,4,5,lkchossolaly,os sa,[?],os sa*
+False,1149,4,4,5,darkeed,e is,[?],(e|ms|vc) is*
+False,1149,7,8,9,oaiinschdal,da la,[?],da la*
+False,1149,11,13,14,ychoiinchey,in c,[?],in (c|ee)*
+False,1149,27,30,31,yaiiinoteeo,cc us,[?],cc us*
+False,1151,17,17,18,olyeedyreom,nr ob,[?],nr ob*
+False,1157,5,5,6,opchylyeedy,nt fr,[?],(nt fr*|ny cr)
+False,1157,22,23,24,sheedyqokdair,u to,[?],(u|ar) to*
+False,1159,19,19,20,sheckhydshal,b en,[?],b en*
+False,1160,3,3,4,shctheolals,mu mq,[?],(mp eq*|mu mq|ma ar)
+False,1161,23,24,25,sheedydaiin,u n,(u|ar) (n|ma|vq)*,(as cr*|(u|ar) (n|ma|vq))
+False,1169,37,37,38,qokeodychor,ti d,[?],(tn io*|ti (d|eo))
+False,1170,23,23,24,dcheedyalain,pr ae,[?],pr ae*
+False,1176,20,20,21,kchaindytedol,ne gl,[?],ne gl*
+False,1178,19,19,20,oleeeschedy,en e,[?],en (e|ee)*
+False,1180,11,11,12,qokeeykeor,s ii,[?],(tu ii*|(s|tu) ii)
+False,1180,22,23,24,kshoddaiin,si n,[?],(si (n|ma|vq)*|si mr)
+False,1187,21,21,22,oteyqooiin,v en,[?],(v|ue) en*
+False,1188,1,1,2,cheyodyal,c on,[?],(c|ee) on*
+False,1190,18,18,19,opostedam,us ro,[?],us ro*
+False,1191,7,7,8,otainaldar,u ae,[?],(u|ue) ae*
+False,1192,11,11,12,octheocthdy,bu li,[?],(bp bi*|bu li)
+False,1199,9,9,10,otcheoqokar,ru m,[?],ru (m|ts)*
+False,1199,18,19,20,tchylses,rt al,[?],(rt al*|ry ml)
+False,1199,22,24,25,okalkedal,l is,[?],((l|en) is*|ed ss)
+False,1199,35,38,39,cheeyto,d ri,[?],(eu ai*|(d|eu) ri)
+False,1200,5,5,6,darotsheey,e du,[?],(di cu*|(e|ms|vc) du)
+False,1201,32,33,34,daraiinqokar,da m,[?],da (m|ts)*
+False,1210,30,30,31,okaiindleal,t qu,[?],(t|ea) qu*
+False,1211,16,16,17,qolfchees,a ut,[?],((a|me|eb) ut*|mi zt)
+False,1212,6,6,7,olchalqokaiin,an t,[?],an (t|ta)*
+False,1214,15,15,16,opchychedy,nt e,[?],(nt (e|ee)*|ux ie)
+False,1214,17,18,19,kyaiin,it o,[?],it o*
+False,1219,5,5,6,qopairykcheody,ra li,[?],ra li*
+False,1220,18,18,19,okedylsedy,c ae,[?],(c|ee) ae*
+False,1220,22,23,24,kchdyqokaiin,ni t,[?],ni (t|ta)*
+False,1224,5,5,6,otainshctheedy,u mr,[?],(u|ue) mr*
+False,1225,14,14,15,shedyqokeedain,i tu,[?],(i|ae) tu*
+False,1225,36,37,38,chodydalo,em di,[?],em di*
+False,1226,16,16,17,opcheeskar,nt is,[?],(nu ys*|nt is)
+False,1233,10,10,11,sheeypar,t us,[?],(t|au) us*
+False,1234,10,10,11,kainokeey,ie s,[?],ie (s|eu)*
+False,1235,21,21,22,qokdarqokeedy,te r,[?],te (r|tr)*
+False,1240,5,5,6,opchdorcheeos,nm ed,[?],(nf td*|nm ed|nn gd)
+False,1240,24,25,26,okchalsokain,nq u,[?],(nn ye*|nq (u|ee))
+False,1241,14,14,15,ddalqolkeal,ma pu,[?],ma pu*
+False,1241,23,24,25,osolchaim,ni co,[?],(ne eo*|ni co|dr ao)
+False,1242,1,1,2,chckheypo,d ui,[?],(d|ae) ui*
+False,1242,11,12,13,olkeeychol,s a,(s|uu) (a|ee)*,(uu ie*|(s|uu) (a|ee))
+False,1243,1,1,2,qokeedyolg,r eg,[?],(r|tr) eg*
+False,1244,4,4,5,solkeedtsheody,os ci,[?],os ci*
+False,1251,32,32,33,shckhysolkody,c om,[?],(c|ft) om*
+False,1252,7,8,9,ollchdaiin,a cr,[?],(eb er*|(a|db) cr)
+False,1253,2,2,3,tdalchdo,ra ef,[?],ra ef*
+False,1253,5,6,7,qokaintair,u ra,[?],(u|te) ra*
+False,1254,2,3,4,teeockhedal,rs us,[?],(rs us*|ru ls)
+False,1255,14,14,15,qokeeylkche,s op,[?],(s|tu) op*
+False,1256,26,26,27,toroddy,ro ti,[?],ro ti*
+False,1260,15,15,16,peorarey,ui te,[?],ui te*
+False,1260,24,25,26,olcheyyoiiin,ae cq,[?],ae cq*
+False,1261,8,8,9,qokaiinodydam,t or,[?],(t|ta) or*
+False,1262,18,18,19,keeochol,is a,[?],(is (a|ee)*|iu ce)
+False,1263,8,8,9,okchedaiinsolky,nt ot,[?],nt ot*
+False,1264,29,30,31,otylchedy,p e,(p|ut) (e|ce)*,(uy (e|ee)*|(p|ut) (e|ce))
+False,1271,5,5,6,lkodlsain,si ae,[?],si ae*
+False,1271,18,19,20,ranol,os a,[?],os (a|db)*
+False,1277,28,28,29,sheeesshey,an i,[?],an (i|ae)*
+False,1278,28,28,29,shdainchey,am c,[?],am (c|ee)*
+False,1279,4,4,5,otainlsd,u mv,[?],(u|ue) (mv|an)*
+False,1279,18,19,20,ocheosdain,co n,[?],(cu mm*|cp nm|co (n|me|vz))
+False,1279,24,26,27,lkeyshor,se v,[?],(se (v|ao)*|sp ro)
+False,1281,11,11,12,okarshedy,m i,(m|es) (i|ae)*,((m|es) (i|ae)*|ed fe)
+False,1281,23,25,26,okarrshedam,m fo,[?],(m|es) fo*
+False,1286,36,36,37,sheolsair,r ma,(r|aa) ma*,(au aa*|(r|aa) ma|ap za|ag o)
+False,1287,6,6,7,okedylshair,c ea,[?],(c|ee) ea*
+False,1287,32,33,34,reeorqotedy,or i,[?],or (i|ie)*
+False,1290,3,3,4,dalsaredy,n ve,[?],((mq|dr) te*|(n|mn|vb) ve)
+False,1294,27,27,28,sareodychcthaiin,vi sa,[?],vi sa*
+False,1297,21,21,22,oleedaiinchol,el a,[?],el (a|ee)*
+False,1298,19,19,20,otedyosam,i nt,[?],(i|ue) nt*
+False,1298,26,27,28,sheedysheol,u r,(u|ar) (r|aa)*,(as ra*|(u|ar) (r|aa))
+False,1304,2,2,3,qoolsolkear,eq ue,[?],(eq ue*|ee oe)
+False,1304,7,8,9,tsheeyqotal,cu l,[?],cu (l|in)*
+False,1304,16,18,19,qoteedyqotl,r ib,[?],(r|ir) ib*
+False,1304,21,24,25,ckheeodokeeor,up er,[?],up er*
+False,1304,28,32,33,lpchedarololy,xp ed,[?],xp ed*
+False,1304,29,34,35,keeedfcheed,ib us,[?],ib us*
+False,1305,5,5,6,salaimtedal,io rs,[?],io rs*
+False,1305,21,22,23,olotchdy,a b,(a|db) (b|ri)*,(ei ri*|(a|db) (b|ri))
+False,1309,9,9,10,ainytcheol,o sa,[?],o sa*
+False,1315,26,26,27,dshdaiinoty,er p,[?],er (p|ut)*
+False,1316,5,5,6,oriinotear,sq ue,[?],sq ue*
+False,1316,9,10,11,qokeeychedy,s e,(s|tu) (e|ee)*,(tu ie*|(s|tu) (e|ee))
+False,1318,6,6,7,chdydaledy,a de,[?],(a|ei) de*
+False,1318,24,25,26,saiinorol,l se,[?],(l|ma) se*
+False,1322,38,39,40,sheedydaiin,u n,(u|ar) (n|ma|vq)*,(as cr*|(u|ar) (n|ma|vq))
+False,1323,6,6,7,oloked,a ea,[?],(ei ia*|(a|db) ea)
+False,1323,16,17,18,otsheoopcheeody,du nd,[?],du nd*
+False,1323,31,33,34,lkedchey,sa c,[?],(sa (c|ee)*|sp pe)
+False,1325,12,12,13,qolchorqokeedy,bo r,[?],bo (r|tr)*
+False,1330,16,16,17,ykeeosokedam,id eo,[?],(id eo*|is yo)
+False,1330,22,23,24,olshodyolcho,im ai,[?],im ai*
+False,1331,23,23,24,otedyqokair,i ta,[?],(i|ue) ta*
+False,1333,20,20,21,areeyshcthdar,tu me,[?],tu me*
+False,1334,35,35,36,qokololkair,q ua,[?],(q|te) ua*
+False,1335,30,30,31,cheolodaiiin,a df,[?],(a|ea) (df|tc)*
+False,1348,27,27,28,sheeosychaim,ad io,[?],ad io*
+False,1349,18,18,19,aiintshedol,o cl,[?],o cl*
+False,1351,26,26,27,okeddar,ea e,[?],(ep me*|ea (e|ms|vc))
+False,1352,4,4,5,oparyqol,ut a,[?],ut (a|me|eb)*
+False,1352,12,13,14,keedaiinqokal,il l,[?],il (l|tn)*
+False,1352,20,22,23,opedyqotey,ue v,[?],ue (v|ie)*
+False,1356,32,32,33,ychomshedy,it i,[?],it (i|ae)*
+False,1357,12,12,13,cheamol,ef a,[?],ef (a|db)*
+False,1358,23,23,24,ysheeolqokeey,ru s,[?],ru (s|tu)*
+False,1358,29,30,31,ychodychdy,im a,[?],(ii ii*|im (a|ei))
+False,1358,36,38,39,daredyqokar,de m,[?],de (m|ts)*
+False,1367,7,7,8,solkeedyotain,or u,[?],or (u|ue)*
+False,1368,26,26,27,ytchedaiinpchedy,st te,[?],st te*
+False,1368,30,31,32,okeedychedy,r e,(r|er) (e|ee)*,(es ie*|(r|er) (e|ee))
+False,1370,6,6,7,leamqol,mf a,[?],mf (a|me|eb)*
+False,1370,17,18,19,okaiinopeeo,t us,[?],(t|ea) us*
+False,1371,1,1,2,pchedyqoteedy,te r,[?],te (r|ir)*
+False,1372,16,16,17,okarreeody,m od,[?],(m|es) od*
+False,1372,25,26,27,kcheeeodyar,nd e,[?],nd e*
+False,1376,26,26,27,qotedainol,im a,[?],im (a|db)*
+False,1377,13,13,14,laiinotol,ma q,[?],ma (q|ue)*
+False,1377,27,28,29,qokytor,p ro,[?],(mg ao*|(p|tt) ro)
+False,1379,5,5,6,salaryokch,it ex,[?],it ex*
+False,1379,32,33,34,daryeeychedy,qu e,[?],(qu ie*|qu (e|ee))
+False,1381,9,9,10,darshckhes,e fl,[?],(e|ms|vc) fl*
+False,1381,35,36,37,solchedamtedy,go re,[?],go re*
+False,1382,13,13,14,qokedyareol,i ta,[?],(i|te) ta*
+False,1387,10,10,11,chckharam,as o,[?],(ad ot*|as o)
+False,1388,13,13,14,amytar,o as,[?],o as*
+False,1388,34,35,36,shiinpeeedy,aq uo,[?],aq uo*
+False,1389,35,35,36,sheydaiin,i n,(i|ae) (n|ma|vq)*,((i|ae) (n|ma|vq)*|ap cr)
+False,1394,13,13,14,otlqoeear,ub er,[?],ub er*
+False,1396,4,4,5,oteeyqokdaiin,s tr,[?],(s|uu) tr*
+False,1396,13,14,15,keeloshain,if fe,[?],if fe*
+False,1397,13,13,14,shckhainyshy,fe rt,[?],fe rt*
+False,1404,31,34,35,ofeoar,qu e,[?],(qp ds*|qu e)
+False,1406,5,5,6,otedyol,i a,(i|ue) (a|db)*,(ua ce*|(i|ue) (a|db))
+False,1406,10,11,12,qokaiinchesy,t ec,[?],(t|ta) ec*
+False,1406,19,21,22,tsheesotody,ct um,[?],ct um*
+False,1407,26,26,27,chckhylsey,e ae,[?],((e|at) ae*|ay me)
+False,1408,1,1,2,qokchedydar,h e,(h|le) (e|ms|vc)*,(la ce*|(h|le) (e|ms|vc))
+False,1414,2,2,3,otoool,ui de,[?],ui de*
+False,1414,26,28,29,ltalokar,on m,[?],on (m|es)*
+False,1415,8,8,9,ykamqokeedy,it r,[?],it (r|tr)*
+False,1415,21,22,23,yotchaly,o ra,[?],(ci ra*|o ra)
+False,1421,32,34,35,shedychedy,i e,(i|ae) (e|ee)*,((i|ae) (e|ee)*|aa ie)
+False,1423,2,2,3,sheeodyqopcheor,ad ri,[?],ad ri*
+False,1423,15,16,17,shololsheod,s in,[?],(s|ae) in*
+False,1423,30,32,33,cheeorlchey,er c,[?],er (c|ce)*
+False,1429,9,9,10,aiiineedarchedy,mm e,[?],mm (e|ee)*
+False,1430,19,19,20,shedyqokair,i ta,[?],(i|ae) ta*
+False,1431,13,13,14,kcheerqokedy,nh i,[?],nh (i|te)*
+False,1431,22,23,24,rchearolkar,te m,[?],te (m|us)*
+False,1433,18,18,19,dololdaiin,be n,[?],(be (n|ma|vq)*|bi mr|(me|xb) er)
+False,1433,25,26,27,tchearypchdy,re li,[?],re li*
+False,1434,10,10,11,qokeedyky,r it,[?],(tu vt*|ts it|(r|tr) it)
+False,1434,19,20,21,daiinlcha,n cd,[?],(n|ma|vq) cd*
+False,1434,23,25,26,pchopsheeol,ti bu,[?],(ti bu*|ux yu)
+False,1438,21,21,22,qoeorsheedy,ei u,[?],(ei (u|ar)*|eu fr)
+False,1440,38,38,39,shedysheey,i t,(i|ae) (t|au)*,((i|ae) (t|au)*|aa ru)
+False,1445,5,5,6,saleeeyqokeor,ic ti,[?],ic ti*
+False,1445,21,22,23,charyqokain,et u,[?],et (u|te)*
+False,1445,28,30,31,qotedyshar,i g,(i|ie) (g|as)*,(ia rs*|(i|ie) (g|as))
+False,1447,7,7,8,qokarcheol,m a,(m|ts) (a|ea)*,((m|ts) (a|ea)*|td ta)
+False,1447,15,16,17,lkeesol,su me,[?],(sp qe*|su (me|zb)|st (a|db))
+False,1448,24,24,25,chckheeorychdl,ar ix,[?],ar ix*
+False,1449,31,31,32,odeeytedy,tu re,[?],(tu ae*|tu re)
+False,1450,35,35,36,qokychdy,p a,(p|tt) (a|ei)*,((p|tt) (a|ei)*|mg ii)
+False,1452,10,10,11,lkailokain,sc u,[?],sc (u|ee)*
+False,1456,15,15,16,qokeorqoeod,ti en,[?],ti en*
+False,1460,32,32,33,sheedychol,u a,(u|ar) (a|ee)*,(as ie*|(u|ar) (a|ee))
+False,1461,12,12,13,qokaraleedy,m ar,[?],(m|ts) ar*
+False,1461,23,24,25,qokeedyor,r a,(r|tr) (a|dc)*,(ts co*|(r|tr) (a|dc))
+False,1467,18,18,19,qoeeoror,er a,[?],(eu so*|es oo|er (a|dc))
+False,1467,31,32,33,okaiinychedam,t io,[?],(t|ea) io*
+False,1468,23,23,24,aiiindalsheol,ma r,[?],ma (r|aa)*
+False,1472,7,7,8,ytchedaiindar,st e,[?],st (e|ms|vc)*
+False,1477,2,2,3,qoesydaiin,ec n,[?],(ec (n|ma|vq)*|el cr|ep gr)
+False,1477,3,4,5,cholsoleeey,a sc,[?],(eq ec*|(a|ee) sc)
+False,1478,6,6,7,dareeydal,du n,[?],(du ca*|du (n|mn|vb))
+False,1478,24,25,26,ltalchedy,on e,[?],(on (e|ee)*|od (e|ce))
+False,1479,7,7,8,fcheainqol,un a,[?],un (a|me|eb)*
+False,1479,40,41,42,cheedydar,d e,(d|er) (e|ms|vc)*,(es ce*|(d|er) (e|ms|vc))
+False,1481,30,30,31,opchypeedy,nt ur,[?],nt ur*
+False,1482,33,33,34,chcthsdol,sv a,[?],(sr (me|xb)*|sv (a|db))
+False,1491,18,18,19,olyolokcheos,ne no,[?],ne no*
+False,1492,13,13,14,qolddy,a mi,[?],((a|me|eb) mi*|dn (n|mt))
+False,1493,23,23,24,qopchdarolyo,re ni,[?],re ni*
+False,1498,8,8,9,reeorsaraiin,or va,[?],or va*
+False,1500,4,4,5,qoteeylkeal,s su,[?],(s|iu) su*
+False,1501,16,16,17,lseoyqoeed,ab es,[?],ab es*
+False,1502,33,33,34,otoiinqokaiin,un t,[?],un (t|ta)*
+False,1506,27,27,28,olkeeorroy,ur ob,[?],ur ob*
+False,1506,29,30,31,qokdaldar,ta e,[?],(tn ae*|mg de|ta (e|ms|vc))
+False,1507,17,17,18,shdarchckhey,ae d,[?],ae (d|ae)*
+False,1514,18,18,19,darytals,e aq,[?],((mt|vy|dt) rq*|(e|ms|vc) aq)
+False,1517,1,1,2,orcholdaiin,ge n,[?],(gi mr*|ge (n|ma|vq)|sx er)
+False,1518,20,20,21,lcheamchedy,cf e,[?],cf (e|ee)*
+False,1524,30,30,31,qokainsoledar,u sp,[?],(u|te) sp*
+False,1526,3,3,4,lesor,ml a,[?],(mp (mo|zc)*|ml (a|dc))
+False,1527,22,22,23,daledykchy,de nt,[?],(da lt*|de nt)
+False,1527,28,29,30,rchaiindar,ta e,[?],ta (e|ms|vc)*
+False,1528,28,28,29,qokchdyoledain,b em,[?],(b|li) em*
+False,1532,5,5,6,olsheardal,ie n,[?],(ip ta*|ie (n|mn|vb))
+False,1541,29,29,30,olrol,ec a,[?],((a|db) oe*|ec (a|db))
+False,1550,9,9,10,olshearokeedy,ie r,[?],ie (r|er)*
+False,1554,30,30,31,keeeyshedy,ic i,[?],ic (i|ae)*
+False,1562,15,16,17,seolchey,ma c,[?],(ma (c|ee)*|mu (c|ce)|mp ae)
+False,1562,16,18,19,chdaiinqokol,er q,[?],er (q|te)*
+False,1568,4,4,5,ykodycheol,im a,[?],(im (a|ea)*|ii ia)
+False,1569,13,13,14,okeealdairdy,em fi,[?],em fi*
+False,1569,25,26,27,dchodqotain,pi u,[?],pi (u|ie)*
+False,1571,15,15,16,lkedyochaiin,se ca,[?],se ca*
+False,1571,21,22,23,qalsokain,mq u,[?],(mq (u|ee)*|mn ye)
+False,1576,25,25,26,arlkom,e st,[?],(tb it*|e st)
+False,1577,35,35,36,qokeedainsain,tu m,[?],tu (m|me)*
+False,1579,23,23,24,damtshdy,n ci,[?],(n|mt|vi) ci*
+False,1580,15,15,16,odyeeosaiin,od o,[?],(ou (dg|na)*|os (l|ma)|od o)
+False,1587,35,35,36,okeeylchdy,s ci,[?],(s|eu) ci*
+False,1588,2,2,3,aileqochdar,yp he,[?],yp he*
+False,1588,22,23,24,ltoryaiin,ob o,[?],(oo ca*|ob o|oi ya)
+False,1589,21,21,22,kdychctheol,ii sa,[?],ii sa*
+False,1589,34,35,36,okalqoeedy,l er,[?],(l|en) er*
+False,1590,26,26,27,kchoraiiinal,no mn,[?],no mn*
+False,1592,38,38,39,yteeesoaly,an da,[?],an da*
+False,1593,8,8,9,otedyschdy,i li,[?],(i|ue) li*
+False,1600,19,19,20,qokeedyol,r a,(r|tr) (a|db)*,(ts ce*|(r|tr) (a|db))
+False,1605,2,2,3,otardair,m n,(m|us) (n|ma)*,((m|us) (n|ma)*|ud oo)
+False,1605,21,22,23,sorealokeedy,tu r,[?],tu (r|er)*
+False,1605,34,36,37,otedysheedy,i u,(i|ue) (u|ar)*,((i|ue) (u|ar)*|ua rr)
+False,1606,13,13,14,okalotody,l um,[?],(l|en) um*
+False,1607,16,16,17,chckhedaiinor,at a,[?],at (a|dc)*
+False,1607,22,23,24,darykeeol,e iu,[?],((mt|vy|dt) iu*|(e|ms|vc) iu)
+False,1608,13,13,14,qockhotdy,vi ri,[?],vi ri*
+False,1608,22,23,24,shedylkeam,i sf,[?],(i|ae) sf*
+False,1609,14,15,16,oseosopcheam,no nf,[?],no nf*
+False,1615,34,34,35,okeeesokaiin,en t,[?],en (t|ea)*
+False,1616,18,18,19,ytcheeeoshedy,sv i,[?],sv (i|ae)*
+False,1616,20,21,22,solkedysorair,oe ta,[?],oe ta*
+False,1617,24,24,25,chedyqopchedam,e ro,[?],(e|ee) ro*
+False,1618,25,25,26,qokainaiiry,u nt,[?],(u|te) nt*
+False,1620,14,14,15,kshedylkaiin,se c,[?],se (c|sa)*
+False,1620,16,17,18,ockhorokar,lo m,[?],lo (m|es)*
+False,1626,7,7,8,okeeyqodl,s ex,[?],(s|eu) ex*
+False,1626,11,12,13,dainshoiiin,n aq,[?],(n|me|vz) aq*
+False,1629,18,18,19,okcheeodolcheedy,np ar,[?],np ar*
+False,1634,28,28,29,qoaiinpeedy,ea ur,[?],ea ur*
+False,1635,21,21,22,qockhoshckhy,vi c,[?],vi (c|ft)*
+False,1636,6,6,7,otdainodar,um de,[?],um (de|ts)*
+False,1637,34,34,35,oldchal,en en,[?],(en en*|(a|db) pn)
+False,1638,12,13,14,areorqokain,ti u,[?],ti (u|te)*

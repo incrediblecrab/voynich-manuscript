@@ -1,0 +1,179 @@
+{
+  "development_quire_excluded": "4",
+  "localization_by_role": {
+    "case": {
+      "geometry_check_failed": 29,
+      "inside_viewer_box": 22,
+      "multiple_candidate_canvases": 1,
+      "ok": 55,
+      "too_few_local_checkpoints": 1
+    },
+    "control": {
+      "geometry_check_failed": 29,
+      "inside_viewer_box": 22,
+      "multiple_candidate_canvases": 1,
+      "ok": 56
+    }
+  },
+  "measurement_by_role_and_offset": {
+    "case/-8": {
+      "gap": 48,
+      "missing_flank": 6,
+      "touching": 1
+    },
+    "case/0": {
+      "gap": 49,
+      "missing_flank": 3,
+      "touching": 3
+    },
+    "case/8": {
+      "gap": 47,
+      "missing_flank": 1,
+      "touching": 7
+    },
+    "control/-8": {
+      "gap": 50,
+      "missing_flank": 6
+    },
+    "control/0": {
+      "gap": 48,
+      "missing_flank": 6,
+      "touching": 2
+    },
+    "control/8": {
+      "gap": 48,
+      "missing_flank": 5,
+      "one_sided_touch": 1,
+      "touching": 2
+    }
+  },
+  "nondevelopment_pairs_attempted": 108,
+  "primary_tile_status": {
+    "case": {
+      "excluded": 3,
+      "gap": 49,
+      "touching": 3
+    },
+    "control": {
+      "excluded": 6,
+      "gap": 48,
+      "touching": 2
+    }
+  },
+  "results": {
+    "-8": {
+      "available": {
+        "cluster_percentile_95": [
+          8.518518518518519,
+          13.03395061728395
+        ],
+        "leave_one_sheet_out_range": [
+          10.137820512820513,
+          11.253205128205128
+        ],
+        "mean_agreed_minus_disputed_px": 10.725308641975309,
+        "pair_weighted_median_agreed_px": 16.0,
+        "pair_weighted_median_disputed_px": 7.0,
+        "pairs": 45,
+        "sheets": 27,
+        "sheets_negative": 2,
+        "sheets_positive": 25,
+        "sheets_zero": 0
+      },
+      "same_pairs_all_thresholds": {
+        "cluster_percentile_95": [
+          9.064102564102566,
+          13.186057692307692
+        ],
+        "leave_one_sheet_out_range": [
+          10.486666666666665,
+          11.546666666666665
+        ],
+        "mean_agreed_minus_disputed_px": 11.083333333333332,
+        "pair_weighted_median_agreed_px": 16.0,
+        "pair_weighted_median_disputed_px": 6.0,
+        "pairs": 39,
+        "sheets": 26,
+        "sheets_negative": 1,
+        "sheets_positive": 25,
+        "sheets_zero": 0
+      }
+    },
+    "0": {
+      "available": {
+        "cluster_percentile_95": [
+          7.1761904761904765,
+          12.920267857142855
+        ],
+        "leave_one_sheet_out_range": [
+          9.47283950617284,
+          10.769135802469135
+        ],
+        "mean_agreed_minus_disputed_px": 10.063095238095238,
+        "pair_weighted_median_agreed_px": 16.0,
+        "pair_weighted_median_disputed_px": 5.0,
+        "pairs": 47,
+        "sheets": 28,
+        "sheets_negative": 3,
+        "sheets_positive": 25,
+        "sheets_zero": 0
+      },
+      "same_pairs_all_thresholds": {
+        "cluster_percentile_95": [
+          7.621794871794872,
+          12.955128205128204
+        ],
+        "leave_one_sheet_out_range": [
+          9.7,
+          11.1
+        ],
+        "mean_agreed_minus_disputed_px": 10.326923076923077,
+        "pair_weighted_median_agreed_px": 16.0,
+        "pair_weighted_median_disputed_px": 6.0,
+        "pairs": 39,
+        "sheets": 26,
+        "sheets_negative": 2,
+        "sheets_positive": 24,
+        "sheets_zero": 0
+      }
+    },
+    "8": {
+      "available": {
+        "cluster_percentile_95": [
+          6.842261904761904,
+          12.059523809523808
+        ],
+        "leave_one_sheet_out_range": [
+          8.796296296296296,
+          9.87037037037037
+        ],
+        "mean_agreed_minus_disputed_px": 9.375,
+        "pair_weighted_median_agreed_px": 14.0,
+        "pair_weighted_median_disputed_px": 5.0,
+        "pairs": 48,
+        "sheets": 28,
+        "sheets_negative": 3,
+        "sheets_positive": 24,
+        "sheets_zero": 1
+      },
+      "same_pairs_all_thresholds": {
+        "cluster_percentile_95": [
+          7.269230769230769,
+          12.217948717948717
+        ],
+        "leave_one_sheet_out_range": [
+          9.146666666666668,
+          10.306666666666667
+        ],
+        "mean_agreed_minus_disputed_px": 9.756410256410257,
+        "pair_weighted_median_agreed_px": 14.0,
+        "pair_weighted_median_disputed_px": 5.0,
+        "pairs": 39,
+        "sheets": 26,
+        "sheets_negative": 2,
+        "sheets_positive": 23,
+        "sheets_zero": 1
+      }
+    }
+  }
+}

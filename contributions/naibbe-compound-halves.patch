@@ -1,0 +1,46 @@
+diff --git a/decrypt_naibbe.py b/decrypt_naibbe.py
+--- a/decrypt_naibbe.py
++++ b/decrypt_naibbe.py
+@@ -115,11 +115,11 @@
+         # EXACTLY two tokens: we disable compound recursion but still allow bigram ambiguity display
+         left_decoded = decrypt_naibbe_token(
+             left, unigram_map, prefix_map, suffix_map, all_word_types, basic=basic, compound=False
+-        ) if left in all_word_types else "[?]"
++        )
+ 
+         right_decoded = decrypt_naibbe_token(
+             right, unigram_map, prefix_map, suffix_map, all_word_types, basic=basic, compound=False
+-        ) if right in all_word_types else "[?]"
++        )
+ 
+         if "[?]" not in (left_decoded, right_decoded):
+             candidates.append((left_decoded + " " + right_decoded, abs(len(left) - len(right))))
+diff --git a/tests/test_compound_halves.py b/tests/test_compound_halves.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_compound_halves.py
+@@ -0,0 +1,24 @@
++"""A legal Naibbe half may itself be composed of a prefix and suffix."""
++
++import unittest
++from decrypt_naibbe import decrypt_naibbe_token
++
++
++class CompoundHalfTest(unittest.TestCase):
++    def decode(self,token,**kwargs):
++        u={'aa':'x'};p={'p':'m'};s={'q':'n'}
++        return decrypt_naibbe_token(token,u,p,s,set(u)|set(p)|set(s),**kwargs)
++
++    def test_composed_words_are_eligible_halves(self):
++        self.assertEqual(self.decode('aapq'),'x mn*')
++        self.assertEqual(self.decode('pqpq'),'mn mn*')
++
++    def test_compound_fallback_still_stops_at_two(self):
++        self.assertEqual(self.decode('pqpqpq'),'[?]')
++        self.assertEqual(self.decode('aapq',compound=False),'[?]')
++
++    def test_atomic_reading_still_takes_precedence(self):
++        self.assertEqual(decrypt_naibbe_token('aapq',{'aa':'x','aapq':'z'},{'p':'m'},{'q':'n'},{'aa','aapq','p','q'}),'z')
++
++
++if __name__=='__main__':unittest.main()

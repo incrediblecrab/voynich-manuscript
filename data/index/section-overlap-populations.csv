@@ -1,0 +1,5 @@
+policy,page_headers,eligible_panels,unassigned_or_mixed_hand,unassigned_register_after_hand_filter,other_label,no_eligible_text
+all_page_headers,227,196,1,30,0,0
+any_shared_P,227,195,1,30,0,1
+strict_plain_P,227,176,1,30,0,20
+hand_only_shared_P,227,205,1,0,0,21

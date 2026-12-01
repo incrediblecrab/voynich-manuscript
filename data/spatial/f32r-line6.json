@@ -1,0 +1,20 @@
+{
+  "locus": "f32r.6,+P0",
+  "canvas_oid": "1006136",
+  "image_file": "data/yale/f32r-1006136.jpg",
+  "crop_xywh": [422, 862, 510, 175],
+  "method": "Provisional visual alignment by a model inspecting a native-resolution Yale crop with the IT and ZL readings available. Regions are locators, not ground truth or traced ink outlines. Native pixel origin at the top left; rectangles can overlap.",
+  "units": [
+    {"eva": "f", "xywh": [446, 873, 60, 137]},
+    {"eva": "ch", "xywh": [484, 982, 54, 29]},
+    {"eva": "o", "xywh": [537, 980, 30, 27]},
+    {"eva": "t", "xywh": [571, 902, 58, 103]},
+    {"eva": "ch", "xywh": [626, 973, 57, 28]},
+    {"eva": "e", "xywh": [690, 973, 22, 24]},
+    {"eva": "y", "xywh": [719, 974, 38, 58]},
+    {"eva": "ch", "xywh": [765, 979, 52, 29]},
+    {"eva": "e", "xywh": [817, 980, 26, 25]},
+    {"eva": "d", "xywh": [843, 962, 31, 46]},
+    {"eva": "y", "xywh": [877, 978, 37, 53]}
+  ]
+}

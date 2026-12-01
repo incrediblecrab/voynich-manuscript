@@ -1,0 +1,20 @@
+{
+  "controls_correct": {
+    "calibration": 4,
+    "identical": 4,
+    "repeat": 6
+  },
+  "passes_quality_gates": true,
+  "real_descriptive_counts": {
+    "agreed": 55
+  },
+  "sheet_majorities": {
+    "agreed": 28
+  },
+  "trial_counts": {
+    "calibration": 4,
+    "identical": 4,
+    "real": 55,
+    "repeat": 6
+  }
+}

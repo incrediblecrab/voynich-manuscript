@@ -1,0 +1,31 @@
+# Instruction files stay on disk, untracked, in a public repository
+CLAUDE.md
+AGENTS.md
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv
+
+# Third-party files whose redistribution terms are unclear or too large for GitHub.
+# scripts/fetch_sources.py downloads them and checks data/SHA256SUMS.
+data/yale/ms408-facsimile.pdf
+data/lab/
+data/history/
+data/controls/*
+!data/controls/gibberish_transcriptions.zip
+!data/controls/gaskell-bowern-notice.txt
+!data/controls/meaningful-sources.txt
+!data/controls/caesar/
+data/controls/caesar/*
+!data/controls/caesar/sources.csv
+!data/controls/historical-works/
+data/controls/historical-works/*
+!data/controls/historical-works/members.csv
+!data/controls/naibbe/
+data/controls/naibbe/*
+!data/controls/naibbe/inputs.csv
+
+# Large intermediate outputs written by experiments; keep summaries, not raw dumps
+scratch/

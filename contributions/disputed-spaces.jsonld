@@ -1,0 +1,576 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "urn:uuid:a8b790a0-d4b0-5d0b-926a-79b7e09457d8",
+  "type": "AnnotationCollection",
+  "label": "Beinecke MS 408: two reported readings at disputed spaces; approximate whole-word regions, not split locations",
+  "total": 14,
+  "first": {
+    "id": "urn:uuid:fd56fcb5-73ea-50e4-a333-ae9995345465",
+    "type": "AnnotationPage",
+    "partOf": "urn:uuid:a8b790a0-d4b0-5d0b-926a-79b7e09457d8",
+    "startIndex": 0,
+    "items": [
+      {
+        "id": "urn:uuid:601b2b4f-15d5-515d-a0e3-6e7bbfba5ebe",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f103r.22,+P0, viewer word 246: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "chepar",
+            "format": "text/plain",
+            "label": "IT2a-n / f103r.22,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f103r.22,+P0; 0-based half-open EVA letter interval [47,53)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "chep.ar",
+            "format": "text/plain",
+            "label": "ZL3b-n / f103r.22,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f103r.22,+P0; 0-based half-open EVA letter interval [47,53)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006254",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2688 3805\" width=\"2688\" height=\"3805\"><polygon points=\"1798.471071,1358.197531 1954.116850,1354.764756 1955.945771,1437.764182 1800.299992,1441.196958\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f103r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:27d35132-6a0d-5a5f-bb90-adf4ae7ff84f",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f108r.48,+P0, viewer word 461: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "qokeol",
+            "format": "text/plain",
+            "label": "IT2a-n / f108r.48,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f108r.48,+P0; 0-based half-open EVA letter interval [7,13)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "qokeo.l",
+            "format": "text/plain",
+            "label": "ZL3b-n / f108r.48,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f108r.48,+P0; 0-based half-open EVA letter interval [7,13)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006264",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2641 3787\" width=\"2641\" height=\"3787\"><polygon points=\"585.787891,2981.637941 791.876512,2978.453956 793.800090,3081.561674 587.711469,3084.745659\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f108r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:34d9bee5-4da4-5220-9532-37548db3a1fe",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f115r.26,+P0, viewer word 262: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "qoteeos",
+            "format": "text/plain",
+            "label": "IT2a-n / f115r.26,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f115r.26,+P0; 0-based half-open EVA letter interval [14,21)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "qoteeo.s",
+            "format": "text/plain",
+            "label": "ZL3b-n / f115r.26,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f115r.26,+P0; 0-based half-open EVA letter interval [14,21)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006274",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2584 3786\" width=\"2584\" height=\"3786\"><polygon points=\"712.732360,1764.763230 940.246615,1765.347523 939.933389,1848.058715 712.419134,1847.474423\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f115r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:bef6831e-f187-5c9e-b4f6-ac939d5903d3",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f115r.30,+P0, viewer word 303: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "rchar",
+            "format": "text/plain",
+            "label": "IT2a-n / f115r.30,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f115r.30,+P0; 0-based half-open EVA letter interval [26,31)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "r.char",
+            "format": "text/plain",
+            "label": "ZL3b-n / f115r.30,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f115r.30,+P0; 0-based half-open EVA letter interval [26,31)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006274",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2584 3786\" width=\"2584\" height=\"3786\"><polygon points=\"1145.942312,2065.706770 1342.431896,2066.211386 1342.157823,2138.583680 1145.668239,2138.079063\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f115r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:0cee139f-17fd-52a9-9981-fbbc5831307d",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f115v.15,+P0, viewer word 136: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "rar",
+            "format": "text/plain",
+            "label": "IT2a-n / f115v.15,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f115v.15,+P0; 0-based half-open EVA letter interval [44,47)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "r.ar",
+            "format": "text/plain",
+            "label": "ZL3b-n / f115v.15,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f115v.15,+P0; 0-based half-open EVA letter interval [44,47)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006275",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2676 3697\" width=\"2676\" height=\"3697\"><polygon points=\"2116.211816,1056.081728 2251.708168,1060.764902 2249.891357,1124.342785 2114.395005,1119.659612\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f115v.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:8dca32e6-e471-5fb7-8bc8-8ce6fcd4a0e9",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f116r.41,+P0, viewer word 443: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "rain",
+            "format": "text/plain",
+            "label": "IT2a-n / f116r.41,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f116r.41,+P0; 0-based half-open EVA letter interval [12,16)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "r.ain",
+            "format": "text/plain",
+            "label": "ZL3b-n / f116r.41,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f116r.41,+P0; 0-based half-open EVA letter interval [12,16)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006276",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2559 3787\" width=\"2559\" height=\"3787\"><polygon points=\"752.252282,2601.599470 885.727343,2598.387390 887.850066,2670.298441 754.375005,2673.510521\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f116r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:f5505163-6747-5da9-bb67-0e6cdde2623a",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f24r.20,+Pc, viewer word 106: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "samchorly",
+            "format": "text/plain",
+            "label": "IT2a-n / f24r.20,+Pc",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=locus_start, right=locus_end. Source locus f24r.20,+Pc; 0-based half-open EVA letter interval [0,9)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "sam.chorly",
+            "format": "text/plain",
+            "label": "ZL3b-n / f24r.20,+Pc",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=locus_start, right=locus_end. Source locus f24r.20,+Pc; 0-based half-open EVA letter interval [0,9)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006120",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2688 3719\" width=\"2688\" height=\"3719\"><polygon points=\"579.343498,1848.221170 922.664193,1843.084954 924.058316,1971.876911 580.737620,1977.013127\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f24r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:00e3eb32-2564-5476-b696-d4c4f4c6a211",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f24v.9,+P0, viewer word 47: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "chorom",
+            "format": "text/plain",
+            "label": "IT2a-n / f24v.9,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=locus_end. Source locus f24v.9,+P0; 0-based half-open EVA letter interval [11,17)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "chor.om",
+            "format": "text/plain",
+            "label": "ZL3b-n / f24v.9,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=locus_end. Source locus f24v.9,+P0; 0-based half-open EVA letter interval [11,17)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006121",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2864 3771\" width=\"2864\" height=\"3771\"><polygon points=\"1082.108486,1221.136490 1309.576304,1221.413780 1309.314551,1300.811575 1081.846734,1300.534285\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f24v.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:88d9911e-910f-5da1-b9c8-10db37ec836e",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f44v.1,@P0, viewer word 3: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "dchor",
+            "format": "text/plain",
+            "label": "IT2a-n / f44v.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f44v.1,@P0; 0-based half-open EVA letter interval [15,20)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "d.chor",
+            "format": "text/plain",
+            "label": "ZL3b-n / f44v.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f44v.1,@P0; 0-based half-open EVA letter interval [15,20)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006161",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2882 3769\" width=\"2882\" height=\"3769\"><polygon points=\"1450.959174,448.552162 1620.319464,446.799617 1620.914888,508.914207 1451.554598,510.666752\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f44v.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:ea9d33d9-aa36-51ff-9f93-82dce402c533",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f45r.4,+P0, viewer word 28: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "lory",
+            "format": "text/plain",
+            "label": "IT2a-n / f45r.4,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=locus_start, right=dot. Source locus f45r.4,+P0; 0-based half-open EVA letter interval [0,4)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "lor.y",
+            "format": "text/plain",
+            "label": "ZL3b-n / f45r.4,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=locus_start, right=dot. Source locus f45r.4,+P0; 0-based half-open EVA letter interval [0,4)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006162",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2823 3706\" width=\"2823\" height=\"3706\"><polygon points=\"311.331552,710.500844 447.789445,709.403768 447.187365,798.608816 310.729472,799.705892\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f45r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:12f1e416-3f21-5c8a-a640-f57e06e6b38a",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f55r.3,+P0, viewer word 30: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "saiin",
+            "format": "text/plain",
+            "label": "IT2a-n / f55r.3,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=locus_end. Source locus f55r.3,+P0; 0-based half-open EVA letter interval [43,48)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "s.aiin",
+            "format": "text/plain",
+            "label": "ZL3b-n / f55r.3,+P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=locus_end. Source locus f55r.3,+P0; 0-based half-open EVA letter interval [43,48)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006182",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2793 3738\" width=\"2793\" height=\"3738\"><polygon points=\"1836.918955,600.726442 2007.844685,599.045168 2007.860639,660.078616 1836.934909,661.759890\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f55r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:c8ef26fe-32ce-527c-b96f-be86271c0c7e",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f67r1.1,@P0, viewer word 7: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "oaiin",
+            "format": "text/plain",
+            "label": "IT2a-n / f67r1.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=locus_end. Source locus f67r1.1,@P0; 0-based half-open EVA letter interval [44,49)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "o.aiin",
+            "format": "text/plain",
+            "label": "ZL3b-n / f67r1.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=locus_end. Source locus f67r1.1,@P0; 0-based half-open EVA letter interval [44,49)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006194",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 4972 3738\" width=\"4972\" height=\"3738\"><polygon points=\"2041.580452,406.835396 2177.396078,408.798355 2176.473716,481.998374 2040.658090,480.035415\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f67r1.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:1b32e111-8f04-5bcc-8847-8130c7bc55af",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f68v3.1,@P0, viewer word 6: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "sholschey",
+            "format": "text/plain",
+            "label": "IT2a-n / f68v3.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f68v3.1,@P0; 0-based half-open EVA letter interval [37,46)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "shol.s.chey",
+            "format": "text/plain",
+            "label": "ZL3b-n / f68v3.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f68v3.1,@P0; 0-based half-open EVA letter interval [37,46)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006197",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 8135 3843\" width=\"8135\" height=\"3843\"><polygon points=\"1800.786698,296.084591 2066.691847,295.956022 2066.686191,388.330353 1800.781042,388.458922\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f68v3.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      },
+      {
+        "id": "urn:uuid:f62d81eb-a739-5197-b57d-e1bfdde9eb56",
+        "type": "Annotation",
+        "motivation": "describing",
+        "label": "f87r.1,@P0, viewer word 2: disputed spacing",
+        "body": [
+          {
+            "type": "TextualBody",
+            "value": "ypchocpheosaiin",
+            "format": "text/plain",
+            "label": "IT2a-n / f87r.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/IT2a-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f87r.1,@P0; 0-based half-open EVA letter interval [17,32)."
+          },
+          {
+            "type": "TextualBody",
+            "value": "ypcho.cpheo.saiin",
+            "format": "text/plain",
+            "label": "ZL3b-n / f87r.1,@P0",
+            "http://purl.org/dc/terms/source": {
+              "id": "https://www.voynich.nu/data/ZL3b-n.txt"
+            },
+            "http://purl.org/dc/terms/description": "EVA substring; boundaries at edges of selected box: left=dot, right=dot. Source locus f87r.1,@P0; 0-based half-open EVA letter interval [17,32)."
+          }
+        ],
+        "target": {
+          "type": "SpecificResource",
+          "source": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006232",
+          "selector": {
+            "type": "SvgSelector",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2753 3745\" width=\"2753\" height=\"3745\"><polygon points=\"1000.851079,361.278009 1453.457991,357.803226 1455.341007,512.773452 1002.734095,516.248235\" /></svg>"
+          }
+        },
+        "http://purl.org/dc/terms/source": {
+          "id": "https://raw.githubusercontent.com/lrozanova/voynich-units/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes/f87r.js"
+        },
+        "http://purl.org/dc/terms/description": "The polygon locates the entire viewer word on the Yale canvas; no pixel position, lexical decision, or translation is assigned to any disputed boundary."
+      }
+    ]
+  },
+  "last": "urn:uuid:fd56fcb5-73ea-50e4-a333-ae9995345465"
+}

@@ -1,0 +1,7 @@
+basic,ancestry,tokens,same_output,changed_output,unknown_before,unknown_after,old_contains_truth,new_contains_truth,old_unique_correct,new_unique_correct,old_nonempty_missing_truth,new_nonempty_missing_truth,unknown_to_true_singleton,unknown_to_ambiguous_contains_truth,formerly_single_now_ambiguous,previously_starred_true_now_starred_wrong,newly_rescued_with_starred_wrong,starred_after,starred_after_contains_truth
+True,more_than_two,28,28,0,28,28,0,0,0,0,0,0,0,0,0,0,0,0,0
+True,two,957,165,792,715,0,219,934,219,670,23,23,528,187,77,51,117,932,764
+True,unchanged,32765,32765,0,0,0,32765,32765,32533,32533,0,0,0,0,0,0,0,0,0
+False,more_than_two,28,28,0,28,28,0,0,0,0,0,0,0,0,0,0,0,0,0
+False,two,957,165,792,715,0,219,934,2,210,23,23,208,507,0,51,117,932,764
+False,unchanged,32765,32765,0,0,0,32765,32765,17875,17875,0,0,0,0,0,0,0,0,0

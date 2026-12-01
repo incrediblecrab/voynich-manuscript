@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2793" height="3707"
+     viewBox="0 0 2793 3707" role="document" aria-labelledby="title description">
+<title id="title">f65r: public viewer word boxes on the Yale photograph</title>
+<desc id="description">Photograph: Yale Beinecke Library, MS 408, pinned facsimile PDF.
+Outlines are registered public viewer boxes, not new OCR or exact glyph boundaries.
+Hover for the supplied transcription; click to read its offline record.</desc>
+<style>
+polygon { fill: transparent; stroke: #00645d; stroke-opacity: .85;
+           stroke-width: 1; vector-effect: non-scaling-stroke; cursor: pointer; }
+a:hover polygon, a:focus polygon, polygon:target {
+  fill: #f3c14d; fill-opacity: .25; stroke: #933f20; stroke-width: 2; stroke-opacity: 1;
+}
+</style>
+<image href="../images/1006190.jpg" x="0" y="0"
+       width="2793" height="3707" preserveAspectRatio="none"/>
+<a href="f65r.html#word-0" target="_top" aria-label="f65r / viewer index 0: otaim (6 nearby checkpoints)"><polygon id="box-0" points="413.593405,2509.982761 531.854208,2510.094583 531.561158,2597.013187 413.300355,2596.901365"><title>f65r / viewer index 0: otaim (6 nearby checkpoints)</title></polygon></a><a href="f65r.html#word-1" target="_top" aria-label="f65r / viewer index 1: dam (11 nearby checkpoints)"><polygon id="box-1" points="531.854208,2510.094583 628.613046,2510.186073 628.393259,2575.375026 531.634420,2575.283536"><title>f65r / viewer index 1: dam (11 nearby checkpoints)</title></polygon></a><a href="f65r.html#word-2" target="_top" aria-label="f65r / viewer index 2: alam (18 nearby checkpoints)"><polygon id="box-2" points="660.865992,2510.216570 789.877777,2510.338557 789.584727,2597.257161 660.572942,2597.135174"><title>f65r / viewer index 2: alam (18 nearby checkpoints)</title></polygon></a>
+</svg>

@@ -1,0 +1,857 @@
+section,order,group,label,stage,reason,n_before,count,n_after,detail
+source,1,,,ZL edition,,,,,data/ivtff/ZL3b-n.txt sha256=bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+source,2,,,IT edition,,,,,data/ivtff/IT2a-n.txt sha256=7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+source,3,,,page index,,,,,data/index/pages.csv sha256=6626a59aa22ddb918e58110572c0320c55619423a3231c6a77e777261a16ee97
+source,4,,,canvas index,,,,,data/index/canvases.csv sha256=70637beafbb2145ca51f7f956c530d8c2ee2a075beb16c062dc869a5735696b6
+source,5,,,registration,,,,,data/gap-study/registration.json sha256=ce65d443c6822920706a95e579cb83b94b5dff7e01f42abae6b9c20ea92d10a4
+source,6,,,registration,,,,,data/gap-study/atlas-registration-extra.json sha256=29b85bad97d819f7a18dfc78acf54802745930129dded4a999ae01549312d9b2
+source,7,,,atlas accepted boxes,,,,,data/atlas/words.csv.gz sha256=fc6e67da3671a9826ab21df9e8b4ddb101aa3c6518a50a9fa487d497ea1d2610
+source,8,,,runtime words,,,,,data/gap-study/boxes/f1v.js sha256=735866935b046dae13f0ab0de152563f23d946ec846f2fdaaf6b275ca594e2b1
+source,9,,,runtime words,,,,,data/gap-study/boxes/f2r.js sha256=2937a9e54bdbd2cd763494010939a11513174c78b9ba8ffb6a69ba109760702e
+source,10,,,runtime words,,,,,data/gap-study/boxes/f2v.js sha256=945344e4a57f2fbd71cac994c5868d95db3437f9cbaa2cc772b23d84035ca30c
+source,11,,,runtime words,,,,,data/gap-study/boxes/f3r.js sha256=e7c39bb72c3c9845a71b4280ecdbb398003ea4b690ce0408039dcc3a6d742a75
+source,12,,,runtime words,,,,,data/gap-study/boxes/f3v.js sha256=d7d4f0a1f22978c2215169b86ec99bf7b814b30794343a10c175f4915a505fe9
+source,13,,,runtime words,,,,,data/gap-study/boxes/f4r.js sha256=46febd6a83cf00772b5dce37c393301e73e99a34e1911d8c26f928c5c2b98a78
+source,14,,,runtime words,,,,,data/gap-study/boxes/f4v.js sha256=7e98e67e2dd98b83baa039a50d799be7548560f4bf13099e54b085ea9e61cf7f
+source,15,,,runtime words,,,,,data/gap-study/boxes/f5r.js sha256=aee1f7d85485b54e6594338b99d2d162c8f47ae653d657c05d39a2cc850ba2b1
+source,16,,,runtime words,,,,,data/gap-study/boxes/f5v.js sha256=fd343bfe690fcba1d7357e495779b79df9c7e32cfe76bf4b98969184e4cd957b
+source,17,,,runtime words,,,,,data/gap-study/boxes/f6r.js sha256=caf99bf10560d01bec1aa4b2588f60f709b69184b8c82e634c0ce6cb9b1bb409
+source,18,,,runtime words,,,,,data/gap-study/boxes/f6v.js sha256=ad51dde87ef1ba8434bc22d38b347f393d1eb72bf93a395ede1729d9d988e442
+source,19,,,runtime words,,,,,data/gap-study/boxes/f7r.js sha256=5474af7534a9dc3b7a7e6bf420f90e5861356cc5155a9dc8c0fa1ed97e726ef9
+source,20,,,runtime words,,,,,data/gap-study/boxes/f7v.js sha256=f7bf13d31d1a058f9e16e90daf4b6b8019b218a0931e031e5bac6dd09e1204c5
+source,21,,,runtime words,,,,,data/gap-study/boxes/f8r.js sha256=d85594c0c6f74d545a3a521738f156a264e035da6237971e37b2e88bfcdd08f1
+source,22,,,runtime words,,,,,data/gap-study/boxes/f8v.js sha256=869611ed3ddbf07f3315619170ebac2dba5584bd8a43a49be23836efe522cd37
+source,23,,,runtime words,,,,,data/gap-study/boxes/f9r.js sha256=dff6f6e905c6e214b8ebb4bd6ad59e1729270e913b56aeabb69c24acf8efcaa0
+source,24,,,runtime words,,,,,data/gap-study/boxes/f9v.js sha256=5c09fc127b29e140f122ba42a0b0b5dc5254388686fe5de4f3b8a0264451155f
+source,25,,,runtime words,,,,,data/gap-study/boxes/f10r.js sha256=77eba8225d1a2b4dcc4fef6a9cd4f420465ccbb6461e93c5b8f657e8c1c120b7
+source,26,,,runtime words,,,,,data/gap-study/boxes/f10v.js sha256=c94c27dd4fda829a806ee686bea16a852cfdb1441ae0e25523ab86f5474c0978
+source,27,,,runtime words,,,,,data/gap-study/boxes/f11r.js sha256=520645a401082d7b33b2d3f57c8436cd28a8779d6cd5d0db171f3947efe81574
+source,28,,,runtime words,,,,,data/gap-study/boxes/f11v.js sha256=5fd8f64bd4d3c40e821d5ec2808ed8049fbb7092b0f523d258f4365e9404edde
+source,29,,,runtime words,,,,,data/gap-study/boxes/f13r.js sha256=84efa3777733d6735ee482b3d2c7f4ba9d4db2f42217d4b434bdbb02dcdb8519
+source,30,,,runtime words,,,,,data/gap-study/boxes/f13v.js sha256=16ae024a06b6cae2fde6d97175d7e608a81775035c9a904578925e73120beaa7
+source,31,,,runtime words,,,,,data/gap-study/boxes/f14r.js sha256=98e52d4883b7b73be45f8cec7fc30c9b8a68a68a2d6be15a2704e7f383d77bba
+source,32,,,runtime words,,,,,data/gap-study/boxes/f14v.js sha256=c80360c82cd247fe621e44751b4574940a7ed66ad9442a10fce99491c3a42f7b
+source,33,,,runtime words,,,,,data/gap-study/boxes/f15r.js sha256=caf9f678aa256b466b2f360746e4c89b4f0ab0cae182c9650ac532fa0d9f3023
+source,34,,,runtime words,,,,,data/gap-study/boxes/f15v.js sha256=7c8059d1f895b103e2673ca5b90f16d9ba25b8f2887fe55960d27e60c2caf30d
+source,35,,,runtime words,,,,,data/gap-study/boxes/f16r.js sha256=12c6c3932e85a699e15ccec396f1e7cf8dc18da713588bc6328371bc683b0721
+source,36,,,runtime words,,,,,data/gap-study/boxes/f16v.js sha256=0c242240c3c2fd3a2c409ad392cc7ac830fed02ee63190c7915e3c7de1322efd
+source,37,,,runtime words,,,,,data/gap-study/boxes/f17r.js sha256=b1964e0fd787b1a3cce60fd87626e6e51109599c203b20ebd71592e8308a9e1e
+source,38,,,runtime words,,,,,data/gap-study/boxes/f17v.js sha256=1333d9c2e01a28e1a4354d811ddae91cfa221470677adc4fed33535cab9b7c1c
+source,39,,,runtime words,,,,,data/gap-study/boxes/f18r.js sha256=1628e2985fd0b095860a19a5c6463b9310732a07c36a72bd4d789d71d66cbb7b
+source,40,,,runtime words,,,,,data/gap-study/boxes/f18v.js sha256=239773aa0073dca686d1a91ed51fe5d1f7a717a7adf7fbd76039441fef4df159
+source,41,,,runtime words,,,,,data/gap-study/boxes/f19r.js sha256=a0df23d3d07f3005c0cea4756476ef041522014e0e9fe7ad510f1d8add8d28a5
+source,42,,,runtime words,,,,,data/gap-study/boxes/f19v.js sha256=ff69d24a1a94660a200c4c78e91725d1056130c18b155582a8791e557eae0f40
+source,43,,,runtime words,,,,,data/gap-study/boxes/f20r.js sha256=ae152869c66c7269ab543a1618c9024c010ec84c05f52ff81ee56cfb492ce1e7
+source,44,,,runtime words,,,,,data/gap-study/boxes/f20v.js sha256=92da23c27bc254bfad8b72abd6dc45dea991efbcccdbf8e10544c272026483ae
+source,45,,,runtime words,,,,,data/gap-study/boxes/f21r.js sha256=6b9434a58bb40aa4be6d87b9a6e24bfa3e5f16ad9153e8310eb68dd34dac2e69
+source,46,,,runtime words,,,,,data/gap-study/boxes/f21v.js sha256=50b8b829707f28a2846f0bd9838912e050b634ee368edb0e30d1f02e79f0b75c
+source,47,,,runtime words,,,,,data/gap-study/boxes/f22r.js sha256=26f1ba1eabd4840ae9dff87053bb6fcd5f14ed04bfebdc119ce6df9da472f1c2
+source,48,,,runtime words,,,,,data/gap-study/boxes/f22v.js sha256=b03b109a3d141caa58489337518234f69fd1b5f0e3decf7443c738b6c7eebaf5
+source,49,,,runtime words,,,,,data/gap-study/boxes/f23r.js sha256=0bf881d1a362f4af1258a62199305de39291b3e888a6f30682d02d0b95767d27
+source,50,,,runtime words,,,,,data/gap-study/boxes/f23v.js sha256=c6727447d2520ae896636e8a74005940f90a8b7d5ffb8ad2e931644b948c0a3f
+source,51,,,runtime words,,,,,data/gap-study/boxes/f24r.js sha256=ccb589943228aa7745a9f0f2e5e3677ea8c405d5cb8ac6a80a099fff4aff9bbc
+source,52,,,runtime words,,,,,data/gap-study/boxes/f24v.js sha256=ab2832c9c513fab70f7eb1b286d6bc450d3ad1706d03e8127221c3a7e6958e4e
+source,53,,,runtime words,,,,,data/gap-study/boxes/f25r.js sha256=5d837185a7c76f4167022888dcf719324409d434b795fa8b96b92e3547f6bbf7
+source,54,,,runtime words,,,,,data/gap-study/boxes/f25v.js sha256=49d870a96bd4746b02054d7d6d2277321d8b20a0ea039521cf3e76f848f60034
+source,55,,,runtime words,,,,,data/gap-study/boxes/f27r.js sha256=d1f2b6a3955dc9466bf4910ec903128b7d2f1f94dadfa069e30d071be3479ff6
+source,56,,,runtime words,,,,,data/gap-study/boxes/f27v.js sha256=fd3d02ef9bb0f65ab9e2163f132d132aa9388635131082acd1572eded7a614e7
+source,57,,,runtime words,,,,,data/gap-study/boxes/f28r.js sha256=e26d897241e30e88433bc68ba1c28686ba4b5a37f2431c594ef0710277c7bd33
+source,58,,,runtime words,,,,,data/gap-study/boxes/f28v.js sha256=d4138329cb0a2ed9a403b703b5ee80b266a8d32cf1230bcc5a62ae1d8439ee5c
+source,59,,,runtime words,,,,,data/gap-study/boxes/f29r.js sha256=a89db17fa6a131daae2e7a68f71f4a90f5cf90a95bc7d816be207ac3ec1bf083
+source,60,,,runtime words,,,,,data/gap-study/boxes/f29v.js sha256=68ec42d7b4523a4d3a514132579c8420cff0b8c2bb773159f87ec9bd086358cb
+source,61,,,runtime words,,,,,data/gap-study/boxes/f30r.js sha256=ce40d73d704193bea0113da77e57ed6c556426c3910649d3bb887add067ab300
+source,62,,,runtime words,,,,,data/gap-study/boxes/f30v.js sha256=e98bfb24460ad67df69882a2407250be5c225daf4de514033464f99cf4604aae
+source,63,,,runtime words,,,,,data/gap-study/boxes/f32r.js sha256=7c9b5a750838ee6c0e988bd3ff51e3a9b1812caf4d964a23d6b536d3c9615157
+source,64,,,runtime words,,,,,data/gap-study/boxes/f32v.js sha256=af72f97b3aa921b8d44c302c80e3cc13b86d8757b0ad385314727986fca9dc3e
+source,65,,,runtime words,,,,,data/gap-study/boxes/f35r.js sha256=9df70212ad4d5692d30f395436df95fb9cc60341b761ae693117d401b65bfb59
+source,66,,,runtime words,,,,,data/gap-study/boxes/f35v.js sha256=5114d8e76b515648f9b6725e532fbead8886c5d33a6e29e463361064469827cd
+source,67,,,runtime words,,,,,data/gap-study/boxes/f36r.js sha256=23e2026549423c515744410870ceb9c5bcd30787975b7a448bd962b31d9641d5
+source,68,,,runtime words,,,,,data/gap-study/boxes/f36v.js sha256=b0a4dffb889d40cb749d7ad4513d4f883b0b4e6202d1f39d1d670f19f4051f80
+source,69,,,runtime words,,,,,data/gap-study/boxes/f37r.js sha256=2609a5e95b393d9d1a2aeb312095adbe9965b0293681ef26af7f4e52631d088a
+source,70,,,runtime words,,,,,data/gap-study/boxes/f37v.js sha256=fd481104a2a98b3189f327a2f078e4636f7fa4cb1ab95412dd8a043eaf7f7fd4
+source,71,,,runtime words,,,,,data/gap-study/boxes/f38r.js sha256=36abbd08ebb628602198491d71fff80d9d1f2f8c1561e4e3b383ae836fa82d1a
+source,72,,,runtime words,,,,,data/gap-study/boxes/f38v.js sha256=523e8bac97df0c64729da490af09776af345596f7b028bfa60c4fa50ce9efaba
+source,73,,,runtime words,,,,,data/gap-study/boxes/f42r.js sha256=50161898467eda08ecfd2ebcbeff502d538b4b7beb69fd716be3dc209e89fb96
+source,74,,,runtime words,,,,,data/gap-study/boxes/f42v.js sha256=b6118c3e61b82ccb517e31c388985e6c8af925f1de4950a773d12c4f40b760fb
+source,75,,,runtime words,,,,,data/gap-study/boxes/f44r.js sha256=a4fefef49b931eb3257f26e3f192760d8b74fc88c5549fcaa746ea5677eaacec
+source,76,,,runtime words,,,,,data/gap-study/boxes/f44v.js sha256=61bd969ec6442b10ea3e48ea84fe06d08d035984e26063fe4a8159b2d650a2ae
+source,77,,,runtime words,,,,,data/gap-study/boxes/f45r.js sha256=eced080ff0b94fae6b370124888330ef68801e249b95f336b1099268a1cf75ae
+source,78,,,runtime words,,,,,data/gap-study/boxes/f45v.js sha256=eaf685d0bffadca07cd0e119cb170e7ac19e798b00a4817016a3afcf7ee447c0
+source,79,,,runtime words,,,,,data/gap-study/boxes/f47r.js sha256=2952418505f18c675bff27810c45fe7533fc0b51f73ba265a6727c729b321557
+source,80,,,runtime words,,,,,data/gap-study/boxes/f47v.js sha256=9dfa28db3cfeaa7ddfd1c9b4f207539e79ea878112a409598309f9fafc9fee82
+source,81,,,runtime words,,,,,data/gap-study/boxes/f49r.js sha256=59f8b6132e55a3af8581054d2a4432fc172ddf87be39899edf41fc4fe423212b
+source,82,,,runtime words,,,,,data/gap-study/boxes/f49v.js sha256=013233d89ea5d17d0ff40a2ab824b05796a386ac4e21a6cc8b7e949ec84f7208
+source,83,,,runtime words,,,,,data/gap-study/boxes/f51r.js sha256=31e3b01d53bcd820c72a4caa55bbe280d83496ffdfc62952da8473bbdf58e724
+source,84,,,runtime words,,,,,data/gap-study/boxes/f51v.js sha256=e140a1b591eb1daf0c9273dea487395f624d2eb9d48eaf3cd7fd224296e0c278
+source,85,,,runtime words,,,,,data/gap-study/boxes/f52r.js sha256=18ae8948714789c74cc6496054bc2ce93be2f5088670af1b6b3ced7c94f07a20
+source,86,,,runtime words,,,,,data/gap-study/boxes/f52v.js sha256=cf9b04d35f83d55915be663babcc48eec5784749796bf25e411f3bf1d8795f4b
+source,87,,,runtime words,,,,,data/gap-study/boxes/f53r.js sha256=181a2a88b6dbc8e2d3ce0e7a041562fd9a24ea6870ca763cde3218f91da17a94
+source,88,,,runtime words,,,,,data/gap-study/boxes/f53v.js sha256=8ce6aae4ca8c35ba4977f3ca43283bc93b67261a5bd01d4f2633695d251868bb
+source,89,,,runtime words,,,,,data/gap-study/boxes/f54r.js sha256=ec18b97190f1e8e60b4c6359f0b447ff562fc483c0b776d33a0d30ce27acba27
+source,90,,,runtime words,,,,,data/gap-study/boxes/f54v.js sha256=07c48d345896cac72e6c26c005aa3dc380c6b170963f33e4026fe92aa53c9ed5
+source,91,,,runtime words,,,,,data/gap-study/boxes/f56r.js sha256=9cf09985a0166c4af09c7dae1a3863e1dd706ee45bc4059cd910c9f24aeb9579
+source,92,,,runtime words,,,,,data/gap-study/boxes/f56v.js sha256=f8b4ba1992b7bbfd22d283550793ac9b0f9dc635ba755d28b90ae820a3d3530d
+source,93,,,runtime words,,,,,data/gap-study/boxes/f75r.js sha256=5646b64a41ea8ccfd3929c22c679e6b84f17ea9985e2488fdffb76d4a1d02cf3
+source,94,,,runtime words,,,,,data/gap-study/boxes/f75v.js sha256=aff9a6206d7ab8d52502072da4c0c8a7edc2bc285637d764c9f3fafe79d0a95f
+source,95,,,runtime words,,,,,data/gap-study/boxes/f76v.js sha256=4760cfee1e843c2ce8cc359043294d50c54343e28e38af2e6f7f2fa089a5ec4b
+source,96,,,runtime words,,,,,data/gap-study/boxes/f77r.js sha256=b9e5672132c0a2f20fe3490a76e4ffb1c267087edd35f4a3177b9970f07aeb82
+source,97,,,runtime words,,,,,data/gap-study/boxes/f77v.js sha256=b7c3119f329c3886106b55f1832934c48a226935f18fe528a2727bd895045192
+source,98,,,runtime words,,,,,data/gap-study/boxes/f78r.js sha256=e1243e6606df1a9738f660a4e52481fb43e23eb9355925be733798871938ef05
+source,99,,,runtime words,,,,,data/gap-study/boxes/f78v.js sha256=692203701d6849c3738f8ce1c34ab3d479e58bc7d1e1707876558e822ddd73a8
+source,100,,,runtime words,,,,,data/gap-study/boxes/f79r.js sha256=f8b8ff87a012f632fc758907bfff8a05dd8614132fac2348504a8a4485b1f12f
+source,101,,,runtime words,,,,,data/gap-study/boxes/f79v.js sha256=d1b6c240d4c96fdb8063991da103eba4277f0607668456b78a3de44a328ba075
+source,102,,,runtime words,,,,,data/gap-study/boxes/f80r.js sha256=81bc271fd5113977c1804dc282e830019da08e63093923259ac0c06329ee2da5
+source,103,,,runtime words,,,,,data/gap-study/boxes/f80v.js sha256=bfda94865ad98353831214532a8ccc709fdde965d6c3acfa87efa232d539c8bf
+source,104,,,runtime words,,,,,data/gap-study/boxes/f81r.js sha256=6ab9a411d01bae8e9511dd28d77b2b51c991ea2ac5c4789fed1b14962133aca8
+source,105,,,runtime words,,,,,data/gap-study/boxes/f81v.js sha256=6d2a5929ee0365dc452a98e15c7b6aa1ab28ba6fda53f0acf3c6934c05be3efc
+source,106,,,runtime words,,,,,data/gap-study/boxes/f82r.js sha256=69c5b38e04dcfaf51ccfd5f48f498b657dba5eeb09537a6e80cbddc80f76073a
+source,107,,,runtime words,,,,,data/gap-study/boxes/f82v.js sha256=1bf52aebf86915bf4fcff4213b2cde220dbcef4a97601a57395bc2d31d7ea612
+source,108,,,runtime words,,,,,data/gap-study/boxes/f83r.js sha256=8fdf9ebebb131e16fb0e2d975c4932051fb307a8b843fe817edc26c21a753c5e
+source,109,,,runtime words,,,,,data/gap-study/boxes/f83v.js sha256=4bec46a2b90daf668e7b388b010c7a8c6b85bfe6a258c569f4af416d92adbc68
+source,110,,,runtime words,,,,,data/gap-study/boxes/f84r.js sha256=6f10afd1491a517dbfef5c70df475de7c62b05708d220f60ff575e3b4bfb2a9b
+source,111,,,runtime words,,,,,data/gap-study/boxes/f84v.js sha256=a8d05808999fe17059bbb105d11effd4e52c1d746ed9b8aedc1212a54cb57f2a
+source,112,,,runtime words,,,,,data/gap-study/boxes/f87r.js sha256=5f2bd376509668bbc35e38d3647214553239da60d9ea350b2a96fc91ae441562
+source,113,,,runtime words,,,,,data/gap-study/boxes/f87v.js sha256=ac14a18dfc02159679bbe2cc31ff4c31e3aa7b74fe2af040aedd266df9917480
+source,114,,,runtime words,,,,,data/gap-study/boxes/f90r1.js sha256=3d083230c6b8b12157b23ddb7643fcb117291f98d83c0d3af5498a06bfd0babd
+source,115,,,runtime words,,,,,data/gap-study/boxes/f90r2.js sha256=2a88d584d240cedd5a435e82e043a0133e04049fb8eced4898d4d410d23e007d
+source,116,,,runtime words,,,,,data/gap-study/boxes/f90v1.js sha256=96f634902a42426cce6098f4c9e39627c03bf968cf95803f9a1b8e240c583912
+source,117,,,runtime words,,,,,data/gap-study/boxes/f90v2.js sha256=8742d84f31397125719e02fb8e1478cea083477da12462e8266e1c5d14f248ab
+source,118,,,runtime words,,,,,data/gap-study/boxes/f93r.js sha256=462a4a7e8598056d9b874c833cdb3837bc51dea35d137080b1186c0c90673597
+source,119,,,runtime words,,,,,data/gap-study/boxes/f93v.js sha256=7f8f17224d92cb1a8c9869c5609e3e202955431fa6d4c90b037d187f9a2e66dc
+source,120,,,runtime words,,,,,data/gap-study/boxes/f96r.js sha256=e0f95e95fb926aed390ee41b51bd07c9737c1e190fcfc4e98e31129a5c719f0c
+source,121,,,runtime words,,,,,data/gap-study/boxes/f96v.js sha256=934bc4b8f5fefa395beca9d7d3f7576b429c02c3c1361c5262dab987750a924c
+source,122,,,runtime words,,,,,data/gap-study/boxes/f103r.js sha256=c93387185ecfa3c80bb62ad0e076eeda8bb3260414c59c972387dfb252c7bbfb
+source,123,,,runtime words,,,,,data/gap-study/boxes/f103v.js sha256=3f589dfdf0d56f5c2e3d9e722f1a3f3c5098c03d6e74e9465f475d9f49721384
+source,124,,,runtime words,,,,,data/gap-study/boxes/f104r.js sha256=756b2c68084a7e09c90dd17adb2c4d396a6c75024d7f8efe72588ff079150ad1
+source,125,,,runtime words,,,,,data/gap-study/boxes/f104v.js sha256=cd7cbb8858933e3526a2cc59b33e2aeba958c1f12d0e61e28c55ff63c2f95c75
+source,126,,,runtime words,,,,,data/gap-study/boxes/f105r.js sha256=6d3b8198b7fd0c5f84005c9c41399bc3eecc1a0fe329e62a92a584b67af636ac
+source,127,,,runtime words,,,,,data/gap-study/boxes/f105v.js sha256=77ab0a5ff5f99f0183a209edc3ea6e3a2a76da15b1012ecb590af1795deae85a
+source,128,,,runtime words,,,,,data/gap-study/boxes/f106r.js sha256=a7d9dda022eeaef5764ec070bc7523bea79ab9d77d8211ca8d5f2edec4fd4c90
+source,129,,,runtime words,,,,,data/gap-study/boxes/f106v.js sha256=5d59a09777a97ab6d549033d03e43ff442e3784a4e07368167809a2667c8f8b7
+source,130,,,runtime words,,,,,data/gap-study/boxes/f107r.js sha256=6efa8b9554e4718995f67b71911598d13f6a7708cb2f59315111020aa344b52e
+source,131,,,runtime words,,,,,data/gap-study/boxes/f107v.js sha256=06756d7a9e1e790bc8c8b1eb801e62dc346ae18fbfb13cf91d24a74253b50201
+source,132,,,runtime words,,,,,data/gap-study/boxes/f108r.js sha256=80a24006a9ac80100fe09c7fa6ddf6f0cb2bf7a845f309347c0d4f32ca948e64
+source,133,,,runtime words,,,,,data/gap-study/boxes/f108v.js sha256=a98757373fe9bfe49da8e6c1395ab016c1b1010a96006ea4ee89579ea553a11a
+source,134,,,runtime words,,,,,data/gap-study/boxes/f111r.js sha256=9f6c403d0b21eee3b93db3873ecb4d64f58e270b16ad78c7ebcd4748a97b3d0c
+source,135,,,runtime words,,,,,data/gap-study/boxes/f111v.js sha256=d653bebf631cd903624f3020a845fa17d26a216258b657efd54098b807f2572f
+source,136,,,runtime words,,,,,data/gap-study/boxes/f112r.js sha256=65091b9af4b2848532eb6d049b8a19ae68907359ce263a0870a56fe9b1b8856d
+source,137,,,runtime words,,,,,data/gap-study/boxes/f112v.js sha256=a38d190f29b78a42feeee8af340b773a9d95d06803a8db8c6426855dbe6f6c6d
+source,138,,,runtime words,,,,,data/gap-study/boxes/f113r.js sha256=bd7811821be557a055cf703e42bc1c71f97e90e9bf095cf82e0cc7370cea5d38
+source,139,,,runtime words,,,,,data/gap-study/boxes/f113v.js sha256=9a40026eff8ca1a518d7a6b6fb59e65a6375203c6773b0447206bb539157fd67
+source,140,,,runtime words,,,,,data/gap-study/boxes/f114r.js sha256=4aa32d08d6b8c531f64a027d33f53d136a0a83c01b6c9da5440bf6a1c675b11a
+source,141,,,runtime words,,,,,data/gap-study/boxes/f114v.js sha256=b01b5acf7d58c8dcb3135a0b45be5ade6b46d1221803ccdbad2b813e4fb1ce13
+source,142,,,runtime words,,,,,data/gap-study/boxes/f115v.js sha256=bf789a340401a709278775422c9926cfcce83ec9722f17b5ec7a8a42999bfd14
+source,143,,,runtime words,,,,,data/gap-study/boxes/f116r.js sha256=38f508dd58436c0ab6b3785f3efe5aa029a6de8310784ce83326ca14d60d0f24
+source,144,,,Yale photographs,,,,,data/yale/ms408-facsimile.pdf sha256=b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761
+funnel,1,herbal_A1,dain,population,recognized_occurrence,,56,56,exact token equality in IT or ZL on group pages
+funnel,2,herbal_A1,dain,edition,locus_missing_in_IT,56,0,,
+funnel,3,herbal_A1,dain,edition,locus_missing_in_ZL,56,0,,
+funnel,4,herbal_A1,dain,edition,not_paragraph_locus,56,0,,
+funnel,5,herbal_A1,dain,edition,not_plain_payload,56,34,,
+funnel,6,herbal_A1,dain,edition,editions_disagree,56,9,,
+funnel,7,herbal_A1,dain,edition,survivors,56,43,13,
+funnel,8,herbal_A1,dain,runtime,runtime_missing,13,0,,
+funnel,9,herbal_A1,dain,runtime,invalid_runtime,13,0,,
+funnel,10,herbal_A1,dain,runtime,sequence_not_found,13,0,,
+funnel,11,herbal_A1,dain,runtime,sequence_ambiguous,13,0,,
+funnel,12,herbal_A1,dain,runtime,survivors,13,0,13,
+funnel,13,herbal_A1,dain,claims,index_claimed_by_multiple_loci,13,0,,
+funnel,14,herbal_A1,dain,claims,survivors,13,0,13,
+funnel,15,herbal_A1,dain,atlas,atlas_row_missing,13,0,,
+funnel,16,herbal_A1,dain,atlas,atlas_runtime_mismatch,13,0,,
+funnel,17,herbal_A1,dain,atlas,canvas_mismatch,13,0,,
+funnel,18,herbal_A1,dain,atlas,registration_failed,13,0,,
+funnel,19,herbal_A1,dain,atlas,insufficient_local_support,13,0,,
+funnel,20,herbal_A1,dain,atlas,nonpositive_area,13,0,,
+funnel,21,herbal_A1,dain,atlas,atlas_not_accepted,13,0,,
+funnel,22,herbal_A1,dain,atlas,survivors,13,0,13,
+funnel,23,herbal_A1,dain,geometry,box_outside_viewer_frame,13,0,,
+funnel,24,herbal_A1,dain,geometry,box_outside_pdf_frame,13,0,,
+funnel,25,herbal_A1,dain,geometry,survivors,13,0,13,
+funnel,26,herbal_A1,dain,duplicates,duplicate_physical_site,13,0,,
+funnel,27,herbal_A1,dain,duplicates,duplicate_pixels,13,0,,
+funnel,28,herbal_A1,dain,duplicates,survivors,13,0,13,
+funnel,29,herbal_A1,dain,cap,over_cap,13,0,,
+funnel,30,herbal_A1,dain,cap,survivors,13,0,13,
+funnel,31,herbal_A1,dain,kept,kept,13,13,13,
+funnel,32,herbal_A1,daiin,population,recognized_occurrence,,359,359,exact token equality in IT or ZL on group pages
+funnel,33,herbal_A1,daiin,edition,locus_missing_in_IT,359,0,,
+funnel,34,herbal_A1,daiin,edition,locus_missing_in_ZL,359,0,,
+funnel,35,herbal_A1,daiin,edition,not_paragraph_locus,359,0,,
+funnel,36,herbal_A1,daiin,edition,not_plain_payload,359,229,,
+funnel,37,herbal_A1,daiin,edition,editions_disagree,359,28,,
+funnel,38,herbal_A1,daiin,edition,survivors,359,257,102,
+funnel,39,herbal_A1,daiin,runtime,runtime_missing,102,0,,
+funnel,40,herbal_A1,daiin,runtime,invalid_runtime,102,0,,
+funnel,41,herbal_A1,daiin,runtime,sequence_not_found,102,0,,
+funnel,42,herbal_A1,daiin,runtime,sequence_ambiguous,102,1,,
+funnel,43,herbal_A1,daiin,runtime,survivors,102,1,101,
+funnel,44,herbal_A1,daiin,claims,index_claimed_by_multiple_loci,101,0,,
+funnel,45,herbal_A1,daiin,claims,survivors,101,0,101,
+funnel,46,herbal_A1,daiin,atlas,atlas_row_missing,101,0,,
+funnel,47,herbal_A1,daiin,atlas,atlas_runtime_mismatch,101,0,,
+funnel,48,herbal_A1,daiin,atlas,canvas_mismatch,101,0,,
+funnel,49,herbal_A1,daiin,atlas,registration_failed,101,2,,
+funnel,50,herbal_A1,daiin,atlas,insufficient_local_support,101,0,,
+funnel,51,herbal_A1,daiin,atlas,nonpositive_area,101,0,,
+funnel,52,herbal_A1,daiin,atlas,atlas_not_accepted,101,0,,
+funnel,53,herbal_A1,daiin,atlas,survivors,101,2,99,
+funnel,54,herbal_A1,daiin,geometry,box_outside_viewer_frame,99,0,,
+funnel,55,herbal_A1,daiin,geometry,box_outside_pdf_frame,99,0,,
+funnel,56,herbal_A1,daiin,geometry,survivors,99,0,99,
+funnel,57,herbal_A1,daiin,duplicates,duplicate_physical_site,99,0,,
+funnel,58,herbal_A1,daiin,duplicates,duplicate_pixels,99,0,,
+funnel,59,herbal_A1,daiin,duplicates,survivors,99,0,99,
+funnel,60,herbal_A1,daiin,cap,over_cap,99,6,,
+funnel,61,herbal_A1,daiin,cap,survivors,99,6,93,
+funnel,62,herbal_A1,daiin,kept,kept,93,93,93,
+funnel,63,herbal_A1,chedy,population,recognized_occurrence,,1,1,exact token equality in IT or ZL on group pages
+funnel,64,herbal_A1,chedy,edition,locus_missing_in_IT,1,0,,
+funnel,65,herbal_A1,chedy,edition,locus_missing_in_ZL,1,0,,
+funnel,66,herbal_A1,chedy,edition,not_paragraph_locus,1,0,,
+funnel,67,herbal_A1,chedy,edition,not_plain_payload,1,0,,
+funnel,68,herbal_A1,chedy,edition,editions_disagree,1,1,,
+funnel,69,herbal_A1,chedy,edition,survivors,1,1,0,
+funnel,70,herbal_A1,chedy,runtime,runtime_missing,0,0,,
+funnel,71,herbal_A1,chedy,runtime,invalid_runtime,0,0,,
+funnel,72,herbal_A1,chedy,runtime,sequence_not_found,0,0,,
+funnel,73,herbal_A1,chedy,runtime,sequence_ambiguous,0,0,,
+funnel,74,herbal_A1,chedy,runtime,survivors,0,0,0,
+funnel,75,herbal_A1,chedy,claims,index_claimed_by_multiple_loci,0,0,,
+funnel,76,herbal_A1,chedy,claims,survivors,0,0,0,
+funnel,77,herbal_A1,chedy,atlas,atlas_row_missing,0,0,,
+funnel,78,herbal_A1,chedy,atlas,atlas_runtime_mismatch,0,0,,
+funnel,79,herbal_A1,chedy,atlas,canvas_mismatch,0,0,,
+funnel,80,herbal_A1,chedy,atlas,registration_failed,0,0,,
+funnel,81,herbal_A1,chedy,atlas,insufficient_local_support,0,0,,
+funnel,82,herbal_A1,chedy,atlas,nonpositive_area,0,0,,
+funnel,83,herbal_A1,chedy,atlas,atlas_not_accepted,0,0,,
+funnel,84,herbal_A1,chedy,atlas,survivors,0,0,0,
+funnel,85,herbal_A1,chedy,geometry,box_outside_viewer_frame,0,0,,
+funnel,86,herbal_A1,chedy,geometry,box_outside_pdf_frame,0,0,,
+funnel,87,herbal_A1,chedy,geometry,survivors,0,0,0,
+funnel,88,herbal_A1,chedy,duplicates,duplicate_physical_site,0,0,,
+funnel,89,herbal_A1,chedy,duplicates,duplicate_pixels,0,0,,
+funnel,90,herbal_A1,chedy,duplicates,survivors,0,0,0,
+funnel,91,herbal_A1,chedy,cap,over_cap,0,0,,
+funnel,92,herbal_A1,chedy,cap,survivors,0,0,0,
+funnel,93,herbal_A1,chedy,kept,kept,0,0,0,
+funnel,94,herbal_A1,any,population,recognized_occurrence,,416,416,exact token equality in IT or ZL on group pages
+funnel,95,herbal_A1,any,edition,locus_missing_in_IT,416,0,,
+funnel,96,herbal_A1,any,edition,locus_missing_in_ZL,416,0,,
+funnel,97,herbal_A1,any,edition,not_paragraph_locus,416,0,,
+funnel,98,herbal_A1,any,edition,not_plain_payload,416,263,,
+funnel,99,herbal_A1,any,edition,editions_disagree,416,38,,
+funnel,100,herbal_A1,any,edition,survivors,416,301,115,
+funnel,101,herbal_A1,any,runtime,runtime_missing,115,0,,
+funnel,102,herbal_A1,any,runtime,invalid_runtime,115,0,,
+funnel,103,herbal_A1,any,runtime,sequence_not_found,115,0,,
+funnel,104,herbal_A1,any,runtime,sequence_ambiguous,115,1,,
+funnel,105,herbal_A1,any,runtime,survivors,115,1,114,
+funnel,106,herbal_A1,any,claims,index_claimed_by_multiple_loci,114,0,,
+funnel,107,herbal_A1,any,claims,survivors,114,0,114,
+funnel,108,herbal_A1,any,atlas,atlas_row_missing,114,0,,
+funnel,109,herbal_A1,any,atlas,atlas_runtime_mismatch,114,0,,
+funnel,110,herbal_A1,any,atlas,canvas_mismatch,114,0,,
+funnel,111,herbal_A1,any,atlas,registration_failed,114,2,,
+funnel,112,herbal_A1,any,atlas,insufficient_local_support,114,0,,
+funnel,113,herbal_A1,any,atlas,nonpositive_area,114,0,,
+funnel,114,herbal_A1,any,atlas,atlas_not_accepted,114,0,,
+funnel,115,herbal_A1,any,atlas,survivors,114,2,112,
+funnel,116,herbal_A1,any,geometry,box_outside_viewer_frame,112,0,,
+funnel,117,herbal_A1,any,geometry,box_outside_pdf_frame,112,0,,
+funnel,118,herbal_A1,any,geometry,survivors,112,0,112,
+funnel,119,herbal_A1,any,duplicates,duplicate_physical_site,112,0,,
+funnel,120,herbal_A1,any,duplicates,duplicate_pixels,112,0,,
+funnel,121,herbal_A1,any,duplicates,survivors,112,0,112,
+funnel,122,herbal_A1,any,cap,over_cap,112,6,,
+funnel,123,herbal_A1,any,cap,survivors,112,6,106,
+funnel,124,herbal_A1,any,kept,kept,106,106,106,
+funnel,125,bathing_B2,dain,population,recognized_occurrence,,37,37,exact token equality in IT or ZL on group pages
+funnel,126,bathing_B2,dain,edition,locus_missing_in_IT,37,0,,
+funnel,127,bathing_B2,dain,edition,locus_missing_in_ZL,37,0,,
+funnel,128,bathing_B2,dain,edition,not_paragraph_locus,37,1,,
+funnel,129,bathing_B2,dain,edition,not_plain_payload,37,26,,
+funnel,130,bathing_B2,dain,edition,editions_disagree,37,0,,
+funnel,131,bathing_B2,dain,edition,survivors,37,27,10,
+funnel,132,bathing_B2,dain,runtime,runtime_missing,10,0,,
+funnel,133,bathing_B2,dain,runtime,invalid_runtime,10,0,,
+funnel,134,bathing_B2,dain,runtime,sequence_not_found,10,0,,
+funnel,135,bathing_B2,dain,runtime,sequence_ambiguous,10,0,,
+funnel,136,bathing_B2,dain,runtime,survivors,10,0,10,
+funnel,137,bathing_B2,dain,claims,index_claimed_by_multiple_loci,10,0,,
+funnel,138,bathing_B2,dain,claims,survivors,10,0,10,
+funnel,139,bathing_B2,dain,atlas,atlas_row_missing,10,0,,
+funnel,140,bathing_B2,dain,atlas,atlas_runtime_mismatch,10,0,,
+funnel,141,bathing_B2,dain,atlas,canvas_mismatch,10,0,,
+funnel,142,bathing_B2,dain,atlas,registration_failed,10,8,,
+funnel,143,bathing_B2,dain,atlas,insufficient_local_support,10,0,,
+funnel,144,bathing_B2,dain,atlas,nonpositive_area,10,0,,
+funnel,145,bathing_B2,dain,atlas,atlas_not_accepted,10,0,,
+funnel,146,bathing_B2,dain,atlas,survivors,10,8,2,
+funnel,147,bathing_B2,dain,geometry,box_outside_viewer_frame,2,0,,
+funnel,148,bathing_B2,dain,geometry,box_outside_pdf_frame,2,0,,
+funnel,149,bathing_B2,dain,geometry,survivors,2,0,2,
+funnel,150,bathing_B2,dain,duplicates,duplicate_physical_site,2,0,,
+funnel,151,bathing_B2,dain,duplicates,duplicate_pixels,2,0,,
+funnel,152,bathing_B2,dain,duplicates,survivors,2,0,2,
+funnel,153,bathing_B2,dain,cap,over_cap,2,0,,
+funnel,154,bathing_B2,dain,cap,survivors,2,0,2,
+funnel,155,bathing_B2,dain,kept,kept,2,2,2,
+funnel,156,bathing_B2,daiin,population,recognized_occurrence,,83,83,exact token equality in IT or ZL on group pages
+funnel,157,bathing_B2,daiin,edition,locus_missing_in_IT,83,0,,
+funnel,158,bathing_B2,daiin,edition,locus_missing_in_ZL,83,0,,
+funnel,159,bathing_B2,daiin,edition,not_paragraph_locus,83,1,,
+funnel,160,bathing_B2,daiin,edition,not_plain_payload,83,44,,
+funnel,161,bathing_B2,daiin,edition,editions_disagree,83,15,,
+funnel,162,bathing_B2,daiin,edition,survivors,83,60,23,
+funnel,163,bathing_B2,daiin,runtime,runtime_missing,23,0,,
+funnel,164,bathing_B2,daiin,runtime,invalid_runtime,23,0,,
+funnel,165,bathing_B2,daiin,runtime,sequence_not_found,23,0,,
+funnel,166,bathing_B2,daiin,runtime,sequence_ambiguous,23,0,,
+funnel,167,bathing_B2,daiin,runtime,survivors,23,0,23,
+funnel,168,bathing_B2,daiin,claims,index_claimed_by_multiple_loci,23,0,,
+funnel,169,bathing_B2,daiin,claims,survivors,23,0,23,
+funnel,170,bathing_B2,daiin,atlas,atlas_row_missing,23,0,,
+funnel,171,bathing_B2,daiin,atlas,atlas_runtime_mismatch,23,0,,
+funnel,172,bathing_B2,daiin,atlas,canvas_mismatch,23,0,,
+funnel,173,bathing_B2,daiin,atlas,registration_failed,23,19,,
+funnel,174,bathing_B2,daiin,atlas,insufficient_local_support,23,0,,
+funnel,175,bathing_B2,daiin,atlas,nonpositive_area,23,0,,
+funnel,176,bathing_B2,daiin,atlas,atlas_not_accepted,23,0,,
+funnel,177,bathing_B2,daiin,atlas,survivors,23,19,4,
+funnel,178,bathing_B2,daiin,geometry,box_outside_viewer_frame,4,0,,
+funnel,179,bathing_B2,daiin,geometry,box_outside_pdf_frame,4,0,,
+funnel,180,bathing_B2,daiin,geometry,survivors,4,0,4,
+funnel,181,bathing_B2,daiin,duplicates,duplicate_physical_site,4,0,,
+funnel,182,bathing_B2,daiin,duplicates,duplicate_pixels,4,0,,
+funnel,183,bathing_B2,daiin,duplicates,survivors,4,0,4,
+funnel,184,bathing_B2,daiin,cap,over_cap,4,0,,
+funnel,185,bathing_B2,daiin,cap,survivors,4,0,4,
+funnel,186,bathing_B2,daiin,kept,kept,4,4,4,
+funnel,187,bathing_B2,chedy,population,recognized_occurrence,,189,189,exact token equality in IT or ZL on group pages
+funnel,188,bathing_B2,chedy,edition,locus_missing_in_IT,189,0,,
+funnel,189,bathing_B2,chedy,edition,locus_missing_in_ZL,189,0,,
+funnel,190,bathing_B2,chedy,edition,not_paragraph_locus,189,0,,
+funnel,191,bathing_B2,chedy,edition,not_plain_payload,189,98,,
+funnel,192,bathing_B2,chedy,edition,editions_disagree,189,32,,
+funnel,193,bathing_B2,chedy,edition,survivors,189,130,59,
+funnel,194,bathing_B2,chedy,runtime,runtime_missing,59,0,,
+funnel,195,bathing_B2,chedy,runtime,invalid_runtime,59,0,,
+funnel,196,bathing_B2,chedy,runtime,sequence_not_found,59,0,,
+funnel,197,bathing_B2,chedy,runtime,sequence_ambiguous,59,0,,
+funnel,198,bathing_B2,chedy,runtime,survivors,59,0,59,
+funnel,199,bathing_B2,chedy,claims,index_claimed_by_multiple_loci,59,0,,
+funnel,200,bathing_B2,chedy,claims,survivors,59,0,59,
+funnel,201,bathing_B2,chedy,atlas,atlas_row_missing,59,0,,
+funnel,202,bathing_B2,chedy,atlas,atlas_runtime_mismatch,59,0,,
+funnel,203,bathing_B2,chedy,atlas,canvas_mismatch,59,0,,
+funnel,204,bathing_B2,chedy,atlas,registration_failed,59,42,,
+funnel,205,bathing_B2,chedy,atlas,insufficient_local_support,59,0,,
+funnel,206,bathing_B2,chedy,atlas,nonpositive_area,59,0,,
+funnel,207,bathing_B2,chedy,atlas,atlas_not_accepted,59,0,,
+funnel,208,bathing_B2,chedy,atlas,survivors,59,42,17,
+funnel,209,bathing_B2,chedy,geometry,box_outside_viewer_frame,17,0,,
+funnel,210,bathing_B2,chedy,geometry,box_outside_pdf_frame,17,0,,
+funnel,211,bathing_B2,chedy,geometry,survivors,17,0,17,
+funnel,212,bathing_B2,chedy,duplicates,duplicate_physical_site,17,0,,
+funnel,213,bathing_B2,chedy,duplicates,duplicate_pixels,17,0,,
+funnel,214,bathing_B2,chedy,duplicates,survivors,17,0,17,
+funnel,215,bathing_B2,chedy,cap,over_cap,17,0,,
+funnel,216,bathing_B2,chedy,cap,survivors,17,0,17,
+funnel,217,bathing_B2,chedy,kept,kept,17,17,17,
+funnel,218,bathing_B2,any,population,recognized_occurrence,,309,309,exact token equality in IT or ZL on group pages
+funnel,219,bathing_B2,any,edition,locus_missing_in_IT,309,0,,
+funnel,220,bathing_B2,any,edition,locus_missing_in_ZL,309,0,,
+funnel,221,bathing_B2,any,edition,not_paragraph_locus,309,2,,
+funnel,222,bathing_B2,any,edition,not_plain_payload,309,168,,
+funnel,223,bathing_B2,any,edition,editions_disagree,309,47,,
+funnel,224,bathing_B2,any,edition,survivors,309,217,92,
+funnel,225,bathing_B2,any,runtime,runtime_missing,92,0,,
+funnel,226,bathing_B2,any,runtime,invalid_runtime,92,0,,
+funnel,227,bathing_B2,any,runtime,sequence_not_found,92,0,,
+funnel,228,bathing_B2,any,runtime,sequence_ambiguous,92,0,,
+funnel,229,bathing_B2,any,runtime,survivors,92,0,92,
+funnel,230,bathing_B2,any,claims,index_claimed_by_multiple_loci,92,0,,
+funnel,231,bathing_B2,any,claims,survivors,92,0,92,
+funnel,232,bathing_B2,any,atlas,atlas_row_missing,92,0,,
+funnel,233,bathing_B2,any,atlas,atlas_runtime_mismatch,92,0,,
+funnel,234,bathing_B2,any,atlas,canvas_mismatch,92,0,,
+funnel,235,bathing_B2,any,atlas,registration_failed,92,69,,
+funnel,236,bathing_B2,any,atlas,insufficient_local_support,92,0,,
+funnel,237,bathing_B2,any,atlas,nonpositive_area,92,0,,
+funnel,238,bathing_B2,any,atlas,atlas_not_accepted,92,0,,
+funnel,239,bathing_B2,any,atlas,survivors,92,69,23,
+funnel,240,bathing_B2,any,geometry,box_outside_viewer_frame,23,0,,
+funnel,241,bathing_B2,any,geometry,box_outside_pdf_frame,23,0,,
+funnel,242,bathing_B2,any,geometry,survivors,23,0,23,
+funnel,243,bathing_B2,any,duplicates,duplicate_physical_site,23,0,,
+funnel,244,bathing_B2,any,duplicates,duplicate_pixels,23,0,,
+funnel,245,bathing_B2,any,duplicates,survivors,23,0,23,
+funnel,246,bathing_B2,any,cap,over_cap,23,0,,
+funnel,247,bathing_B2,any,cap,survivors,23,0,23,
+funnel,248,bathing_B2,any,kept,kept,23,23,23,
+funnel,249,starred_B3,dain,population,recognized_occurrence,,51,51,exact token equality in IT or ZL on group pages
+funnel,250,starred_B3,dain,edition,locus_missing_in_IT,51,0,,
+funnel,251,starred_B3,dain,edition,locus_missing_in_ZL,51,0,,
+funnel,252,starred_B3,dain,edition,not_paragraph_locus,51,0,,
+funnel,253,starred_B3,dain,edition,not_plain_payload,51,29,,
+funnel,254,starred_B3,dain,edition,editions_disagree,51,7,,
+funnel,255,starred_B3,dain,edition,survivors,51,36,15,
+funnel,256,starred_B3,dain,runtime,runtime_missing,15,0,,
+funnel,257,starred_B3,dain,runtime,invalid_runtime,15,0,,
+funnel,258,starred_B3,dain,runtime,sequence_not_found,15,0,,
+funnel,259,starred_B3,dain,runtime,sequence_ambiguous,15,0,,
+funnel,260,starred_B3,dain,runtime,survivors,15,0,15,
+funnel,261,starred_B3,dain,claims,index_claimed_by_multiple_loci,15,0,,
+funnel,262,starred_B3,dain,claims,survivors,15,0,15,
+funnel,263,starred_B3,dain,atlas,atlas_row_missing,15,0,,
+funnel,264,starred_B3,dain,atlas,atlas_runtime_mismatch,15,0,,
+funnel,265,starred_B3,dain,atlas,canvas_mismatch,15,0,,
+funnel,266,starred_B3,dain,atlas,registration_failed,15,4,,
+funnel,267,starred_B3,dain,atlas,insufficient_local_support,15,2,,
+funnel,268,starred_B3,dain,atlas,nonpositive_area,15,0,,
+funnel,269,starred_B3,dain,atlas,atlas_not_accepted,15,0,,
+funnel,270,starred_B3,dain,atlas,survivors,15,6,9,
+funnel,271,starred_B3,dain,geometry,box_outside_viewer_frame,9,0,,
+funnel,272,starred_B3,dain,geometry,box_outside_pdf_frame,9,0,,
+funnel,273,starred_B3,dain,geometry,survivors,9,0,9,
+funnel,274,starred_B3,dain,duplicates,duplicate_physical_site,9,0,,
+funnel,275,starred_B3,dain,duplicates,duplicate_pixels,9,0,,
+funnel,276,starred_B3,dain,duplicates,survivors,9,0,9,
+funnel,277,starred_B3,dain,cap,over_cap,9,0,,
+funnel,278,starred_B3,dain,cap,survivors,9,0,9,
+funnel,279,starred_B3,dain,kept,kept,9,9,9,
+funnel,280,starred_B3,daiin,population,recognized_occurrence,,119,119,exact token equality in IT or ZL on group pages
+funnel,281,starred_B3,daiin,edition,locus_missing_in_IT,119,0,,
+funnel,282,starred_B3,daiin,edition,locus_missing_in_ZL,119,0,,
+funnel,283,starred_B3,daiin,edition,not_paragraph_locus,119,0,,
+funnel,284,starred_B3,daiin,edition,not_plain_payload,119,79,,
+funnel,285,starred_B3,daiin,edition,editions_disagree,119,19,,
+funnel,286,starred_B3,daiin,edition,survivors,119,98,21,
+funnel,287,starred_B3,daiin,runtime,runtime_missing,21,0,,
+funnel,288,starred_B3,daiin,runtime,invalid_runtime,21,0,,
+funnel,289,starred_B3,daiin,runtime,sequence_not_found,21,0,,
+funnel,290,starred_B3,daiin,runtime,sequence_ambiguous,21,0,,
+funnel,291,starred_B3,daiin,runtime,survivors,21,0,21,
+funnel,292,starred_B3,daiin,claims,index_claimed_by_multiple_loci,21,0,,
+funnel,293,starred_B3,daiin,claims,survivors,21,0,21,
+funnel,294,starred_B3,daiin,atlas,atlas_row_missing,21,0,,
+funnel,295,starred_B3,daiin,atlas,atlas_runtime_mismatch,21,0,,
+funnel,296,starred_B3,daiin,atlas,canvas_mismatch,21,0,,
+funnel,297,starred_B3,daiin,atlas,registration_failed,21,9,,
+funnel,298,starred_B3,daiin,atlas,insufficient_local_support,21,1,,
+funnel,299,starred_B3,daiin,atlas,nonpositive_area,21,0,,
+funnel,300,starred_B3,daiin,atlas,atlas_not_accepted,21,0,,
+funnel,301,starred_B3,daiin,atlas,survivors,21,10,11,
+funnel,302,starred_B3,daiin,geometry,box_outside_viewer_frame,11,0,,
+funnel,303,starred_B3,daiin,geometry,box_outside_pdf_frame,11,0,,
+funnel,304,starred_B3,daiin,geometry,survivors,11,0,11,
+funnel,305,starred_B3,daiin,duplicates,duplicate_physical_site,11,0,,
+funnel,306,starred_B3,daiin,duplicates,duplicate_pixels,11,0,,
+funnel,307,starred_B3,daiin,duplicates,survivors,11,0,11,
+funnel,308,starred_B3,daiin,cap,over_cap,11,0,,
+funnel,309,starred_B3,daiin,cap,survivors,11,0,11,
+funnel,310,starred_B3,daiin,kept,kept,11,11,11,
+funnel,311,starred_B3,chedy,population,recognized_occurrence,,186,186,exact token equality in IT or ZL on group pages
+funnel,312,starred_B3,chedy,edition,locus_missing_in_IT,186,0,,
+funnel,313,starred_B3,chedy,edition,locus_missing_in_ZL,186,0,,
+funnel,314,starred_B3,chedy,edition,not_paragraph_locus,186,0,,
+funnel,315,starred_B3,chedy,edition,not_plain_payload,186,94,,
+funnel,316,starred_B3,chedy,edition,editions_disagree,186,34,,
+funnel,317,starred_B3,chedy,edition,survivors,186,128,58,
+funnel,318,starred_B3,chedy,runtime,runtime_missing,58,0,,
+funnel,319,starred_B3,chedy,runtime,invalid_runtime,58,0,,
+funnel,320,starred_B3,chedy,runtime,sequence_not_found,58,0,,
+funnel,321,starred_B3,chedy,runtime,sequence_ambiguous,58,0,,
+funnel,322,starred_B3,chedy,runtime,survivors,58,0,58,
+funnel,323,starred_B3,chedy,claims,index_claimed_by_multiple_loci,58,0,,
+funnel,324,starred_B3,chedy,claims,survivors,58,0,58,
+funnel,325,starred_B3,chedy,atlas,atlas_row_missing,58,0,,
+funnel,326,starred_B3,chedy,atlas,atlas_runtime_mismatch,58,0,,
+funnel,327,starred_B3,chedy,atlas,canvas_mismatch,58,0,,
+funnel,328,starred_B3,chedy,atlas,registration_failed,58,15,,
+funnel,329,starred_B3,chedy,atlas,insufficient_local_support,58,1,,
+funnel,330,starred_B3,chedy,atlas,nonpositive_area,58,0,,
+funnel,331,starred_B3,chedy,atlas,atlas_not_accepted,58,0,,
+funnel,332,starred_B3,chedy,atlas,survivors,58,16,42,
+funnel,333,starred_B3,chedy,geometry,box_outside_viewer_frame,42,0,,
+funnel,334,starred_B3,chedy,geometry,box_outside_pdf_frame,42,0,,
+funnel,335,starred_B3,chedy,geometry,survivors,42,0,42,
+funnel,336,starred_B3,chedy,duplicates,duplicate_physical_site,42,0,,
+funnel,337,starred_B3,chedy,duplicates,duplicate_pixels,42,0,,
+funnel,338,starred_B3,chedy,duplicates,survivors,42,0,42,
+funnel,339,starred_B3,chedy,cap,over_cap,42,1,,
+funnel,340,starred_B3,chedy,cap,survivors,42,1,41,
+funnel,341,starred_B3,chedy,kept,kept,41,41,41,
+funnel,342,starred_B3,any,population,recognized_occurrence,,356,356,exact token equality in IT or ZL on group pages
+funnel,343,starred_B3,any,edition,locus_missing_in_IT,356,0,,
+funnel,344,starred_B3,any,edition,locus_missing_in_ZL,356,0,,
+funnel,345,starred_B3,any,edition,not_paragraph_locus,356,0,,
+funnel,346,starred_B3,any,edition,not_plain_payload,356,202,,
+funnel,347,starred_B3,any,edition,editions_disagree,356,60,,
+funnel,348,starred_B3,any,edition,survivors,356,262,94,
+funnel,349,starred_B3,any,runtime,runtime_missing,94,0,,
+funnel,350,starred_B3,any,runtime,invalid_runtime,94,0,,
+funnel,351,starred_B3,any,runtime,sequence_not_found,94,0,,
+funnel,352,starred_B3,any,runtime,sequence_ambiguous,94,0,,
+funnel,353,starred_B3,any,runtime,survivors,94,0,94,
+funnel,354,starred_B3,any,claims,index_claimed_by_multiple_loci,94,0,,
+funnel,355,starred_B3,any,claims,survivors,94,0,94,
+funnel,356,starred_B3,any,atlas,atlas_row_missing,94,0,,
+funnel,357,starred_B3,any,atlas,atlas_runtime_mismatch,94,0,,
+funnel,358,starred_B3,any,atlas,canvas_mismatch,94,0,,
+funnel,359,starred_B3,any,atlas,registration_failed,94,28,,
+funnel,360,starred_B3,any,atlas,insufficient_local_support,94,4,,
+funnel,361,starred_B3,any,atlas,nonpositive_area,94,0,,
+funnel,362,starred_B3,any,atlas,atlas_not_accepted,94,0,,
+funnel,363,starred_B3,any,atlas,survivors,94,32,62,
+funnel,364,starred_B3,any,geometry,box_outside_viewer_frame,62,0,,
+funnel,365,starred_B3,any,geometry,box_outside_pdf_frame,62,0,,
+funnel,366,starred_B3,any,geometry,survivors,62,0,62,
+funnel,367,starred_B3,any,duplicates,duplicate_physical_site,62,0,,
+funnel,368,starred_B3,any,duplicates,duplicate_pixels,62,0,,
+funnel,369,starred_B3,any,duplicates,survivors,62,0,62,
+funnel,370,starred_B3,any,cap,over_cap,62,1,,
+funnel,371,starred_B3,any,cap,survivors,62,1,61,
+funnel,372,starred_B3,any,kept,kept,61,61,61,
+funnel,373,all,dain,population,recognized_occurrence,,144,144,exact token equality in IT or ZL on group pages
+funnel,374,all,dain,edition,locus_missing_in_IT,144,0,,
+funnel,375,all,dain,edition,locus_missing_in_ZL,144,0,,
+funnel,376,all,dain,edition,not_paragraph_locus,144,1,,
+funnel,377,all,dain,edition,not_plain_payload,144,89,,
+funnel,378,all,dain,edition,editions_disagree,144,16,,
+funnel,379,all,dain,edition,survivors,144,106,38,
+funnel,380,all,dain,runtime,runtime_missing,38,0,,
+funnel,381,all,dain,runtime,invalid_runtime,38,0,,
+funnel,382,all,dain,runtime,sequence_not_found,38,0,,
+funnel,383,all,dain,runtime,sequence_ambiguous,38,0,,
+funnel,384,all,dain,runtime,survivors,38,0,38,
+funnel,385,all,dain,claims,index_claimed_by_multiple_loci,38,0,,
+funnel,386,all,dain,claims,survivors,38,0,38,
+funnel,387,all,dain,atlas,atlas_row_missing,38,0,,
+funnel,388,all,dain,atlas,atlas_runtime_mismatch,38,0,,
+funnel,389,all,dain,atlas,canvas_mismatch,38,0,,
+funnel,390,all,dain,atlas,registration_failed,38,12,,
+funnel,391,all,dain,atlas,insufficient_local_support,38,2,,
+funnel,392,all,dain,atlas,nonpositive_area,38,0,,
+funnel,393,all,dain,atlas,atlas_not_accepted,38,0,,
+funnel,394,all,dain,atlas,survivors,38,14,24,
+funnel,395,all,dain,geometry,box_outside_viewer_frame,24,0,,
+funnel,396,all,dain,geometry,box_outside_pdf_frame,24,0,,
+funnel,397,all,dain,geometry,survivors,24,0,24,
+funnel,398,all,dain,duplicates,duplicate_physical_site,24,0,,
+funnel,399,all,dain,duplicates,duplicate_pixels,24,0,,
+funnel,400,all,dain,duplicates,survivors,24,0,24,
+funnel,401,all,dain,cap,over_cap,24,0,,
+funnel,402,all,dain,cap,survivors,24,0,24,
+funnel,403,all,dain,kept,kept,24,24,24,
+funnel,404,all,daiin,population,recognized_occurrence,,561,561,exact token equality in IT or ZL on group pages
+funnel,405,all,daiin,edition,locus_missing_in_IT,561,0,,
+funnel,406,all,daiin,edition,locus_missing_in_ZL,561,0,,
+funnel,407,all,daiin,edition,not_paragraph_locus,561,1,,
+funnel,408,all,daiin,edition,not_plain_payload,561,352,,
+funnel,409,all,daiin,edition,editions_disagree,561,62,,
+funnel,410,all,daiin,edition,survivors,561,415,146,
+funnel,411,all,daiin,runtime,runtime_missing,146,0,,
+funnel,412,all,daiin,runtime,invalid_runtime,146,0,,
+funnel,413,all,daiin,runtime,sequence_not_found,146,0,,
+funnel,414,all,daiin,runtime,sequence_ambiguous,146,1,,
+funnel,415,all,daiin,runtime,survivors,146,1,145,
+funnel,416,all,daiin,claims,index_claimed_by_multiple_loci,145,0,,
+funnel,417,all,daiin,claims,survivors,145,0,145,
+funnel,418,all,daiin,atlas,atlas_row_missing,145,0,,
+funnel,419,all,daiin,atlas,atlas_runtime_mismatch,145,0,,
+funnel,420,all,daiin,atlas,canvas_mismatch,145,0,,
+funnel,421,all,daiin,atlas,registration_failed,145,30,,
+funnel,422,all,daiin,atlas,insufficient_local_support,145,1,,
+funnel,423,all,daiin,atlas,nonpositive_area,145,0,,
+funnel,424,all,daiin,atlas,atlas_not_accepted,145,0,,
+funnel,425,all,daiin,atlas,survivors,145,31,114,
+funnel,426,all,daiin,geometry,box_outside_viewer_frame,114,0,,
+funnel,427,all,daiin,geometry,box_outside_pdf_frame,114,0,,
+funnel,428,all,daiin,geometry,survivors,114,0,114,
+funnel,429,all,daiin,duplicates,duplicate_physical_site,114,0,,
+funnel,430,all,daiin,duplicates,duplicate_pixels,114,0,,
+funnel,431,all,daiin,duplicates,survivors,114,0,114,
+funnel,432,all,daiin,cap,over_cap,114,6,,
+funnel,433,all,daiin,cap,survivors,114,6,108,
+funnel,434,all,daiin,kept,kept,108,108,108,
+funnel,435,all,chedy,population,recognized_occurrence,,376,376,exact token equality in IT or ZL on group pages
+funnel,436,all,chedy,edition,locus_missing_in_IT,376,0,,
+funnel,437,all,chedy,edition,locus_missing_in_ZL,376,0,,
+funnel,438,all,chedy,edition,not_paragraph_locus,376,0,,
+funnel,439,all,chedy,edition,not_plain_payload,376,192,,
+funnel,440,all,chedy,edition,editions_disagree,376,67,,
+funnel,441,all,chedy,edition,survivors,376,259,117,
+funnel,442,all,chedy,runtime,runtime_missing,117,0,,
+funnel,443,all,chedy,runtime,invalid_runtime,117,0,,
+funnel,444,all,chedy,runtime,sequence_not_found,117,0,,
+funnel,445,all,chedy,runtime,sequence_ambiguous,117,0,,
+funnel,446,all,chedy,runtime,survivors,117,0,117,
+funnel,447,all,chedy,claims,index_claimed_by_multiple_loci,117,0,,
+funnel,448,all,chedy,claims,survivors,117,0,117,
+funnel,449,all,chedy,atlas,atlas_row_missing,117,0,,
+funnel,450,all,chedy,atlas,atlas_runtime_mismatch,117,0,,
+funnel,451,all,chedy,atlas,canvas_mismatch,117,0,,
+funnel,452,all,chedy,atlas,registration_failed,117,57,,
+funnel,453,all,chedy,atlas,insufficient_local_support,117,1,,
+funnel,454,all,chedy,atlas,nonpositive_area,117,0,,
+funnel,455,all,chedy,atlas,atlas_not_accepted,117,0,,
+funnel,456,all,chedy,atlas,survivors,117,58,59,
+funnel,457,all,chedy,geometry,box_outside_viewer_frame,59,0,,
+funnel,458,all,chedy,geometry,box_outside_pdf_frame,59,0,,
+funnel,459,all,chedy,geometry,survivors,59,0,59,
+funnel,460,all,chedy,duplicates,duplicate_physical_site,59,0,,
+funnel,461,all,chedy,duplicates,duplicate_pixels,59,0,,
+funnel,462,all,chedy,duplicates,survivors,59,0,59,
+funnel,463,all,chedy,cap,over_cap,59,1,,
+funnel,464,all,chedy,cap,survivors,59,1,58,
+funnel,465,all,chedy,kept,kept,58,58,58,
+funnel,466,all,any,population,recognized_occurrence,,1081,1081,exact token equality in IT or ZL on group pages
+funnel,467,all,any,edition,locus_missing_in_IT,1081,0,,
+funnel,468,all,any,edition,locus_missing_in_ZL,1081,0,,
+funnel,469,all,any,edition,not_paragraph_locus,1081,2,,
+funnel,470,all,any,edition,not_plain_payload,1081,633,,
+funnel,471,all,any,edition,editions_disagree,1081,145,,
+funnel,472,all,any,edition,survivors,1081,780,301,
+funnel,473,all,any,runtime,runtime_missing,301,0,,
+funnel,474,all,any,runtime,invalid_runtime,301,0,,
+funnel,475,all,any,runtime,sequence_not_found,301,0,,
+funnel,476,all,any,runtime,sequence_ambiguous,301,1,,
+funnel,477,all,any,runtime,survivors,301,1,300,
+funnel,478,all,any,claims,index_claimed_by_multiple_loci,300,0,,
+funnel,479,all,any,claims,survivors,300,0,300,
+funnel,480,all,any,atlas,atlas_row_missing,300,0,,
+funnel,481,all,any,atlas,atlas_runtime_mismatch,300,0,,
+funnel,482,all,any,atlas,canvas_mismatch,300,0,,
+funnel,483,all,any,atlas,registration_failed,300,99,,
+funnel,484,all,any,atlas,insufficient_local_support,300,4,,
+funnel,485,all,any,atlas,nonpositive_area,300,0,,
+funnel,486,all,any,atlas,atlas_not_accepted,300,0,,
+funnel,487,all,any,atlas,survivors,300,103,197,
+funnel,488,all,any,geometry,box_outside_viewer_frame,197,0,,
+funnel,489,all,any,geometry,box_outside_pdf_frame,197,0,,
+funnel,490,all,any,geometry,survivors,197,0,197,
+funnel,491,all,any,duplicates,duplicate_physical_site,197,0,,
+funnel,492,all,any,duplicates,duplicate_pixels,197,0,,
+funnel,493,all,any,duplicates,survivors,197,0,197,
+funnel,494,all,any,cap,over_cap,197,7,,
+funnel,495,all,any,cap,survivors,197,7,190,
+funnel,496,all,any,kept,kept,190,190,190,
+images,,,,rasters_generated,,,197,,in-memory 64x32 rasters for every geometry-eligible row (before duplicates and cap)
+images,,,,tiles_written,,,190,,"data/minim/tiles/<id>.png, kept rows only"
+duplicates,,,,physical_site_groups,,,0,,canvas+exact native polygon shared by >1 rastered row; all members dropped
+duplicates,,,,identical_pixel_groups,,,0,,identical raster bytes shared by >1 rastered row; all members dropped
+class_counts,,herbal_A1,dain,kept_total,,,13,,sheets=9
+class_counts,,herbal_A1,dain,kept_per_sheet,q17b1,,1,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q1b1,,2,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q2b2,,1,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q2b3,,1,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q4b3,,1,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q5b3,,2,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q5b4,,2,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q6b2,,2,,over_cap=0
+class_counts,,herbal_A1,dain,kept_per_sheet,q6b4,,1,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_total,,,93,,sheets=23
+class_counts,,herbal_A1,daiin,kept_per_sheet,q17b1,,2,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q1b1,,1,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q1b2,,2,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q1b3,,4,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q1b4,,2,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q2b1,,4,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q2b2,,5,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q2b3,,3,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q2b4,,1,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q3b1,,2,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q3b2,,3,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q3b3,,8,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q3b4,,10,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q4b1,,8,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q4b3,,4,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q4b4,,2,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q5b3,,4,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q5b4,,10,,over_cap=6
+class_counts,,herbal_A1,daiin,kept_per_sheet,q6b2,,2,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q6b4,,4,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q7b1,,6,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q7b3,,4,,over_cap=0
+class_counts,,herbal_A1,daiin,kept_per_sheet,q7b4,,2,,over_cap=0
+class_counts,,herbal_A1,chedy,kept_total,,,0,,sheets=0
+class_counts,,bathing_B2,dain,kept_total,,,2,,sheets=1
+class_counts,,bathing_B2,dain,kept_per_sheet,q13b4,,2,,over_cap=0
+class_counts,,bathing_B2,daiin,kept_total,,,4,,sheets=3
+class_counts,,bathing_B2,daiin,kept_per_sheet,q13b1,,2,,over_cap=0
+class_counts,,bathing_B2,daiin,kept_per_sheet,q13b3,,1,,over_cap=0
+class_counts,,bathing_B2,daiin,kept_per_sheet,q13b4,,1,,over_cap=0
+class_counts,,bathing_B2,chedy,kept_total,,,17,,sheets=4
+class_counts,,bathing_B2,chedy,kept_per_sheet,q13b1,,3,,over_cap=0
+class_counts,,bathing_B2,chedy,kept_per_sheet,q13b3,,3,,over_cap=0
+class_counts,,bathing_B2,chedy,kept_per_sheet,q13b4,,7,,over_cap=0
+class_counts,,bathing_B2,chedy,kept_per_sheet,q13b5,,4,,over_cap=0
+class_counts,,starred_B3,dain,kept_total,,,9,,sheets=3
+class_counts,,starred_B3,dain,kept_per_sheet,q20b1,,3,,over_cap=0
+class_counts,,starred_B3,dain,kept_per_sheet,q20b3,,3,,over_cap=0
+class_counts,,starred_B3,dain,kept_per_sheet,q20b6,,3,,over_cap=0
+class_counts,,starred_B3,daiin,kept_total,,,11,,sheets=5
+class_counts,,starred_B3,daiin,kept_per_sheet,q20b1,,3,,over_cap=0
+class_counts,,starred_B3,daiin,kept_per_sheet,q20b2,,1,,over_cap=0
+class_counts,,starred_B3,daiin,kept_per_sheet,q20b3,,3,,over_cap=0
+class_counts,,starred_B3,daiin,kept_per_sheet,q20b5,,3,,over_cap=0
+class_counts,,starred_B3,daiin,kept_per_sheet,q20b6,,1,,over_cap=0
+class_counts,,starred_B3,chedy,kept_total,,,41,,sheets=6
+class_counts,,starred_B3,chedy,kept_per_sheet,q20b1,,10,,over_cap=0
+class_counts,,starred_B3,chedy,kept_per_sheet,q20b2,,1,,over_cap=0
+class_counts,,starred_B3,chedy,kept_per_sheet,q20b3,,7,,over_cap=0
+class_counts,,starred_B3,chedy,kept_per_sheet,q20b4,,3,,over_cap=0
+class_counts,,starred_B3,chedy,kept_per_sheet,q20b5,,10,,over_cap=0
+class_counts,,starred_B3,chedy,kept_per_sheet,q20b6,,10,,over_cap=1
+catalogue,,bathing_B2,daiiin,rare_form_in_agreeing_loci,,,1,,exact dai*n form outside the class set; not represented
+catalogue,,herbal_A1,daiiin,rare_form_in_agreeing_loci,,,3,,exact dai*n form outside the class set; not represented
+catalogue,,herbal_A1,dan,rare_form_in_agreeing_loci,,,4,,exact dai*n form outside the class set; not represented
+catalogue,,starred_B3,daiiin,rare_form_in_agreeing_loci,,,1,,exact dai*n form outside the class set; not represented
+catalogue,,herbal_A1,dain,runtime_label_word_without_row,,,61,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,herbal_A1,daiin,runtime_label_word_without_row,,,295,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,herbal_A1,chedy,runtime_label_word_without_row,,,1,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,bathing_B2,dain,runtime_label_word_without_row,,,28,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,bathing_B2,daiin,runtime_label_word_without_row,,,60,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,bathing_B2,chedy,runtime_label_word_without_row,,,128,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,starred_B3,dain,runtime_label_word_without_row,,,36,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,starred_B3,daiin,runtime_label_word_without_row,,,96,,runtime word text equals label but no eligible locus token maps to it
+catalogue,,starred_B3,chedy,runtime_label_word_without_row,,,122,,runtime word text equals label but no eligible locus token maps to it
+page,,herbal_A1,,registration,ok,,1,,f1v canvas=1006077
+page,,herbal_A1,,registration,ok,,3,,f2r canvas=1006078
+page,,herbal_A1,,registration,ok,,5,,f2v canvas=1006079
+page,,herbal_A1,,registration,ok,,1,,f3r canvas=1006080
+page,,herbal_A1,,registration,ok,,2,,f3v canvas=1006081
+page,,herbal_A1,,registration,ok,,4,,f4r canvas=1006082
+page,,herbal_A1,,registration,ok,,4,,f4v canvas=1006083
+page,,herbal_A1,,registration,ok,,2,,f5r canvas=1006084
+page,,herbal_A1,,registration,ok,,7,,f5v canvas=1006085
+page,,herbal_A1,,registration,ok,,3,,f6r canvas=1006086
+page,,herbal_A1,,registration,ok,,2,,f6v canvas=1006087
+page,,herbal_A1,,registration,ok,,2,,f7r canvas=1006088
+page,,herbal_A1,,registration,ok,,6,,f7v canvas=1006089
+page,,herbal_A1,,registration,ok,,6,,f8r canvas=1006090
+page,,herbal_A1,,registration,ok,,7,,f8v canvas=1006091
+page,,herbal_A1,,registration,ok,,1,,f9r canvas=1006092
+page,,herbal_A1,,registration,ok,,6,,f9v canvas=1006093
+page,,herbal_A1,,registration,ok,,5,,f10r canvas=1006094
+page,,herbal_A1,,registration,ok,,11,,f10v canvas=1006095
+page,,herbal_A1,,registration,ok,,8,,f11r canvas=1006096
+page,,herbal_A1,,registration,ok,,2,,f11v canvas=1006097
+page,,herbal_A1,,registration,ok,,3,,f13r canvas=1006098
+page,,herbal_A1,,registration,ok,,4,,f13v canvas=1006099
+page,,herbal_A1,,registration,ok,,5,,f14r canvas=1006100
+page,,herbal_A1,,registration,ok,,5,,f14v canvas=1006101
+page,,herbal_A1,,registration,ok,,3,,f15r canvas=1006102
+page,,herbal_A1,,registration,ok,,4,,f15v canvas=1006103
+page,,herbal_A1,,registration,ok,,3,,f16r canvas=1006104
+page,,herbal_A1,,registration,ok,,3,,f16v canvas=1006105
+page,,herbal_A1,,registration,ok,,0,,f17r canvas=1006106
+page,,herbal_A1,,registration,ok,,2,,f17v canvas=1006107
+page,,herbal_A1,,registration,ok,,3,,f18r canvas=1006108
+page,,herbal_A1,,registration,ok,,1,,f18v canvas=1006109
+page,,herbal_A1,,registration,ok,,8,,f19r canvas=1006110
+page,,herbal_A1,,registration,ok,,9,,f19v canvas=1006111
+page,,herbal_A1,,registration,ok,,4,,f20r canvas=1006112
+page,,herbal_A1,,registration,ok,,4,,f20v canvas=1006113
+page,,herbal_A1,,registration,ok,,4,,f21r canvas=1006114
+page,,herbal_A1,,registration,ok,,6,,f21v canvas=1006115
+page,,herbal_A1,,registration,ok,,12,,f22r canvas=1006116
+page,,herbal_A1,,registration,ok,,7,,f22v canvas=1006117
+page,,herbal_A1,,registration,ok,,7,,f23r canvas=1006118
+page,,herbal_A1,,registration,ok,,3,,f23v canvas=1006119
+page,,herbal_A1,,registration,ok,,3,,f24r canvas=1006120
+page,,herbal_A1,,registration,ok,,0,,f24v canvas=1006121
+page,,herbal_A1,,registration,ok,,5,,f25r canvas=1006122
+page,,herbal_A1,,registration,ok,,11,,f25v canvas=1006123
+page,,herbal_A1,,registration,ok,,2,,f27r canvas=1006126
+page,,herbal_A1,,registration,ok,,0,,f27v canvas=1006127
+page,,herbal_A1,,registration,ok,,1,,f28r canvas=1006128
+page,,herbal_A1,,registration,ok,,4,,f28v canvas=1006129
+page,,herbal_A1,,registration,ok,,0,,f29r canvas=1006130
+page,,herbal_A1,,registration,ok,,3,,f29v canvas=1006131
+page,,herbal_A1,,registration,ok,,2,,f30r canvas=1006132
+page,,herbal_A1,,registration,ok,,8,,f30v canvas=1006133
+page,,herbal_A1,,registration,ok,,8,,f32r canvas=1006136
+page,,herbal_A1,,registration,ok,,12,,f32v canvas=1006137
+page,,herbal_A1,,registration,ok,,7,,f35r canvas=1006142
+page,,herbal_A1,,registration,ok,,10,,f35v canvas=1006143
+page,,herbal_A1,,registration,ok,,3,,f36r canvas=1006144
+page,,herbal_A1,,registration,ok,,6,,f36v canvas=1006145
+page,,herbal_A1,,registration,ok,,8,,f37r canvas=1006146
+page,,herbal_A1,,registration,ok,,18,,f37v canvas=1006147
+page,,herbal_A1,,registration,geometry_check_failed,,3,,f38r canvas=1006148
+page,,herbal_A1,,registration,ok,,8,,f38v canvas=1006149
+page,,herbal_A1,,registration,ok,,6,,f42r canvas=1006156
+page,,herbal_A1,,registration,ok,,3,,f42v canvas=1006157
+page,,herbal_A1,,registration,ok,,2,,f44r canvas=1006160
+page,,herbal_A1,,registration,ok,,2,,f44v canvas=1006161
+page,,herbal_A1,,registration,ok,,5,,f45r canvas=1006162
+page,,herbal_A1,,registration,ok,,2,,f45v canvas=1006163
+page,,herbal_A1,,registration,ok,,8,,f47r canvas=1006166
+page,,herbal_A1,,registration,ok,,5,,f47v canvas=1006167
+page,,herbal_A1,,registration,ok,,7,,f49r canvas=1006170
+page,,herbal_A1,,registration,ok,,8,,f49v canvas=1006171
+page,,herbal_A1,,registration,ok,,3,,f51r canvas=1006174
+page,,herbal_A1,,registration,ok,,6,,f51v canvas=1006175
+page,,herbal_A1,,registration,ok,,2,,f52r canvas=1006176
+page,,herbal_A1,,registration,ok,,3,,f52v canvas=1006177
+page,,herbal_A1,,registration,ok,,1,,f53r canvas=1006178
+page,,herbal_A1,,registration,ok,,6,,f53v canvas=1006179
+page,,herbal_A1,,registration,ok,,2,,f54r canvas=1006180
+page,,herbal_A1,,registration,ok,,2,,f54v canvas=1006181
+page,,herbal_A1,,registration,ok,,5,,f56r canvas=1006184
+page,,herbal_A1,,registration,ok,,6,,f56v canvas=1006185
+page,,bathing_B2,,registration,ok,,17,,f75r canvas=1006208
+page,,bathing_B2,,registration,geometry_check_failed,,13,,f75v canvas=1006209
+page,,bathing_B2,,registration,geometry_check_failed,,25,,f76v canvas=1006211
+page,,bathing_B2,,registration,ok,,19,,f77r canvas=1006212
+page,,bathing_B2,,registration,geometry_check_failed,,23,,f77v canvas=1006213
+page,,bathing_B2,,registration,ok,,16,,f78r canvas=1006214
+page,,bathing_B2,,registration,geometry_check_failed,,14,,f78v canvas=1006215
+page,,bathing_B2,,registration,ok,,11,,f79r canvas=1006216
+page,,bathing_B2,,registration,geometry_check_failed,,11,,f79v canvas=1006217
+page,,bathing_B2,,registration,ok,,9,,f80r canvas=1006218
+page,,bathing_B2,,registration,geometry_check_failed,,13,,f80v canvas=1006219
+page,,bathing_B2,,registration,ok,,11,,f81r canvas=1006220
+page,,bathing_B2,,registration,geometry_check_failed,,20,,f81v canvas=1006221
+page,,bathing_B2,,registration,ok,,14,,f82r canvas=1006222
+page,,bathing_B2,,registration,geometry_check_failed,,13,,f82v canvas=1006223
+page,,bathing_B2,,registration,geometry_check_failed,,21,,f83r canvas=1006224
+page,,bathing_B2,,registration,geometry_check_failed,,17,,f83v canvas=1006225
+page,,bathing_B2,,registration,ok,,17,,f84r canvas=1006226
+page,,bathing_B2,,registration,geometry_check_failed,,25,,f84v canvas=1006227
+page,,herbal_A1,,registration,ok,,4,,f87r canvas=1006232
+page,,herbal_A1,,registration,ok,,2,,f87v canvas=1043429
+page,,herbal_A1,,registration,multiple_candidate_canvases,,0,,f90r1 canvas=1006235;1006236
+page,,herbal_A1,,registration,multiple_candidate_canvases,,3,,f90r2 canvas=1006235;1006236
+page,,herbal_A1,,registration,ok,,3,,f90v1 canvas=1006237
+page,,herbal_A1,,registration,not_enough_matches,,1,,f90v2 canvas=1006237
+page,,herbal_A1,,registration,ok,,4,,f93r canvas=1006238
+page,,herbal_A1,,registration,geometry_check_failed,,0,,f93v canvas=1006239
+page,,herbal_A1,,registration,ok,,2,,f96r canvas=1006244
+page,,herbal_A1,,registration,ok,,3,,f96v canvas=1006245
+page,,starred_B3,,registration,ok,,17,,f103r canvas=1006254
+page,,starred_B3,,registration,ok,,17,,f103v canvas=1006255
+page,,starred_B3,,registration,ok,,12,,f104r canvas=1006256
+page,,starred_B3,,registration,geometry_check_failed,,15,,f104v canvas=1006257
+page,,starred_B3,,registration,ok,,14,,f105r canvas=1006258
+page,,starred_B3,,registration,geometry_check_failed,,17,,f105v canvas=1006259
+page,,starred_B3,,registration,ok,,8,,f106r canvas=1006260
+page,,starred_B3,,registration,geometry_check_failed,,12,,f106v canvas=1006261
+page,,starred_B3,,registration,ok,,10,,f107r canvas=1006262
+page,,starred_B3,,registration,geometry_check_failed,,12,,f107v canvas=1006263
+page,,starred_B3,,registration,ok,,25,,f108r canvas=1006264
+page,,starred_B3,,registration,geometry_check_failed,,23,,f108v canvas=1006265
+page,,starred_B3,,registration,ok,,37,,f111r canvas=1006266
+page,,starred_B3,,registration,geometry_check_failed,,24,,f111v canvas=1006267
+page,,starred_B3,,registration,ok,,8,,f112r canvas=1006268
+page,,starred_B3,,registration,ok,,17,,f112v canvas=1006269
+page,,starred_B3,,registration,ok,,12,,f113r canvas=1006270
+page,,starred_B3,,registration,geometry_check_failed,,7,,f113v canvas=1006271
+page,,starred_B3,,registration,ok,,22,,f114r canvas=1006272
+page,,starred_B3,,registration,ok,,13,,f114v canvas=1006273
+page,,starred_B3,,registration,ok,,5,,f115v canvas=1006275
+page,,starred_B3,,registration,ok,,29,,f116r canvas=1006276

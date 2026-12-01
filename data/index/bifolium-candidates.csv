@@ -1,0 +1,12 @@
+quire,sheet,all_page_ids,left_verso,right_recto,status,ZL_left_tokens,ZL_right_tokens,IT_left_tokens,IT_right_tokens
+13,1,f75r;f75v;f84r;f84v,f75v,f84r,eligible,94,107,97,111
+13,2,f76r;f76v;f83r;f83v,f76v,f83r,eligible,154,218,156,218
+13,3,f77r;f77v;f82r;f82v,f77v,f82r,eligible,161,118,163,121
+13,4,f78r;f78v;f81r;f81v,f78v,f81r,eligible,128,93,130,94
+13,5,f79r;f79v;f80r;f80v,f79v,f80r,eligible,181,226,185,229
+20,1,f103r;f103v;f116r;f116v,f103v,f116r,eligible,143,214,142,214
+20,2,f104r;f104v;f115r;f115v,f104v,f115r,unmatched_page_tags,132,166,132,164
+20,3,f105r;f105v;f114r;f114v,f105v,f114r,eligible,149,116,149,116
+20,4,f106r;f106v;f113r;f113v,f106v,f113r,eligible,204,188,212,189
+20,5,f107r;f107v;f112r;f112v,f107v,f112r,eligible,206,149,207,151
+20,6,f108r;f108v;f111r;f111v,f108v,f111r,eligible,205,233,207,237

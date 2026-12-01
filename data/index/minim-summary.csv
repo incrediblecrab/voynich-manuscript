@@ -1,0 +1,7 @@
+group,task,label_a,label_b,available_instances,candidate_sheets,scored_sheets,test_a,test_b,ink_bal,geometry_bal,ink_minus_geometry,verdict
+herbal_A1,single_vs_double_i,dain,daiin,106,23,9,13,35,0.5,0.6972222222222222,-0.1972222222222222,does_not_pass
+herbal_A1,distinct_control,chedy,daiin,93,23,0,0,0,,,,insufficient_sheets
+bathing_B2,single_vs_double_i,dain,daiin,6,3,0,0,0,,,,insufficient_sheets
+bathing_B2,distinct_control,chedy,daiin,21,4,2,10,2,1.0,0.3333333333333333,0.6666666666666667,insufficient_sheets
+starred_B3,single_vs_double_i,dain,daiin,20,5,3,9,7,0.611111111111111,0.5555555555555556,0.05555555555555547,insufficient_sheets
+starred_B3,distinct_control,chedy,daiin,52,6,5,38,11,0.9333333333333333,0.5833333333333334,0.35,reported_easier_control

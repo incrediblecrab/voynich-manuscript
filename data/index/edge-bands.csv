@@ -1,0 +1,13 @@
+edition,stratum,split,quires,shared_P_loci,plain_P_loci,min4_both_P_loci,sheets,eligible_sheets,pages,lines,tokens,interior_tokens,boundaries,sheets_scored,sheets_delta_positive,mean_observed_gain_bits,mean_expected_permuted_gain_bits,mean_observed_minus_expected_bits,stratum_status,directional_criterion
+ZL,A/hand1,train,1+2,346,96,75,8,8,22,75,415,265,340,,,,,,ok,met_positive_in_both
+ZL,A/hand1,near,3,218,94,87,4,4,15,87,533,359,446,4,3,-0.134681,-0.187757,0.053076,ok,met_positive_in_both
+ZL,A/hand1,far,5+6+7,399,145,108,7,7,24,108,571,355,463,7,7,-0.138665,-0.240064,0.101399,ok,met_positive_in_both
+ZL,B/hand2,train,1+2,0,0,0,0,0,0,0,0,0,0,,,,,,insufficient_coverage,not_evaluated
+ZL,B/hand2,near,3,0,0,0,0,0,0,0,0,0,0,,,,,,insufficient_coverage,not_evaluated
+ZL,B/hand2,far,5+6+7,208,49,44,4,4,15,44,375,287,331,,,,,,insufficient_coverage,not_evaluated
+IT,A/hand1,train,1+2,346,96,75,8,8,22,75,418,268,343,,,,,,ok,met_positive_in_both
+IT,A/hand1,near,3,218,94,87,4,4,15,87,535,361,448,4,3,-0.128134,-0.181750,0.053616,ok,met_positive_in_both
+IT,A/hand1,far,5+6+7,399,145,108,7,7,24,108,582,366,474,7,7,-0.117548,-0.223941,0.106393,ok,met_positive_in_both
+IT,B/hand2,train,1+2,0,0,0,0,0,0,0,0,0,0,,,,,,insufficient_coverage,not_evaluated
+IT,B/hand2,near,3,0,0,0,0,0,0,0,0,0,0,,,,,,insufficient_coverage,not_evaluated
+IT,B/hand2,far,5+6+7,208,49,44,4,4,15,44,381,293,337,,,,,,insufficient_coverage,not_evaluated

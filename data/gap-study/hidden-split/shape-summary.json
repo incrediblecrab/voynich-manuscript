@@ -1,0 +1,140 @@
+{
+  "balanced_score": 0.4861111111111111,
+  "by_sheet": {
+    "15/1": {
+      "negative": {
+        "correct": 1,
+        "none": 1,
+        "numeric": 2,
+        "total": 3,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 2,
+        "none": 0,
+        "numeric": 3,
+        "total": 3,
+        "uncertain": 0
+      }
+    },
+    "20/1": {
+      "negative": {
+        "correct": 6,
+        "none": 6,
+        "numeric": 0,
+        "total": 6,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 0,
+        "none": 6,
+        "numeric": 0,
+        "total": 6,
+        "uncertain": 0
+      }
+    },
+    "20/2": {
+      "negative": {
+        "correct": 9,
+        "none": 9,
+        "numeric": 0,
+        "total": 9,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 0,
+        "none": 9,
+        "numeric": 0,
+        "total": 9,
+        "uncertain": 0
+      }
+    },
+    "20/6": {
+      "negative": {
+        "correct": 3,
+        "none": 3,
+        "numeric": 0,
+        "total": 3,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 0,
+        "none": 2,
+        "numeric": 1,
+        "total": 3,
+        "uncertain": 0
+      }
+    },
+    "3/1": {
+      "negative": {
+        "correct": 1,
+        "none": 1,
+        "numeric": 5,
+        "total": 6,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 4,
+        "none": 0,
+        "numeric": 6,
+        "total": 6,
+        "uncertain": 0
+      }
+    },
+    "6/4": {
+      "negative": {
+        "correct": 6,
+        "none": 6,
+        "numeric": 0,
+        "total": 6,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 0,
+        "none": 6,
+        "numeric": 0,
+        "total": 6,
+        "uncertain": 0
+      }
+    },
+    "7/2": {
+      "negative": {
+        "correct": 2,
+        "none": 2,
+        "numeric": 1,
+        "total": 3,
+        "uncertain": 0
+      },
+      "positive": {
+        "correct": 1,
+        "none": 1,
+        "numeric": 2,
+        "total": 3,
+        "uncertain": 0
+      }
+    }
+  },
+  "classes": {
+    "negative": {
+      "correct": 28,
+      "none": 28,
+      "numeric": 8,
+      "total": 36,
+      "uncertain": 0
+    },
+    "positive": {
+      "correct": 7,
+      "none": 24,
+      "numeric": 12,
+      "total": 36,
+      "uncertain": 0
+    }
+  },
+  "eligible_controls": 72,
+  "missing_training_class": 0,
+  "scored_controls": 72,
+  "sheets_per_class": {
+    "negative": 7,
+    "positive": 7
+  }
+}

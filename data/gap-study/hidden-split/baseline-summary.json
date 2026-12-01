@@ -1,0 +1,437 @@
+{
+  "baseline_controls": {
+    "midpoint": {
+      "balanced_score": 0.2777777777777778,
+      "by_sheet": {
+        "15/1": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 3,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 2,
+            "none": 0,
+            "numeric": 3,
+            "total": 3,
+            "uncertain": 0
+          }
+        },
+        "20/1": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 6,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 4,
+            "none": 0,
+            "numeric": 6,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "20/2": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 9,
+            "total": 9,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 6,
+            "none": 0,
+            "numeric": 9,
+            "total": 9,
+            "uncertain": 0
+          }
+        },
+        "20/6": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 3,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 3,
+            "total": 3,
+            "uncertain": 0
+          }
+        },
+        "3/1": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 6,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 4,
+            "none": 0,
+            "numeric": 6,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "6/4": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 6,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 3,
+            "none": 0,
+            "numeric": 6,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "7/2": {
+          "negative": {
+            "correct": 0,
+            "none": 0,
+            "numeric": 3,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 1,
+            "none": 0,
+            "numeric": 3,
+            "total": 3,
+            "uncertain": 0
+          }
+        }
+      },
+      "classes": {
+        "negative": {
+          "correct": 0,
+          "none": 0,
+          "numeric": 36,
+          "total": 36,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 20,
+          "none": 0,
+          "numeric": 36,
+          "total": 36,
+          "uncertain": 0
+        }
+      },
+      "sheets_per_class": {
+        "negative": 7,
+        "positive": 7
+      }
+    },
+    "no_cut": {
+      "balanced_score": 0.5,
+      "by_sheet": {
+        "15/1": {
+          "negative": {
+            "correct": 3,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          }
+        },
+        "20/1": {
+          "negative": {
+            "correct": 6,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "20/2": {
+          "negative": {
+            "correct": 9,
+            "none": 9,
+            "numeric": 0,
+            "total": 9,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 9,
+            "numeric": 0,
+            "total": 9,
+            "uncertain": 0
+          }
+        },
+        "20/6": {
+          "negative": {
+            "correct": 3,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          }
+        },
+        "3/1": {
+          "negative": {
+            "correct": 6,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "6/4": {
+          "negative": {
+            "correct": 6,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "7/2": {
+          "negative": {
+            "correct": 3,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 0,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          }
+        }
+      },
+      "classes": {
+        "negative": {
+          "correct": 36,
+          "none": 36,
+          "numeric": 0,
+          "total": 36,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 0,
+          "none": 36,
+          "numeric": 0,
+          "total": 36,
+          "uncertain": 0
+        }
+      },
+      "sheets_per_class": {
+        "negative": 7,
+        "positive": 7
+      }
+    },
+    "pixel": {
+      "balanced_score": 0.7916666666666666,
+      "by_sheet": {
+        "15/1": {
+          "negative": {
+            "correct": 3,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 1,
+            "none": 2,
+            "numeric": 1,
+            "total": 3,
+            "uncertain": 0
+          }
+        },
+        "20/1": {
+          "negative": {
+            "correct": 6,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 2,
+            "none": 4,
+            "numeric": 2,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "20/2": {
+          "negative": {
+            "correct": 9,
+            "none": 9,
+            "numeric": 0,
+            "total": 9,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 8,
+            "none": 1,
+            "numeric": 8,
+            "total": 9,
+            "uncertain": 0
+          }
+        },
+        "20/6": {
+          "negative": {
+            "correct": 3,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 1,
+            "none": 2,
+            "numeric": 1,
+            "total": 3,
+            "uncertain": 0
+          }
+        },
+        "3/1": {
+          "negative": {
+            "correct": 6,
+            "none": 6,
+            "numeric": 0,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 4,
+            "none": 2,
+            "numeric": 4,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "6/4": {
+          "negative": {
+            "correct": 5,
+            "none": 5,
+            "numeric": 1,
+            "total": 6,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 4,
+            "none": 2,
+            "numeric": 4,
+            "total": 6,
+            "uncertain": 0
+          }
+        },
+        "7/2": {
+          "negative": {
+            "correct": 3,
+            "none": 3,
+            "numeric": 0,
+            "total": 3,
+            "uncertain": 0
+          },
+          "positive": {
+            "correct": 2,
+            "none": 1,
+            "numeric": 2,
+            "total": 3,
+            "uncertain": 0
+          }
+        }
+      },
+      "classes": {
+        "negative": {
+          "correct": 35,
+          "none": 35,
+          "numeric": 1,
+          "total": 36,
+          "uncertain": 0
+        },
+        "positive": {
+          "correct": 22,
+          "none": 14,
+          "numeric": 22,
+          "total": 36,
+          "uncertain": 0
+        }
+      },
+      "sheets_per_class": {
+        "negative": 7,
+        "positive": 7
+      }
+    }
+  },
+  "selection_geometry": {
+    "aspect": {
+      "auc_larger_means_positive": 0.7310956790123457,
+      "negative_median": 2.5777777777777775,
+      "positive_median": 2.9375
+    },
+    "eva_length": {
+      "auc_larger_means_positive": 0.7982253086419753,
+      "negative_median": 5.5,
+      "positive_median": 7.0
+    },
+    "width": {
+      "auc_larger_means_positive": 0.8661265432098766,
+      "negative_median": 48.0,
+      "positive_median": 72.0
+    }
+  },
+  "trial_counts": {
+    "negative": 36,
+    "positive": 36,
+    "target": 14
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "blank_original_lines": 577,
+  "displayed_ancestry": {
+    "1": 32765,
+    "2": 957,
+    "3": 27,
+    "4": 1
+  },
+  "displayed_tokens_after_space_loss": 33750,
+  "nonempty_original_lines": 1063,
+  "normalized_plaintext_letters": 52641,
+  "normalized_plaintext_sha256": "094e02e8349a23d288de622324269d11ae050fca70c80971ac0b9c709e3e3530",
+  "original_tokens": 34764,
+  "rotated_control_excluded_lines": 583,
+  "rotated_control_excluded_tokens": 6,
+  "source_lines": 1640
+}

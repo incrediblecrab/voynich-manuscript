@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>f25r | Voynich word atlas</title><style>
+:root { color-scheme: light; --ink: #26382f; --muted: #59675e; --paper: #f5f2e9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { max-width: 1440px; margin: auto; padding: 32px clamp(18px, 4vw, 60px) 60px; }
+a { color: #24594f; text-underline-offset: .2em; }
+a:hover { color: #933f20; }
+a:focus-visible { outline: 3px solid #b57530; outline-offset: 4px; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.15; }
+h1 { font-size: clamp(2.3rem, 5vw, 4.3rem); margin: .3em 0; }
+h2 { font-size: 2rem; margin-top: 1.6em; }
+h3 { font-size: 1.6rem; margin: .3em 0; }
+p { max-width: 78ch; }
+.eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .76rem; color: var(--muted); }
+.lede { font: 1.2rem/1.6 Georgia, serif; max-width: 65ch; }
+.muted, small { color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 24px 50px; padding: 24px 0;
+         margin: 28px 0; border-block: 1px solid #c8cebf; }
+.stats strong { display: block; font: 2rem/1.2 Georgia, serif; }
+.stats span { font-size: .86rem; color: var(--muted); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
+.card { background: #fffcf5; border: 1px solid #d2d5c7; border-radius: 5px; overflow: hidden; }
+.card img { width: 100%; height: 310px; object-fit: contain; display: block;
+            background: #e7e3d7; padding: 14px; }
+.card-body { padding: 20px; }
+.card nav { margin-bottom: 0; gap: 10px 18px; font-size: .9rem; }
+.badge { display: inline-block; border-radius: 3px; padding: 2px 8px;
+         background: #e4ebdc; font-size: .8rem; }
+.empty { padding: 24px; border: 1px solid #c8cebf; }
+details { margin-top: 24px; border-top: 1px solid #c8cebf; padding-top: 16px; }
+summary { cursor: pointer; font-weight: 600; }
+.table-scroll { overflow-x: auto; margin-top: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; text-align: left; }
+th, td { padding: 10px 14px 10px 0; border-bottom: 1px solid #d8dccf; vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.workspace { display: grid; grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+             align-items: start; gap: 28px; margin-top: 24px; }
+.plate { background: #e7e3d7; padding: 12px; border: 1px solid #c8cebf; }
+.plate object { display: block; width: 100%; height: auto; }
+.plate p { margin: 10px 4px 0; font-size: .85rem; }
+.reading h2 { margin: 0 0 16px; }
+.word-list { list-style: none; padding: 0; margin: 0; }
+.word-list li { border-bottom: 1px solid #d8dccf; scroll-margin-top: 24px; }
+.word-list a { display: flex; gap: 16px; padding: 8px; text-decoration: none; overflow-wrap: anywhere; }
+.word-list .number { min-width: 3em; color: var(--muted); font: .78rem/1.9 monospace; }
+.word-list li:target { background: #f6d98c; outline: 2px solid #ad7030; }
+.omissions { font-size: .85rem; }
+.omissions li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.sources { margin-top: 48px; padding-top: 12px; border-top: 1px solid #c8cebf; font-size: .9rem; }
+code { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .workspace { grid-template-columns: 1fr; }
+  main { padding-top: 20px; }
+  .stats { gap: 20px; }
+}
+</style></head>
+<body><main>
+<nav><a href="../index.html">All panels</a><a href="f25r.svg">Open native-coordinate SVG</a>
+<a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006122">Yale original (online)</a></nav>
+<div class="eyebrow">The Voynich word atlas / Panel f25r</div>
+<h1>Folio 25r</h1>
+<p class="lede">48 of 48 runtime boxes shown.
+Hover over an outline to read its label. Click it to select the record below or alongside
+the photograph; a record link opens its highlighted outline.</p>
+<p class="muted">Native canvas 1006122 /
+2709 &times; 3743 pixels.
+Record numbers are the original zero-based viewer indices, including gaps.</p>
+<div class="workspace"><section class="plate" aria-label="Annotated photograph">
+<object type="image/svg+xml" data="f25r.svg" width="2709"
+        height="3743" aria-label="f25r annotated Yale photograph">
+<a href="f25r.svg">Open the annotated photograph</a></object>
+<p>Thin green outlines mark supported boxes. Browser zoom enlarges the photograph.</p>
+</section><section class="reading"><h2>Viewer labels</h2>
+<ol class="word-list"><li id="word-0"><a href="f25r.svg#box-0"><span class="number">#0</span><span>fcholdy</span></a></li><li id="word-1"><a href="f25r.svg#box-1"><span class="number">#1</span><span>soshy</span></a></li><li id="word-2"><a href="f25r.svg#box-2"><span class="number">#2</span><span>daiin</span></a></li><li id="word-3"><a href="f25r.svg#box-3"><span class="number">#3</span><span>cky</span></a></li><li id="word-4"><a href="f25r.svg#box-4"><span class="number">#4</span><span>shody</span></a></li><li id="word-5"><a href="f25r.svg#box-5"><span class="number">#5</span><span>daiin</span></a></li><li id="word-6"><a href="f25r.svg#box-6"><span class="number">#6</span><span>ocholdy</span></a></li><li id="word-7"><a href="f25r.svg#box-7"><span class="number">#7</span><span>cpholdy</span></a></li><li id="word-8"><a href="f25r.svg#box-8"><span class="number">#8</span><span>sy</span></a></li><li id="word-9"><a href="f25r.svg#box-9"><span class="number">#9</span><span>otor</span></a></li><li id="word-10"><a href="f25r.svg#box-10"><span class="number">#10</span><span>chor</span></a></li><li id="word-11"><a href="f25r.svg#box-11"><span class="number">#11</span><span>chrky</span></a></li><li id="word-12"><a href="f25r.svg#box-12"><span class="number">#12</span><span>chotchy</span></a></li><li id="word-13"><a href="f25r.svg#box-13"><span class="number">#13</span><span>shair</span></a></li><li id="word-14"><a href="f25r.svg#box-14"><span class="number">#14</span><span>qod</span></a></li><li id="word-15"><a href="f25r.svg#box-15"><span class="number">#15</span><span>sho</span></a></li><li id="word-16"><a href="f25r.svg#box-16"><span class="number">#16</span><span>chy</span></a></li><li id="word-17"><a href="f25r.svg#box-17"><span class="number">#17</span><span>kchy</span></a></li><li id="word-18"><a href="f25r.svg#box-18"><span class="number">#18</span><span>chkain</span></a></li><li id="word-19"><a href="f25r.svg#box-19"><span class="number">#19</span><span>qotchy</span></a></li><li id="word-20"><a href="f25r.svg#box-20"><span class="number">#20</span><span>qotshy</span></a></li><li id="word-21"><a href="f25r.svg#box-21"><span class="number">#21</span><span>cheesees</span></a></li><li id="word-22"><a href="f25r.svg#box-22"><span class="number">#22</span><span>sheear</span></a></li><li id="word-23"><a href="f25r.svg#box-23"><span class="number">#23</span><span>s</span></a></li><li id="word-24"><a href="f25r.svg#box-24"><span class="number">#24</span><span>chain</span></a></li><li id="word-25"><a href="f25r.svg#box-25"><span class="number">#25</span><span>daiin</span></a></li><li id="word-26"><a href="f25r.svg#box-26"><span class="number">#26</span><span>chain</span></a></li><li id="word-27"><a href="f25r.svg#box-27"><span class="number">#27</span><span>dein</span></a></li><li id="word-28"><a href="f25r.svg#box-28"><span class="number">#28</span><span>dchckhy</span></a></li><li id="word-29"><a href="f25r.svg#box-29"><span class="number">#29</span><span>shocthy</span></a></li><li id="word-30"><a href="f25r.svg#box-30"><span class="number">#30</span><span>ytchey</span></a></li><li id="word-31"><a href="f25r.svg#box-31"><span class="number">#31</span><span>cthor</span></a></li><li id="word-32"><a href="f25r.svg#box-32"><span class="number">#32</span><span>s</span></a></li><li id="word-33"><a href="f25r.svg#box-33"><span class="number">#33</span><span>chan</span></a></li><li id="word-34"><a href="f25r.svg#box-34"><span class="number">#34</span><span>chaiin</span></a></li><li id="word-35"><a href="f25r.svg#box-35"><span class="number">#35</span><span>qotchain</span></a></li><li id="word-36"><a href="f25r.svg#box-36"><span class="number">#36</span><span>qotcheaiin</span></a></li><li id="word-37"><a href="f25r.svg#box-37"><span class="number">#37</span><span>dchain</span></a></li><li id="word-38"><a href="f25r.svg#box-38"><span class="number">#38</span><span>cthain</span></a></li><li id="word-39"><a href="f25r.svg#box-39"><span class="number">#39</span><span>daiin</span></a></li><li id="word-40"><a href="f25r.svg#box-40"><span class="number">#40</span><span>daiin</span></a></li><li id="word-41"><a href="f25r.svg#box-41"><span class="number">#41</span><span>cthain</span></a></li><li id="word-42"><a href="f25r.svg#box-42"><span class="number">#42</span><span>qotaiin</span></a></li><li id="word-43"><a href="f25r.svg#box-43"><span class="number">#43</span><span>okal</span></a></li><li id="word-44"><a href="f25r.svg#box-44"><span class="number">#44</span><span>chotaiin</span></a></li><li id="word-45"><a href="f25r.svg#box-45"><span class="number">#45</span><span>dair</span></a></li><li id="word-46"><a href="f25r.svg#box-46"><span class="number">#46</span><span>otaiir</span></a></li><li id="word-47"><a href="f25r.svg#box-47"><span class="number">#47</span><span>otosy</span></a></li></ol>
+<details class="omissions"><summary>0 records not outlined</summary>
+<ul></ul></details></section></div>
+
+<footer class="sources"><h2>Sources &amp; limits</h2>
+<p>Photographs: <a href="https://collections.library.yale.edu/catalog/2002046">Yale Beinecke Library, MS 408 (online)</a>,
+derived from the pinned local facsimile PDF. Word boxes and original transcription labels:
+the public Voynichese viewer, preserved in the
+<a href="https://github.com/lrozanova/voynich-units/tree/956a7c4fc39981f4d116fa3f4edfccce6d065571/data/voynich-units/morphometry_voynichese/voynichese_boxes">voynich-units snapshot (online)</a>,
+<code>956a7c4fc39981f4d116fa3f4edfccce6d065571</code>.</p>
+<p>This is not new OCR. The supplied labels are not assertions of exact glyph readings,
+and the outlines are not exact glyph boundaries. Only accepted affine registrations,
+in-frame four-corner projections, and boxes with at least 2 checkpoints near
+their viewer-coordinate center are shown. Omissions are deliberate; no boxes are invented.
+Photographs and navigation work offline. Only links marked online require a connection.</p>
+</footer></main></body></html>

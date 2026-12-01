@@ -1,0 +1,17 @@
+edition,stratum,split,quires,shared_P_loci,retained_P_loci,sheets,eligible_sheets,pages,lines,transitions,mean_gain_bits,mean_shuffled_gain_bits,mean_corrected_gain_bits,stratum_status,directional_criterion
+ZL,A/hand1,train,1+2,346,96,8,8,24,96,2209,,,,ok,
+ZL,A/hand1,near,3,218,94,4,4,15,94,2552,1.480714,-1.932573,3.413288,ok,
+ZL,A/hand1,far,5+6+7,399,145,7,7,25,145,3314,1.545278,-1.982648,3.527926,ok,
+ZL,A/hand1,far_minus_near,,,,,,,,,0.064564,-0.050074,0.114639,ok,not_met
+ZL,B/hand2,train,1+2,0,0,0,0,0,0,0,,,,insufficient_coverage,
+ZL,B/hand2,near,3,0,0,0,0,0,0,0,,,,insufficient_coverage,
+ZL,B/hand2,far,5+6+7,208,49,4,4,15,49,1881,,,,insufficient_coverage,
+ZL,B/hand2,far_minus_near,,,,,,,,,,,,insufficient_coverage,not_evaluated
+IT,A/hand1,train,1+2,346,96,8,8,24,96,2210,,,,ok,
+IT,A/hand1,near,3,218,94,4,4,15,94,2552,1.472335,-1.910531,3.382866,ok,
+IT,A/hand1,far,5+6+7,399,145,7,7,25,145,3317,1.530563,-1.963685,3.494248,ok,
+IT,A/hand1,far_minus_near,,,,,,,,,0.058228,-0.053154,0.111382,ok,not_met
+IT,B/hand2,train,1+2,0,0,0,0,0,0,0,,,,insufficient_coverage,
+IT,B/hand2,near,3,0,0,0,0,0,0,0,,,,insufficient_coverage,
+IT,B/hand2,far,5+6+7,208,49,4,4,15,49,1881,,,,insufficient_coverage,
+IT,B/hand2,far_minus_near,,,,,,,,,,,,insufficient_coverage,not_evaluated

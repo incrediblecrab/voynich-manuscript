@@ -1,0 +1,15 @@
+version,policy,ancestry,nonempty_lines,displayed_tokens,distinct_tokens,median_candidates,max_candidates,empty,unique_correct,ambiguous_contains_truth,wrong_singleton,ambiguous_missing_truth
+original,at_most_two,all,1063,34764,5600,2.0,8,0,11568,23196,0,0
+original,at_most_two,unchanged,1063,34764,5600,2.0,8,0,11568,23196,0,0
+original,atomic,all,1063,34764,5600,1.0,3,0,34517,247,0,0
+original,atomic,unchanged,1063,34764,5600,1.0,3,0,34517,247,0,0
+rotated_gold,atomic,all,1057,34758,5599,1.0,3,0,258,1,34253,246
+rotated_gold,atomic,unchanged,1057,34758,5599,1.0,3,0,258,1,34253,246
+space_loss,at_most_two,all,1063,33750,6423,2.0,8,28,11542,22180,0,0
+space_loss,at_most_two,more_than_two,26,28,28,0.0,0,28,0,0,0,0
+space_loss,at_most_two,two_groups,632,957,942,1,8,0,668,289,0,0
+space_loss,at_most_two,unchanged,1062,32765,5463,2,8,0,10874,21891,0,0
+space_loss,atomic,all,1063,33750,6423,1.0,3,960,32535,232,20,3
+space_loss,atomic,more_than_two,26,28,28,0.0,0,28,0,0,0,0
+space_loss,atomic,two_groups,632,957,942,0,3,932,2,0,20,3
+space_loss,atomic,unchanged,1062,32765,5463,1,2,0,32533,232,0,0

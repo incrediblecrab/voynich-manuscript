@@ -1,0 +1,67 @@
+diff --git a/analysis/reproduce_headlines.py b/analysis/reproduce_headlines.py
+index 59371d4..31d9547 100644
+--- a/analysis/reproduce_headlines.py
++++ b/analysis/reproduce_headlines.py
+@@ -328,23 +328,16 @@ def zl_folio_tokens(zl_path: Path, folio: str) -> tuple[list[str], list[str]]:
+             match = pattern.match(raw)
+             if not match or match.group(3) != "P":
+                 continue
+-            current, line_tokens, line_separators = "", [], []
+-            for character in clean_body(raw):
+-                if character in ".,":
+-                    if current and not (set(current) & bad):
+-                        line_tokens.append(current)
+-                        line_separators.append(character)
+-                    current = ""
++            parts = re.split(r"([.,])", clean_body(raw))
++            kept = [i for i in range(0, len(parts), 2) if parts[i] and not (set(parts[i]) & bad)]
++            for j, i in enumerate(kept):
++                tokens.append(parts[i])
++                if j + 1 == len(kept):
++                    separators.append("L")
++                elif kept[j + 1] == i + 2:
++                    separators.append(parts[i + 1])
+                 else:
+-                    current += character
+-            if current and not (set(current) & bad):
+-                line_tokens.append(current)
+-            line_separators = line_separators[: len(line_tokens) - 1]
+-            for index, token in enumerate(line_tokens):
+-                tokens.append(token)
+-                separators.append(
+-                    line_separators[index] if index < len(line_separators) else "L"
+-                )
++                    separators.append("X")  # an omitted token intervenes; no measured boundary
+     return tokens, separators
+ 
+ 
+diff --git a/tests/test_coordinate_tokens.py b/tests/test_coordinate_tokens.py
+new file mode 100644
+index 0000000..e6c3dc9
+--- /dev/null
++++ b/tests/test_coordinate_tokens.py
+@@ -0,0 +1,24 @@
++"""A box gap needs two tokens that were adjacent in the source line."""
++
++import sys
++import tempfile
++import unittest
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analysis"))
++from reproduce_headlines import zl_folio_tokens
++
++
++class CoordinateTokenTest(unittest.TestCase):
++    def test_skip_separator_across_unread_token(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            path = Path(tmp) / "fixture.txt"
++            path.write_text("<f1r.1,+P0> a.x?x,b,c\n<f1r.2,+P0> ?x.d.e,x?\n", encoding="utf-8")
++            tokens, separators = zl_folio_tokens(path, "f1r")
++        self.assertEqual(tokens, ["a", "b", "c", "d", "e"])
++        self.assertNotIn(separators[0], {".", ","})
++        self.assertEqual(separators[1:], [",", "L", ".", "L"])
++
++
++if __name__ == "__main__":
++    unittest.main()
