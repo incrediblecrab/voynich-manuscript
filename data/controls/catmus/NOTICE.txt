@@ -1,0 +1,4 @@
+CATMuS Medieval, version 1.6.0, Hugging Face dataset CATMuS/medieval, revision e11965909ba89dea89476f665fc4d8541b0bf7a1.
+License: CC BY 4.0. https://huggingface.co/datasets/CATMuS/medieval
+Citation: Thibault Clerice, Ariane Pinche, Malamatenia Vlachou-Efstathiou, et al., "CATMuS Medieval: A multilingual large-scale cross-century dataset in Latin script for handwritten text recognition and beyond", ICDAR 2024.
+lines.csv.gz keeps only the text and metadata columns of every line (no images), extracted by scripts/catmus_lines.py. Text is unchanged.
