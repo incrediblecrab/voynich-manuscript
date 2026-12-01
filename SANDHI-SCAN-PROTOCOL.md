@@ -12,6 +12,8 @@ Registered December 1, 2026, 2:30 p.m., before any scan statistic was computed. 
 
 **Error control.** Statistic per cell: |log OR|. Null: shuffle left words among the junctions of each page, which keeps each page's left and right words but breaks their pairing; recompute every cell; record the maximum |log OR| over both scans. 1,000 permutations. A cell is **significant** if its |log OR| exceeds the 95th percentile of the null maxima (family-wise error 5%). Separately for Currier A and B.
 
+**Change before any real value was seen (2:40 p.m.).** With |log OR| as the cell statistic, the registered dry run failed: the planted rule was flagged in 0 of 10 runs, because small, noisy cells set the null maximum near |log OR| ≈ 2.5. The statistic is now the Mantel–Haenszel log odds ratio divided by its Robins–Breslow–Greenland standard error (a z-score). The maximum |z| over all cells sets the family-wise threshold, and nothing else changed. Rerun dry run: planted rule flagged in 10 of 10 runs; any cell flagged without a plant in 1 of 10.
+
 **Confirmation.** Each significant cell other than the known `y`→`q` is retested on the lockbox sheets: confirmed if its odds ratio there has the same direction and a 95% page-bootstrap interval excluding 1.
 
 **Dry run before real values.** In discovery data with the pairing already shuffled, plant a rule: after left words ending in `n`, prefix `o` to the right stem in half the eligible cases. The scan must flag that cell in ≥ 9 of 10 runs and flag no cell in ≥ 9 of 10 runs without the plant.

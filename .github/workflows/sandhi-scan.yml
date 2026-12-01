@@ -1,0 +1,95 @@
+name: sandhi-scan
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONPATH: scripts
+
+jobs:
+  dryrun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python scripts/sandhi_scan.py dryrun --currier B
+
+  observed:
+    needs: dryrun
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        currier: [A, B]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python scripts/sandhi_scan.py observed --currier ${{ matrix.currier }} --out out/observed-${{ matrix.currier }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sandhi-observed-${{ matrix.currier }}
+          path: out/*.json
+          if-no-files-found: error
+
+  perm:
+    needs: dryrun
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        currier: [A, B]
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          start=$(( ${{ matrix.chunk }} * 50 ))
+          python scripts/sandhi_scan.py perm --currier ${{ matrix.currier }} --start "$start" --count 50 --seed-base 20261201 --out "out/perm-${{ matrix.currier }}-$start.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sandhi-perm-${{ matrix.currier }}-${{ matrix.chunk }}
+          path: out/*.json
+          if-no-files-found: error
+
+  summarize:
+    needs: [observed, perm]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sandhi-*
+          path: artifacts
+          merge-multiple: true
+      - run: python scripts/sandhi_scan.py summarize --indir artifacts --out out/sandhi-scan.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sandhi-scan
+          path: |
+            out/sandhi-scan.csv
+            artifacts/*.json
+          if-no-files-found: error
