@@ -16,12 +16,12 @@ from sklearn.feature_extraction import DictVectorizer
 from sklearn.linear_model import LogisticRegression
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_indexes import EDITIONS, read_edition  # noqa: E402
 import vms_corpus  # noqa: E402
 from yq_mechanism import parse, sep_type  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/index"
+EDITION = "ZL"
 SEED = 20261201
 BOOT = 1000
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|[a-z]")
@@ -37,7 +37,7 @@ def feats(tok, edge):
 
 def collect(currier):
     """Per page: lists of (role, token). Roles: mid, line_final, line_initial, pre_gap, post_gap."""
-    _, pages, loci = read_edition(EDITIONS["ZL"])
+    _, pages, loci = vms_corpus.read_ivtff(EDITION)
     locked = vms_corpus.lockbox_pages()
     out = defaultdict(list)
     for key, (page, kind, payload) in loci.items():

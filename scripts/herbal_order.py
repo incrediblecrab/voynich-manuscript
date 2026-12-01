@@ -16,6 +16,7 @@ OUT = ROOT / "data/index"
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|[a-z]")
 GALLOWS = {"k", "t", "p", "f", "ckh", "cth", "cph", "cfh"}
 PERMS = 10000
+EDITION = "ZL"
 SEED = 20261130
 
 
@@ -35,7 +36,7 @@ def s2(u):
 
 def page_first_tokens():
     first = {}
-    for r in vms_corpus.lines("ZL"):
+    for r in vms_corpus.lines(EDITION):
         if r["illustration"] != "H" or r["page"] in first:
             continue
         toks = r["tokens"]
@@ -105,7 +106,7 @@ def main():
     rows = []
     for name, fn in (("S1", s1), ("S2", s2)):
         keys = {p: fn(units(t)) for p, t in first.items()}
-        rows.append(("MS408-ZL-herbal", name, *test(keys, pairs, rng)))
+        rows.append((f"MS408-{EDITION}-herbal", name, *test(keys, pairs, rng)))
     rows += calibrate(rng)
     with (OUT / "herbal-order.csv").open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")

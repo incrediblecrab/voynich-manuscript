@@ -31,6 +31,17 @@ PAGES = ROOT / "data/index/pages.csv"
 CLEAN = re.compile(r"[a-z]+")
 
 
+def read_ivtff(edition):
+    """Read an IVTFF edition; RFd interprets RF's @152; d-form before tokenization."""
+    if edition != "RFd":
+        return read_edition(EDITIONS[edition])
+    alphabet, pages, loci = read_edition(EDITIONS["RF"])
+    return alphabet, pages, {
+        key: (page, kind, payload.replace("@152;", "d"))
+        for key, (page, kind, payload) in loci.items()
+    }
+
+
 def lockbox_pages():
     with LOCKBOX.open(newline="") as f:
         return {r["ivtff_page"] for r in csv.DictReader(f)}
@@ -87,7 +98,7 @@ def tokenize(payload, uncertain_breaks=True):
 
 def lines(edition="ZL", uncertain_breaks=True, include_lockbox=False, kinds=("P",)):
     """Yield line records in file order."""
-    _, pages, loci = read_edition(EDITIONS[edition])
+    _, pages, loci = read_ivtff(edition)
     locked = lockbox_pages()
     meta = page_table()
     order = 0

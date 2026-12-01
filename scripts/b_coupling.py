@@ -13,6 +13,7 @@ import vms_corpus  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/index"
+EDITION = "ZL"
 SEED = 20261201
 BOOT = 200
 
@@ -20,7 +21,7 @@ BOOT = 200
 def page_lines(currier):
     pages = defaultdict(list)
     meta = {}
-    for r in vms_corpus.lines("ZL"):
+    for r in vms_corpus.lines(EDITION):
         if r["currier"] != currier:
             continue
         toks = [t["text"] for t in r["tokens"] if t["clean"]]

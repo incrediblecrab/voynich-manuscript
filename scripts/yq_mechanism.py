@@ -8,11 +8,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_indexes import EDITIONS, read_edition  # noqa: E402
 import vms_corpus  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/index"
+EDITION = "ZL"
 SEED = 20261201
 BOOT = 1000
 CLEAN = re.compile(r"[a-z]+")
@@ -53,7 +53,7 @@ def sep_type(sep):
 
 def junctions(currier):
     """Yield (page, type, prev, next) for clean word pairs."""
-    _, pages, loci = read_edition(EDITIONS["ZL"])
+    _, pages, loci = vms_corpus.read_ivtff(EDITION)
     locked = vms_corpus.lockbox_pages()
     by_page = defaultdict(list)
     for key, (page, kind, payload) in loci.items():

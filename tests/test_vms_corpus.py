@@ -8,10 +8,23 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import make_lockbox
-from vms_corpus import LOCKBOX, PAGES, ROOT, lines, tokenize
+from vms_corpus import EDITIONS, LOCKBOX, PAGES, ROOT, lines, read_ivtff, tokenize
 
 
 class CorpusTests(unittest.TestCase):
+    def test_rfd_changes_only_d_forms_in_rf_payloads(self):
+        pages = {"f1r": {"I": "H"}}
+        loci = {"first": ("f1r", "P", "{@152;}o.@152;"), "next": ("f1r", "L", "@209;@152;")}
+        with patch("vms_corpus.read_edition", return_value=("Eva-", pages, loci)) as read:
+            alphabet, meta, decoded = read_ivtff("RFd")
+            read.assert_called_once_with(EDITIONS["RF"])
+            self.assertEqual((alphabet, meta), ("Eva-", pages))
+            self.assertEqual(list(decoded.items()), [("first", ("f1r", "P", "{d}o.d")),
+                                                    ("next", ("f1r", "L", "@209;d"))])
+            for edition in ("ZL", "IT", "RF"):
+                self.assertEqual(read_ivtff(edition)[2]["first"][2], "{@152;}o.@152;")
+                read.assert_called_with(EDITIONS[edition])
+
     def test_tokenize_comments_paragraph_flags_and_drawing_break(self):
         for start in ("", "<%>"):
             for end in ("", "<$>"):
