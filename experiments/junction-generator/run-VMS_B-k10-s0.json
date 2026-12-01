@@ -1,0 +1,56 @@
+{
+  "mode": "run",
+  "text": "VMS_B",
+  "seed": 0,
+  "pairs_drawn": 2000,
+  "page_policy": "IVTFF pages",
+  "k": 10,
+  "rules": [
+    [
+      "y",
+      "q"
+    ],
+    [
+      "r",
+      "a"
+    ],
+    [
+      "n",
+      "c"
+    ],
+    [
+      "n",
+      "o"
+    ],
+    [
+      "s",
+      "a"
+    ],
+    [
+      "l",
+      "k"
+    ],
+    [
+      "o",
+      "l"
+    ],
+    [
+      "y",
+      "l"
+    ],
+    [
+      "r",
+      "o"
+    ],
+    [
+      "l",
+      "s"
+    ]
+  ],
+  "edge_pairs": 16524,
+  "line_break_pairs": 1932,
+  "coupling_bits": 0.2168209938379285,
+  "coupling_normalized": 0.09459002634896652,
+  "top1_share": 0.5483390058640321,
+  "line_break_coupling_bits": -0.00047656692572727033
+}

@@ -1,0 +1,28 @@
+{
+  "mode": "run",
+  "text": "VMS_B",
+  "seed": 15,
+  "pairs_drawn": 2000,
+  "page_policy": "IVTFF pages",
+  "k": 3,
+  "rules": [
+    [
+      "y",
+      "q"
+    ],
+    [
+      "r",
+      "a"
+    ],
+    [
+      "n",
+      "c"
+    ]
+  ],
+  "edge_pairs": 16524,
+  "line_break_pairs": 1932,
+  "coupling_bits": 0.12932584650485268,
+  "coupling_normalized": 0.055906205576904844,
+  "top1_share": 0.8272000204721689,
+  "line_break_coupling_bits": 0.007967828256077517
+}

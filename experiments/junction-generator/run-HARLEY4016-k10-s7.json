@@ -1,0 +1,56 @@
+{
+  "mode": "run",
+  "text": "HARLEY4016",
+  "seed": 7,
+  "pairs_drawn": 2000,
+  "page_policy": "unpaginated, single block",
+  "k": 10,
+  "rules": [
+    [
+      "e",
+      "h"
+    ],
+    [
+      "d",
+      "c"
+    ],
+    [
+      "d",
+      "s"
+    ],
+    [
+      "d",
+      "l"
+    ],
+    [
+      "m",
+      "i"
+    ],
+    [
+      "s",
+      "a"
+    ],
+    [
+      "h",
+      "a"
+    ],
+    [
+      "a",
+      "l"
+    ],
+    [
+      "n",
+      "t"
+    ],
+    [
+      "n",
+      "a"
+    ]
+  ],
+  "edge_pairs": 16072,
+  "line_break_pairs": 1328,
+  "coupling_bits": 0.1701533647010308,
+  "coupling_normalized": 0.050371119323432856,
+  "top1_share": 0.23765390140162337,
+  "line_break_coupling_bits": 0.0016217278614966413
+}

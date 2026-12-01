@@ -1,0 +1,20 @@
+{
+  "mode": "run",
+  "text": "HARLEY4016",
+  "seed": 10,
+  "pairs_drawn": 2000,
+  "page_policy": "unpaginated, single block",
+  "k": 1,
+  "rules": [
+    [
+      "e",
+      "h"
+    ]
+  ],
+  "edge_pairs": 16072,
+  "line_break_pairs": 1328,
+  "coupling_bits": 0.024426201624238746,
+  "coupling_normalized": 0.007213660666717708,
+  "top1_share": 0.9610455549489718,
+  "line_break_coupling_bits": -0.00024330552109116943
+}
