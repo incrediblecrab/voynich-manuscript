@@ -47,3 +47,16 @@ Run on GitHub Actions, December 1, 2026, 9:22 a.m. ([run 46666506410](https://gi
 ## Seed extension (registered December 1, 2026, 10:25 a.m., before it ran)
 
 The registered grid used one random seed per cell, and some pass/fail calls turned on margins of 0.002–0.003 bits. Note also that IT has no uncertain-space marks, so its break and join cells are the same text drawn with different seeds; the grid therefore holds 21 distinct texts, not 24. The seed extension reruns every registered cell and every CATMuS reference with ten seeds (seed 0 is the original) on GitHub Actions ([.github/workflows/coupling-grid-seeds.yml](.github/workflows/coupling-grid-seeds.yml)). For each cell it reports the range of Currier B's raw and normalized coupling, the number of seeds in which B exceeds that seed's reference maxima, and the range of Currier A's share. **Decision:** a claim is seed-stable in a cell if it holds in at least 9 of 10 seeds. This adds intervals to the registered result; it does not replace it.
+
+### Seed extension result
+
+Run on GitHub Actions, December 1, 2026, 10:24 a.m. ([run 46678627170](https://github.com/incrediblecrab/voynich-manuscript/actions/runs/46678627170)): all 54 compute jobs succeeded and produced 270 cell files. The summary job failed on a command-line bug in the new `seeds` subcommand (fixed in the same commit as this text); the summary was then run locally on the downloaded artifacts. Seed 0 of each cell equals the registered grid's value. [Per-cell ranges](experiments/coupling-grid/coupling-grid-seeds.csv).
+
+- **Currier B above every eligible CATMuS manuscript, normalized:** 10 of 10 seeds in all 24 cells. Seed-stable everywhere. Currier B ranges from 0.083 (GC, joined, 1,000 pairs) to 0.112 (ZL, breaks).
+- **Currier A within scribal range:** seed-stable everywhere. The lowest share of manuscripts at or above Currier A in any seed and cell is 12%.
+- **Currier B above the 14th–15th-century maximum in raw bits:**
+  - **Seed-stable pass (≥ 9/10):** ZL with breaks at 2,000 and 4,000 pairs; GC at 2,000 and 4,000 under both spacing rules; IT at 4,000.
+  - **Stable fail (0/10):** every cell at 1,000 pairs; every RF cell; ZL with joined spaces.
+  - **Seed-dependent:** IT at 2,000 (4/10 and 6/10).
+
+The seed extension confirms the registered reading. The normalized comparison is the robust finding; the raw one depends on edition, spacing rule and sample size.

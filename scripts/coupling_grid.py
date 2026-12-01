@@ -279,7 +279,7 @@ def main():
     for command in (v, c, s):
         command.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    if args.command != "summarize" and args.pairs < 1:
+    if args.command in ("vms", "catmus") and args.pairs < 1:
         parser.error("--pairs must be positive")
     args.run(args)
 
