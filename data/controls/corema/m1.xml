@@ -1,0 +1,771 @@
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Electronic transcription of München, Bayerische Staatsbibliothek, Cgm 349</title>
+        <respStmt xml:id="agent-claude-opus-5-5-2026-10-05">
+          <resp>decided and executed by a language model</resp>
+          <name ref="#lauf-claude-opus-5-5-2026-10-05">Claude Opus 5.5</name>
+        </respStmt>
+        <respStmt xml:id="agent-claude-opus-5-5-2026-10-07">
+          <resp>executed by a language model</resp>
+          <name ref="#lauf-claude-opus-5-5-2026-10-07">Claude Opus 5.5</name>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Hyperdiplomatische Basistranskription der Handschrift München, Bayerische Staatsbibliothek, Cgm 349</edition>
+        <editor>
+          <forename>Astrid</forename>
+          <surname>Böhm</surname>
+        </editor>
+        <principal>
+          <forename>Helmut W.</forename>
+          <surname>Klug</surname>
+        </principal>
+        <funder ref="https://www.fwf.ac.at/">FWF I 3614</funder>
+      </editionStmt>
+      <publicationStmt>
+        <publisher>
+          <ref target="https://informationsmodellierung.uni-graz.at"></ref>
+          <orgName ref="http://d-nb.info/gnd/1137284463">ZIM-ACDH, Universität Graz</orgName>
+        </publisher>
+        <authority>
+          <ref target="https://informationsmodellierung.uni-graz.at"></ref>
+          <orgName ref="http://d-nb.info/gnd/1137284463">Zentrum für Informationsmodellierung -
+						Austrian Centre for Digital Humanities, Karl-Franzens-Universität Graz</orgName>
+        </authority>
+        <distributor>
+          <ref target="https://gams.uni-graz.at"></ref>
+          <orgName>GAMS - Geisteswissenschaftliches Asset Management System</orgName>
+        </distributor>
+        <availability>
+          <licence n="text" target="https://creativecommons.org/licenses/by/4.0">Creative Commons BY 4.0</licence>
+          <licence n="facsimile" target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons BY-NC-SA 4.0 </licence>
+        </availability>
+        <date when="2021-01-01"></date>
+        <pubPlace>Graz</pubPlace>
+        <idno type="PID">o:corema.m1</idno>
+        <ref target="info:fedora/context:corema" type="context"></ref>
+        <ref target="info:fedora/context:corema.glyph" type="context"></ref>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>Deutschland</country>
+            <settlement>München</settlement>
+            <institution ref="https://www.bsb-muenchen.de">Bayerische Staatsbibliothek</institution>
+            <idno ref="https://daten.digitale-sammlungen.de/~db/0013/bsb00134176/images/">Cgm 349</idno>
+            <altIdentifier type="abbr">
+              <idno>M1</idno>
+            </altIdentifier>
+          </msIdentifier>
+          <msContents>
+            <textLang ana="manuscript">
+              <lang ana="main" n="Q682136">Central Bavarian</lang>
+            </textLang>
+          </msContents>
+          <physDesc>
+            <objectDesc form="composite-Manuscript">
+              <supportDesc>
+                <extent>
+                  <measure type="leavesCount" unit="leaf">118</measure>
+                  <dimensions type="block" unit="mm">
+                    <height>217</height>
+                    <width>145</width>
+                  </dimensions>
+                </extent>
+                <foliation>
+                  <ab type="completeness">Neuere Blattzählung</ab>
+                </foliation>
+                <collation>
+                  <formula style="chroust">(VI-1)^10 + 9 VI^118</formula>
+                  <ab>Ein Blatt fehlt zwischen 10-11 (Textverlust).<lb></lb>Blatt 116r und 117v sind unbeschrieben.<lb></lb> 
+										Iv Signatur der Hofbibliothek <q>Manuscr. Teutsch St. 5 No 1</q>.<lb></lb>
+										Signatur um 1800: <q>No 217</q> und Hinweis auf Docens repertorium<lb></lb>
+										II: <q>Cod. germ. chart. cat. p. 461</q>.</ab>
+                </collation>
+                <condition>     
+             <material xml:lang="de">Papier</material>
+                  <material xml:lang="en">paper</material>
+                  <watermark xml:id="Waage">Waage ähnlich Br. 2410 (Italien 1486).
+									</watermark>
+                </condition>
+              </supportDesc>
+              <layoutDesc>
+                <layout columns="1">
+                  <p ana="measure">130 x 93 mm</p>
+                  <p ana="textblock">einspaltig</p>
+                  <p ana="lines">22-25</p>
+                  <p ana="text">Die Handschrift enthält kolorierte Federzeichnungen (zum Teil in Medaillons) mit unterschiedlichen 
+										kalendarischen (3r-13r: 11 halbseitige Kalenderbilder),  
+										astronomischen (17r-30r: 12 Tierkreiszeichen; 33r-47r: 7 ganzseitige Planetenbilder; 52r: Sternseher; 58r-58v: die 4 Temperamente) und 
+										medizinischen (67r Aderlaßdarstellung, 78v: Tierkreiszeichenmann; 78r: Badeszene; 86r: Aderlaßmann [unkoloriert], 95r: Arzt und Patient; 99v: Aristoteles und Alexander) Motiven.<lb></lb> 
+										In Rot gehalten sind die Überschriften sowie zweizeilige Lombarden und Strichelung, allerdings nicht bei den Rezepten im Nachtragsteil. 
+										</p>
+                </layout>
+              </layoutDesc>
+            </objectDesc>
+            <handDesc hands="4">
+              <handNote>Die Handschrift ist bis fol. 113v durchgehend von einer Hand mit einer <term>Bastarda</term> beschrieben. 
+							Auf den Bll. 114r—118v folgen Nachträge dreier weiterer Hände. </handNote>
+              <handNote ana="1">Hand 1: Bl. 1-113v</handNote>
+              <handNote ana="2">Hand 2: Bl. 114r-115r</handNote>
+              <handNote ana="3">Hand 3: Bl. 115v, 116v-117r</handNote>
+              <handNote ana="4">Hand 4: Bl. 118r-v</handNote>
+            </handDesc>
+            <scriptDesc facs="fol. 118r-v" resp="Astrid Böhm">
+              <scriptNote>
+                <desc>allgemeine Beobachtung</desc>
+                <p>Rezepte abgesetzt, Überschriften mittig platziert</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Duktus</desc>
+                <p>geübte Hand</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;a&gt;</desc>
+                <p>einstöckiges &lt;a&gt;</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;l&gt;</desc>
+                <p>&lt;l&gt; mit Schleife</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;g&gt;</desc>
+                <p>Punze meist geschlossen, Unterbogen bildet häufig Dach der oberen Punze</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;e&gt;</desc>
+                <p>offene Punze bzw. aus zwei Strichen zusammengesetzt</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;m&gt;, &lt;n&gt;</desc>
+                <p>&lt;m&gt;, &lt;n&gt; in finaler Stellung finaler Schaft teils mit Unterlänge</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Langschäfte &lt;b&gt;, &lt;d&gt;, &lt;h&gt;, &lt;k&gt;, &lt;l&gt;</desc>
+                <p>mit Schleife</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>&lt;f&gt;, Schaft-s Unterlänge</desc>
+                <p>‚normale‘ Unterlänge</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verschiedene r-Formen</desc>
+                <p>gerades und rundes &lt;r&gt;</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verschiedene z-Formen</desc>
+                <p>geschänztes &lt;z&gt;</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Bögen/Unterlänge von &lt;h&gt;, &lt;y&gt; und geschwänztem &lt;z&gt;</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verwendung von Schaft-s und rundem &lt;s&gt;</desc>
+                <p>Schaft-s: initial + medial; rundes &lt;s&gt;: final</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verwendung von geradem und rundem &lt;d&gt;</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>i-Markierung</desc>
+                <p>meist i-Punkte</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Besonderheiten anderer Grapheme</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Zahlzeichen</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Majuskeln (Verwendung)</desc>
+                <p>Satzanfänge, wenige Nomen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verzierungen</desc>
+                <p>einfache Initiale bzw. vergrößerte Majuskel</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Rubrizierung</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Diakritika</desc>
+                <p>punktförmig über &lt;y&gt;, halbrund bis fast geschlossener Kringel über Vokalen und vokalisch gebrauchtem &lt;w&gt;</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Abbreviaturen</desc>
+                <p>Kürzungsstrich, Kürzungshaken</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Interpunktion</desc>
+                <p>Virgel</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Terminatoren</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Worttrennung</desc>
+                <p>Doppelstrich</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Korrekturen</desc>
+                <p>Streichung</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Offensichtliche Schreiberwechsel</desc>
+              </scriptNote>
+            </scriptDesc>
+            <bindingDesc>
+              <binding corresp="#Einband">
+                <condition>Der Einband der Handschrift wurde restauriert.</condition>
+                <decoNote type="bindingMaterial">Holzdeckel</decoNote>
+                <decoNote type="decoration">mit Streicheisenmuster</decoNote>
+              </binding>
+            </bindingDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate>
+                <date notAfter="1500" notBefore="1450" xml:lang="de">2. Hälfte 15. Jh.</date>
+                <date xml:lang="en">2nd half of 15th c.</date>
+              </origDate>
+              <origPlace>
+                <placeName xml:lang="de">Bayern</placeName>
+                <placeName xml:lang="en">Bavaria</placeName>
+              </origPlace>
+            </origin>
+            <provenance>Als Vorbesitzer wird Maximilian Keutzel (1502-1574) genannt; Hofbibliothek.</provenance>
+          </history>
+          <msPart n="Ir-2r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#div" xml:id="m1.Ir-2r.1">
+                <locus ana="folio">Ir-2r</locus>
+                <title>Nachträge des 16. Jhs.</title>
+                <note>Ir: Gartenbaurezept; Iv: Titel zu Alexanders Monatsregeln; 1r-2r Familienchronik des Maximilian Keutzel</note>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="2v-13v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#time" xml:id="m1.2v-13v.2">
+                <locus ana="folio">2v-13v</locus>
+                <title>Johannes von Gmunden: Kalender für 1458-1514, Salzburg</title>
+                <note>Rückseite jedes Blattes</note>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="3r-13r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>          
+    </textLang>
+              <msItem corresp="#med_hum" xml:id="m1.3r-13r.3">
+                <locus ana="folio">3r-13r</locus>
+                <title> Monatsverse und Monatsregiment</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="13v-15r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#time" xml:id="m1.13v-15r.4">
+                <locus ana="folio">13v-15r</locus>
+                <title>Tafeln zum Kalender des Johannes von Gmunden</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="15v-16r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#time" xml:id="m1.15v-16r.5">
+                <locus ana="folio">15v-16r</locus>
+                <title>Tabellen zur Berechnung von Goldener Zahl, Sonntagsbuchstaben für 1458-1511</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="16v-17r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#med_hum #eso" xml:id="m1.16v-17r.6">
+                <locus ana="folio">16v-17r</locus>
+                <title>Aufzählung von 17 verworfenen Tagen</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="17r-30v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="m1.17r-30v.7">
+                <locus ana="folio">17r-30v</locus>
+                <title>12 Tierkreiszeichen</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="30v-48v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="m1.30v-48v.8">
+                <locus ana="folio">30v-48v</locus>
+                <title>Von den 7 Planeten</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="48v-50r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="m1.48v-50r.9">
+                <locus ana="folio">48v-50r</locus>
+                <title>Vom Lauf der Planeten</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="50r-51v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="m1.50r-51v.10">
+                <locus ana="folio">50r-51v</locus>
+                <title>Wetterregeln nach den Planeten</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="51v-55r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="m1.51v-55r.11">
+                <locus ana="folio">51v-55r</locus>
+                <title>Von den 11 Himmelssphären</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="55r-59r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="m1.55r-59r.12">
+                <locus ana="folio">55r-59r</locus>
+                <title>Die 4 Temperamente</title>
+              </msItem>   
+         </msContents>
+          </msPart>
+          <msPart n="59v-99r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#med_hum" xml:id="m1.59v-99r.13">
+                <locus ana="folio">59v-99r</locus>
+                <title>Medizinischer Traktat</title>
+                <note>Kompilation aus &apos;Regel der Gesundheit‘ nach Arnald von Villanova, dem Arzneibuch des Ortolf von Baierland u.a. Texten</note>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="100r-105v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#med_hum" xml:id="m1.100r-105v.14">
+                <locus ana="folio">100r-105v</locus>
+                <title>Alexanderbrief des Aristoteles</title>
+                <note>Prosa</note>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="106r-113v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#med_hum" xml:id="m1.106r-113v.15">
+                <locus ana="folio">106r-113v</locus>
+                <title>Alexanderbrief des Aristoteles</title>
+                <note>Verse</note>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="114r-115r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#med_pharm" xml:id="m1.114r-115r.16">
+                <locus ana="folio">114r-115r</locus>
+                <title>Kaspar Griessenpeckh: Rezepte zu gebrannten Wässern</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="115v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#med_pharm" xml:id="m1.115v.17">
+                <locus ana="folio">115v</locus>
+                <title>Rezepte zu Veilchen- und Rosenzucker, Veilchen- und Rosenöl etc.</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="116r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#leer" xml:id="m1.116r.18">
+                <locus ana="folio">116r</locus>
+                <title>leer</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="116v-117r">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+                <lang ana="other" n="Q1163234">Medieval Latin</lang>
+              </textLang>
+              <msItem corresp="#med_pharm" xml:id="m1.116v-117r.19">
+                <locus ana="folio">116v-117r</locus>
+                <title>Pflanzenglossar Lat.-Dt.</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="117v">
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang>
+              </textLang>
+              <msItem corresp="#leer" xml:id="m1.117v.20">
+                <locus ana="folio">117v</locus>
+                <title>leer</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart ana="cooking_recipes" n="118r-118v">
+            <head>Kochrezepttexte</head>
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="ug" n="Q682136">Central Bavarian</lang> 
+             </textLang>
+              <msItem corresp="#cooking" xml:id="m1.118r-118v.21">
+                <locus ana="folio">118r-118v</locus>
+                <title>Kochrezepttexte</title>
+              </msItem>
+            </msContents>
+          </msPart>
+        </msDesc>
+        <listBibl type="catalogues">
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/AGEZTF8Z" type="book" xml:id="Schneider1970">
+            <monogr>
+              <title level="m">Catalogus Codicum Manu Scriptorum Bibliothecae Monacensis: Tomus 5:
+								Die deutschen Handschriften der Bayerischen Staatsbibliothek München: Pars 2: Cgm
+								201-350 / neu beschrieben von Karin Schneider</title>
+              <author>
+                <forename>Karin</forename>
+                <surname>Schneider</surname>
+              </author>
+              <imprint>
+                <pubPlace>Wiesbaden</pubPlace>
+                <publisher>Harrassowitz</publisher>
+                <date>1970</date>
+                <note type="url">http://bilder.manuscripta-mediaevalia.de/hs//kataloge/HSK0043.htm</note>
+              </imprint>
+            </monogr>
+            <citedRange unit="page">379-385</citedRange>
+            <note type="display">Schneider, K. (1970) <hi rend="italic">Catalogus Codicum Manu Scriptorum Bibliothecae Monacensis: Tomus 5: Die deutschen Handschriften der Bayerischen Staatsbibliothek München: Pars 2: Cgm 201-350</hi> / Neu beschrieben von Karin Schneider. Wiesbaden: Harrassowitz. Available at: <ref target="http://bilder.manuscripta-mediaevalia.de/hs//kataloge/HSK0043.htm">http://bilder.manuscripta-mediaevalia.de/hs//kataloge/HSK0043.htm</ref>.
+						</note>
+          </biblStruct>
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/H7YW7BLJ" type="webpage" xml:id="Glaßner2020">
+            <analytic>
+              <title level="a">Handschriftencensus | München, Staatsbibl., Cgm 349</title>
+              <author>
+                <forename>Christine</forename>
+                <surname>Glaßner</surname>
+              </author>
+            </analytic>
+            <monogr>
+              <title level="m">Handschriftencensus</title>
+              <imprint>
+                <date>2020</date>
+                <note type="accessed">2020-10-16T07:12:20Z</note>
+                <note type="url">https://handschriftencensus.de/6038</note>
+              </imprint>
+            </monogr>
+            <note type="display">Glaßner, C. (2020) <hi rend="italic">Handschriftencensus | München, Staatsbibl., Cgm 349, Handschriftencensus</hi>. Available at: <ref target="https://handschriftencensus.de/6038">https://handschriftencensus.de/6038</ref> (Accessed: 16 October 2020).
+						</note>
+          </biblStruct>
+        </listBibl>
+        <listBibl type="transcriptions">
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/ERVDJAZR" type="book" xml:id="Ehlert1999">
+            <monogr>
+              <title level="m">Münchner Kochbuchhandschriften aus dem 15. Jahrhundert. Cgm 349, 384,
+								467, 725, 811 und clm 15632. In Zusammenarbeit mit Gunhild Brembs, Marianne Honold,
+								Daniela Körner, Jörn Christoph Krüger, Robert Scheuble, Mirjam Schulz, Christian
+								Suda und Monika Ullrich</title>
+              <idno type="ISBN">3-403-03364-3</idno>
+              <idno type="callNumber">SBB-PK Berlin &lt;1+1A&gt; !2:HsLS! Hs LS HM 862 1 A 412720 !2!
+								1 A 413554</idno>
+              <author>
+                <forename>Trude</forename>
+                <surname>Ehlert</surname>
+              </author>
+              <imprint>
+                <pubPlace>Frankfurt a. M.</pubPlace>
+                <publisher>Tupperware</publisher>
+                <date>1999</date>
+              </imprint>
+            </monogr>
+            <note type="display">Ehlert, T. (1999) <hi rend="italic">Münchner Kochbuchhandschriften aus dem 15. Jahrhundert. Cgm 349, 384, 467, 725, 811 und clm 15632. In Zusammenarbeit mit Gunhild Brembs, Marianne Honold, Daniela Körner, Jörn Christoph Krüger, Robert Scheuble, Mirjam Schulz, Christian Suda und Monika Ullrich</hi>. Frankfurt a. M.: Tupperware.
+						</note>
+          </biblStruct>
+        </listBibl>
+        <listBibl type="digital facsimiles">
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/SSQTQ8SD" type="webpage" xml:id="zoteroItem_SSQTQ8SD">
+            <analytic>
+              <title level="a">BSB Cgm 349</title>
+            </analytic>
+            <monogr>
+              <title level="m">Digitale Bibliothek - Münchener Digitalisierungszentrum</title>
+              <imprint>
+                <date></date>
+                <note type="accessed">2020-10-16T07:34:27Z</note>
+                <note type="url">https://daten.digitale-sammlungen.de/~db/0013/bsb00134176/images/</note>
+              </imprint>
+            </monogr>
+            <note type="display">
+              <hi rend="italic">BSB Cgm 349</hi> (no date) <hi rend="italic">Digitale Bibliothek - Münchener Digitalisierungszentrum</hi>. Available at: <ref target="https://daten.digitale-sammlungen.de/~db/0013/bsb00134176/images/">https://daten.digitale-sammlungen.de/~db/0013/bsb00134176/images/</ref> (Accessed: 16 October 2020).
+						</note>
+          </biblStruct>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="claude-opus-5-5" version="5.5" when="2026-10-05" xml:id="lauf-claude-opus-5-5-2026-10-05">
+          <label>Claude Opus 5.5</label>
+          <desc type="role">Entscheidung, Umsetzung</desc>
+          <desc type="task">Issue #33</desc>
+          <ref target="https://github.com/DigitalHumanitiesCraft/corema/issues/33"></ref>
+        </application>
+        <application ident="claude-opus-5-5" version="5.5" when="2026-10-07" xml:id="lauf-claude-opus-5-5-2026-10-07">
+          <label>Claude Opus 5.5</label>
+          <desc type="role">Umsetzung</desc>
+          <desc type="task">Issue #274</desc>
+          <ref target="https://github.com/DigitalHumanitiesCraft/corema/issues/274"></ref>
+        </application>
+      </appInfo>
+      <charDecl>
+        <char xml:id="i">
+          <charName>LATIN SMALL LETTER I</charName>
+          <mapping></mapping>
+        </char>
+        <glyph ana="allograph" corresp="#i" resp="https://bora.uib.no/handle/1956/10699" source="p.48" xml:id="inodot">
+          <glyphName>LATIN SMALL LETTER DOTLESS I</glyphName>
+          <mapping type="normalized">i</mapping>
+          <mapping type="transcription">i2</mapping>
+          <mapping subtype="LatExtA" type="unicode_codepoint">0131</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">ı</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">ı</mapping>
+        </glyph>
+        <char xml:id="r">
+          <charName>LATIN SMALL LETTER R</charName>
+          <mapping></mapping>
+        </char>
+        <glyph ana="allograph" corresp="#r" resp="https://bora.uib.no/handle/1956/10699" source="p.84" xml:id="rrot">
+          <glyphName>LATIN SMALL LETTER R ROTUNDA</glyphName>
+          <mapping type="normalized">r</mapping>
+          <mapping type="transcription">r2</mapping>
+          <mapping subtype="LatExtA" type="unicode_codepoint">A75B</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">ꝛ</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">ꝛ</mapping>
+        </glyph>
+        <char xml:id="s">
+          <charName>LATIN SMALL LETTER S</charName>
+          <mapping></mapping>
+        </char>
+        <glyph ana="allograph" corresp="#s" resp="https://bora.uib.no/handle/1956/10699" source="p.89" xml:id="slong">
+          <glyphName>LATIN SMALL LETTER LONG S</glyphName>
+          <mapping type="normalized">s</mapping>
+          <mapping type="transcription">§</mapping>
+          <mapping subtype="LatExtA" type="unicode_codepoint">017F</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">ſ</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">ſ</mapping>
+        </glyph>
+        <glyph ana="brevigraph" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.131" xml:id="etcamp">
+          <glyphName>AMPERSAND</glyphName>
+          <mapping type="normalized">etc.</mapping>
+          <mapping type="transcription">@</mapping>
+          <mapping subtype="BasLat" type="unicode_codepoint">0026</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">&amp;c</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">&amp;c</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.129" xml:id="bar_e">
+          <glyphName>COMBINING OVERLINE</glyphName>
+          <mapping type="normalized">e</mapping>
+          <mapping type="transcription">\-1</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0305</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̅</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̅</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.129" xml:id="bar_n">
+          <glyphName>COMBINING OVERLINE</glyphName>
+          <mapping type="normalized">n</mapping>
+          <mapping type="transcription">\-2</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0305</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̅</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̅</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.130" xml:id="combcomma_er">
+          <glyphName>COMBINING COMMA ABOVE RIGHT</glyphName>
+          <mapping type="normalized">er</mapping>
+          <mapping type="transcription">&apos;2</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0315</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̕</mapping>
+          <mapping type="unicode_symbol">̕</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.130" xml:id="combcomma_e">
+          <glyphName>COMBINING COMMA ABOVE RIGHT</glyphName>
+          <mapping type="normalized">e</mapping>
+          <mapping type="transcription">&apos;7</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0315</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̕</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̕</mapping>
+        </glyph>
+        <glyph resp="https://bora.uib.no/handle/1956/10699" source="p.128" xml:id="combuml">
+          <glyphName>COMBINING DIAERESIS</glyphName>
+          <mapping type="normalized"></mapping>
+          <mapping type="transcription">:</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0308</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̈</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̈</mapping>
+        </glyph>
+        <glyph ana="pct" resp="https://bora.uib.no/handle/1956/10699" source="p.142" xml:id="dbloblhyph">
+          <glyphName>DOUBLE OBLIQUE HYPHEN</glyphName>
+          <mapping type="normalized">=</mapping>
+          <mapping type="transcription">=</mapping>
+          <mapping subtype="SupplPunct" type="unicode_codepoint">2E17</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">⸗</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">⸗</mapping>
+        </glyph>
+        <glyph ana="pct" resp="https://bora.uib.no/handle/1956/10699" source="p.140" xml:id="fracsol">
+          <glyphName>FRACTION SLASH</glyphName>
+          <mapping type="normalized"></mapping>
+          <mapping type="transcription">/</mapping>
+          <mapping subtype="GenPunct" type="unicode_codepoint">2044</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">⁄</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">⁄</mapping>
+        </glyph>
+      </charDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <listChange>
+        <change when="2026-10-07" who="#agent-claude-opus-5-5-2026-10-07" xml:id="chg-2026-10-07-combuml-111png">
+          <ab>The glyph combuml carried a figure with a graphic (111.png) that has no xml:id. The image does not exist on GAMS (404), and the IIIF service of the facsimile viewer took this graphic as the first entry of the image list of the manuscript, so the viewer started on a broken image. Figure removed; the glyph is unchanged otherwise. The full reason is recorded once under the identifier &quot;2026-10-07-combuml-111png&quot; in data/KORREKTUR-SACHVERHALTE.json; repository issue #274.</ab>
+        </change>
+        <change when="2026-10-05" who="#agent-claude-opus-5-5-2026-10-05" xml:id="chg-2026-10-05-glyph-fallback-33">
+          <ab>Every &lt;g&gt; element of this file now has content, and every @ref resolves within the file. Empty &lt;g&gt; inside &lt;am&gt; (abbreviation markers, whose expansion stands in the neighbouring &lt;ex&gt;) received the character given in mapping[@type=&quot;unicode_codepoint&quot;] of the character declaration, combining characters as combining characters; the few &lt;g&gt; inside &lt;am&gt; whose content repeated the expansion received that character as well. Empty &lt;g&gt; outside &lt;am&gt; received the normalized form where the same reference is filled that way elsewhere in the corpus (as slong, rrot and inodot have been since 2020), and otherwise the character from unicode_codepoint (for instance combuml, fracsol, verbar). Filled &lt;g&gt; outside &lt;am&gt; are unchanged. Malformed @ref values with an unambiguous target were corrected (typing errors, a leading apostrophe, a missing &quot;#&quot;, rend instead of ref). The encodingDesc now carries a charDecl with exactly the &lt;char&gt; and &lt;glyph&gt; entries this file uses, copied verbatim from data/model/character-declaration.xml; scripts/validate.py checks that they stay identical. Coding decided and executed by claude-opus-5-5 under ADR-52. The full reason is recorded once under the identifier &quot;2026-10-05-glyph-fallback-33&quot; in data/KORREKTUR-SACHVERHALTE.json; repository issue #33.</ab>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface start="#M1_118r">
+      <graphic url="München_Bayerische_Staatsbibliothek_Cgm_349_fol_118r.jpg" xml:id="IMG.118r"></graphic>
+    </surface>
+    <surface start="#M1_118v">
+      <graphic url="München_Bayerische_Staatsbibliothek_Cgm_349_fol_118v.jpg" xml:id="IMG.118v"></graphic>
+    </surface>
+    <surface start="#">
+      <graphic url="cutouts/m1.jpg" xml:id="CUTOUT"></graphic>
+    </surface>
+  </facsimile>
+  <text>
+    <body xml:space="preserve"><ab>
+			<pb n="118r" xml:id="M1_118r"></pb>
+			
+				<lb n="N001"></lb><hi style="heading"><hi>V</hi>ermerk ein gu<g ref="#combuml">̈</g>ede ku<g ref="#combuml">̈</g>n<g ref="#slong">s</g>t von <abbr>vng<g ref="#rrot">r</g>i<g ref="#slong">s</g>ch<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr>
+				<lb n="N002"></lb><abbr>od<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> <abbr>pehamy<g ref="#combuml">̈</g><g ref="#slong">s</g>ch<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> e<g ref="#slong">s</g><g ref="#slong">s</g>en zw<g ref="#combuml">̈</g>kochen dy gu<g ref="#combuml">̈</g>et <g ref="#slong">s</g>ein</hi><seg>
+				<lb n="N003"></lb><hi style="heading"><abbr>It<ex>e</ex><am><g ref="#bar_e">̅</g></am>m</abbr> e<g ref="#inodot">i</g>n karpfen Im fu<g ref="#combuml">̈</g>rhe<g ref="#slong">s</g>s 
+				<lb n="N004"></lb>vnd e<g ref="#inodot">i</g>n fa<g ref="#slong">s</g>an<note xml:lang="de">Fehler? Gemeint vermutlich &apos;fasten&apos;.</note><note xml:lang="en">Error? Should probably read &apos;fasten&apos;.</note> p<g ref="#rrot">r</g>u<g ref="#combuml">̈</g>e</hi>
+				<lb n="N005"></lb><abbr>It<ex>e</ex><am><g ref="#bar_e">̅</g></am>m</abbr> <g ref="#slong">s</g>o der <abbr>karpfen<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> lebend<g ref="#inodot">i</g>g <g ref="#inodot">i</g><g ref="#slong">s</g>t fach das fu<g ref="#combuml">̈</g>rhes vnd 
+				<lb n="N006"></lb>ny<g ref="#combuml">̈</g>m ein <abbr>leczelt<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> auch ny<g ref="#combuml">̈</g>m ein <g ref="#slong">s</g>emell vnd pa<g ref="#combuml">̈</g>a 
+				<lb n="N007"></lb>dy<g ref="#combuml">̈</g> auf e<g ref="#inodot">i</g>nem Ro<g ref="#slong">s</g>t <abbr>od<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> glu<g ref="#combuml">̈</g>edt das <g ref="#slong">s</g>y prau<g ref="#combuml">̈</g>n werdt 
+				<lb n="N008"></lb>vnd <g ref="#slong">s</g>ecz das durch <abbr>einand<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> auf das few<g ref="#combuml">̈</g>r In 
+				<lb n="N009"></lb>einem ke<g ref="#slong">s</g><g ref="#slong">s</g>el <abbr>od<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> pfanen In einem <abbr>gu<g ref="#combuml">̈</g>ed<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> wein 
+				<lb n="N010"></lb>vnd las wol <abbr><g ref="#slong">s</g>y<g ref="#combuml">̈</g>ed<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> vnd <g ref="#slong">s</g>lach es dan du<g ref="#combuml">̈</g>rch ein 
+				<lb n="N011"></lb><g ref="#slong">s</g>yb <g ref="#fracsol">⁄</g> vnd ny<g ref="#combuml">̈</g>m dar nach ein ge<g ref="#slong">s</g>charb dar zw<g ref="#combuml">̈</g>e von 
+				<lb n="N012"></lb>py<g ref="#combuml">̈</g>ern <abbr>od<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> o<g ref="#combuml">̈</g>pfll <g ref="#fracsol">⁄</g> vnd <g ref="#slong">s</g>ecz denn fy<g ref="#slong">s</g>ch mit <abbr>Inal<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> 
+				<lb n="N013"></lb>auf das few<g ref="#combuml">̈</g>r vnd wan er <abbr>aufbal<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> wil <g ref="#slong">s</g>o <w>ge<g ref="#dbloblhyph">=</g>
+				<lb n="N014"></lb>bu<g ref="#combuml">̈</g>rcz</w> in mit na<g ref="#combuml">̈</g>gell peffer <abbr>zy<g ref="#combuml">̈</g>mer<g ref="#rrot">r</g>ind<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr>  <g ref="#slong">s</g>af<g ref="#rrot">r</g>ian 
+				<lb n="N015"></lb>vnd ob es zw<g ref="#combuml">̈</g> <g ref="#slong">s</g>aw<g ref="#combuml">̈</g>r wu<g ref="#combuml">̈</g>rdt <g ref="#slong">s</g>o lincz mit einem 
+				<lb n="N016"></lb>hony<g ref="#combuml">̈</g>gk vnd wan dw<g ref="#combuml">̈</g> in an w<g ref="#inodot">i</g>ldt <abbr>r<g ref="#inodot">i</g>cht<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#slong">s</g>o 
+				<lb n="N017"></lb>ko<g ref="#slong">s</g>t in an dem <g ref="#slong">s</g>alcz <g ref="#inodot">i</g>n <abbr>d<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> <abbr><g ref="#slong">s</g>up<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> vnd <g ref="#slong">s</g>alcz es an 
+				<lb n="N018"></lb>dy <g ref="#slong">s</g>tat wie es dan gehordt das <g ref="#slong">s</g>y recht <g ref="#slong">s</g>ey<g ref="#combuml">̈</g></seg><seg>
+				<lb n="N019"></lb><hi style="heading"><abbr>It<ex>e</ex><am><g ref="#bar_e">̅</g></am>m</abbr> ein Inber p<g ref="#rrot">r</g>u<g ref="#combuml">̈</g>e <abbr>vnd<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> <abbr>p<g ref="#rrot">r</g>ad<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> kopau<g ref="#combuml">̈</g>n</hi>
+				<lb n="N020"></lb><abbr>It<ex>e</ex><am><g ref="#bar_e">̅</g></am>m</abbr> Ny<g ref="#combuml">̈</g>m ein <abbr>guet<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> wein vnd von einer <g ref="#slong">s</g>emell dy<g ref="#combuml">̈</g> 
+				<lb n="N021"></lb><abbr>p<g ref="#rrot">r</g>o<g ref="#slong">s</g><ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> vnd <g ref="#slong">s</g>ecz das auf ein few<g ref="#combuml">̈</g>r vnd la das 
+				<lb n="N022"></lb><abbr><g ref="#slong">s</g>yed<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> vnd wan es wol <abbr>aufge<g ref="#slong">s</g>od<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> hat <g ref="#slong">s</g>o 
+				<lb n="N023"></lb>t<g ref="#rrot">r</g>ey<g ref="#combuml">̈</g>b es du<g ref="#combuml">̈</g>rch ein <g ref="#slong">s</g><g ref="#inodot">i</g>b auf das dy<g ref="#combuml">̈</g>k<g ref="#inodot">i</g><g ref="#slong">s</g>t <g ref="#fracsol">⁄</g> vnd la<g ref="#combuml">̈</g> 
+				<lb n="N024"></lb>es dan dy helft <abbr>ein<g ref="#slong">s</g>yed<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> vnd dan gebu<g ref="#combuml">̈</g>rcz 
+				<lb n="N025"></lb>ab mit Inber vnd ein weny<g ref="#combuml">̈</g>ng peffer <g ref="#fracsol">⁄</g> auch 
+				<lb n="N026"></lb>ein weny<g ref="#combuml">̈</g>g ein <g ref="#slong">s</g>af<g ref="#rrot">r</g><g ref="#inodot">i</g>an vnd ein hon<g ref="#inodot">i</g>k das 
+				<lb n="N027"></lb>es gar woll lindt werd <g ref="#fracsol">⁄</g> auch das es wol r<g ref="#inodot">i</g>k 
+				<lb n="N028"></lb>werdt vnd geu<g ref="#combuml">̈</g>s <g ref="#slong">s</g>y dan auf ein <abbr><g ref="#slong">s</g>chu<g ref="#combuml">̈</g><g ref="#slong">s</g><g ref="#slong">s</g><ex>e</ex><am><g ref="#bar_e">̅</g></am>l</abbr> vnd
+				<lb n="N029"></lb><del>legl</del>  leg dy <abbr>p<g ref="#rrot">r</g>ad<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> kopaw<g ref="#combuml">̈</g>ner dar auf <abbr><ex>etc.</ex><am><g ref="#etcamp">&amp;</g></am></abbr></seg><seg>
+			
+			<pb n="118v" xml:id="M1_118v"></pb>
+			
+				<lb n="N001"></lb><hi style="heading"><hi>E</hi><g ref="#inodot">i</g>n <abbr>na<g ref="#combuml">̈</g>g<ex>e</ex><am><g ref="#bar_e">̅</g></am>ll</abbr> p<g ref="#rrot">r</g>u<g ref="#combuml">̈</g>e <abbr>zwmach<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> an <abbr>pach<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> 
+				<lb n="N002"></lb>hecht oder <abbr>karp<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> auch zw <abbr>and<ex>e</ex><am><g ref="#combcomma_e">̕</g></am>r</abbr> lay<g ref="#combuml">̈</g></hi> 
+				<lb n="N003"></lb><abbr>It<ex>e</ex><am><g ref="#bar_e">̅</g></am>m</abbr> Ny<g ref="#combuml">̈</g>m wal<g ref="#slong">s</g>che <abbr>weinper<ex>e</ex><am><g ref="#bar_e">̅</g></am>l</abbr> <abbr>leczelt<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> vnd von 
+				<lb n="N004"></lb>einer <g ref="#slong">s</g>emel ein abpacz <g ref="#slong">s</g>chny<g ref="#combuml">̈</g>dl <abbr>od<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> t<g ref="#rrot">r</g>ew<g ref="#combuml">̈</g> 
+				<lb n="N005"></lb>vnd tu<g ref="#combuml">̈</g>es in ein mo<g ref="#combuml">̈</g><g ref="#slong">s</g>er <g ref="#fracsol">⁄</g> vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>s das 
+				<lb n="N006"></lb>woll klain werdt <g ref="#fracsol">⁄</g> vnd <g ref="#slong">s</g>ecz auf das 
+				<lb n="N007"></lb>few<g ref="#combuml">̈</g>r ineinem wein das es wol auf<g ref="#slong">s</g><g ref="#inodot">i</g>edt 
+				<lb n="N008"></lb>vnd <g ref="#slong">s</g>lach es dan du<g ref="#combuml">̈</g>rch ein <g ref="#slong">s</g><g ref="#inodot">i</g>b auf<note xml:lang="de">Papierfehler oder Tilgung, Text nicht erkennbar.</note><note xml:lang="en">Faulty paper or deletion, text is illegible.</note>  
+				<lb n="N009"></lb>ly<g ref="#combuml">̈</g>nd<g ref="#inodot">i</g><g ref="#slong">s</g>t <g ref="#fracsol">⁄</g> vnd <g ref="#slong">s</g>ecz <abbr>wid<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> auf das few<g ref="#combuml">̈</g>r 
+				<lb n="N010"></lb>vnd gebu<g ref="#rrot">r</g>cz es mit na<g ref="#combuml">̈</g>gel zy<g ref="#combuml">̈</g>mer<g ref="#rrot">r</g><g ref="#inodot">i</g>nden 
+				<lb n="N011"></lb>vnd peffer vnd ein wenig <g ref="#slong">s</g>af<g ref="#rrot">r</g><g ref="#inodot">i</g>an 
+				<lb n="N012"></lb>auch ein wenig gancze <abbr>weinp<ex>e</ex><am><g ref="#bar_e">̅</g></am>rll</abbr> <g ref="#inodot">i</g>n dy<g ref="#combuml">̈</g> 
+				<lb n="N013"></lb><abbr><g ref="#slong">s</g>u<g ref="#combuml">̈</g>p<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <g ref="#fracsol">⁄</g> auch e<g ref="#inodot">i</g>n honik vnd ein wenig 
+				<lb n="N014"></lb>ein e<g ref="#slong">s</g><g ref="#slong">s</g><g ref="#inodot">i</g>ch <g ref="#fracsol">⁄</g> vnd wan du<g ref="#combuml">̈</g>s an wilt <abbr>Richt<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> 
+				<lb n="N015"></lb><g ref="#slong">s</g>o ko<g ref="#slong">s</g>t dy <abbr><g ref="#slong">s</g>up<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> wol das an <abbr>al<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> <abbr>ding<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> 
+				<lb n="N016"></lb>gerecht <g ref="#slong">s</g>ey<g ref="#combuml">̈</g> <g ref="#fracsol">⁄</g> vnd leg dy <abbr>pach<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> v<g ref="#inodot">i</g><g ref="#slong">s</g>ch dar 
+				<lb n="N017"></lb>ein vnd R<g ref="#inodot">i</g>cht <g ref="#slong">s</g>y an <abbr><ex>etc.</ex><am><g ref="#etcamp">&amp;</g></am></abbr></seg><seg>
+				<lb n="N018"></lb><hi style="heading">Ein peffer zw wilp<g ref="#rrot">r</g>adt</hi>
+				<lb n="N019"></lb><abbr>It<ex>e</ex><am><g ref="#bar_e">̅</g></am>m</abbr> Ny<g ref="#combuml">̈</g>m ein fu<g ref="#combuml">̈</g>rhe<g ref="#slong">s</g>s von einem lamplein 
+				<lb n="N020"></lb><abbr>od<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> hu<g ref="#combuml">̈</g>enern vnd <g ref="#slong">s</g>emle<g ref="#inodot">i</g>n <abbr>p<g ref="#rrot">r</g>o<g ref="#slong">s</g><g ref="#slong">s</g><ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> vnd 
+				<lb n="N021"></lb><g ref="#slong">s</g>ecz auf das few<g ref="#combuml">̈</g>r das es auf <g ref="#slong">s</g><g ref="#inodot">i</g>edt vnd ?<note xml:lang="de">Verschmutzung oder unleserliche Schrift.</note><note xml:lang="en">Stain or illegible writing.</note>
+				<lb n="N022"></lb><g ref="#slong">s</g>lach es dan du<g ref="#combuml">̈</g>rch ein <g ref="#slong">s</g><g ref="#inodot">i</g>b m<g ref="#inodot">i</g>t wein 
+				<lb n="N023"></lb>e<g ref="#slong">s</g>ich vnd wa<g ref="#slong">s</g><g ref="#slong">s</g>er vnd <g ref="#slong">s</g>ecz <abbr>wid<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr> auf vnd 
+				<lb n="N024"></lb>la es wol <abbr><g ref="#slong">s</g>yed<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> dan gebu<g ref="#combuml">̈</g>rcz mit 
+				<lb n="N025"></lb>nagll <abbr>pfeff<ex>e</ex><am><g ref="#combcomma_e">̕</g></am>r</abbr> vnd <g ref="#slong">s</g>af<g ref="#rrot">r</g><g ref="#inodot">i</g>an <g ref="#fracsol">⁄</g> vnd mit 
+				<lb n="N026"></lb>hon<g ref="#inodot">i</g>k mag<g ref="#slong">s</g>t dw es l<g ref="#inodot">i</g>nd <abbr>mach<ex>e</ex><am><g ref="#bar_e">̅</g></am>n</abbr> vnd 
+				<lb n="N027"></lb><g ref="#slong">s</g>alcz dan wie es dar zw<g ref="#combuml">̈</g>e gehordt <abbr><ex>etc.</ex><am><g ref="#etcamp">&amp;</g></am></abbr></seg>
+			
+		</ab></body>
+  </text>
+</TEI>

@@ -1,0 +1,1316 @@
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Electronic transcription of Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –, Handschriftenabteilung; Ms. germ. fol. 244 </title>
+        <respStmt xml:id="agent-claude-opus-5-5-2026-10-05">
+          <resp>decided and executed by a language model</resp>
+          <name ref="#lauf-claude-opus-5-5-2026-10-05">Claude Opus 5.5</name>
+        </respStmt>
+        <respStmt xml:id="agent-claude-opus-5-5-2026-10-07">
+          <resp>executed by a language model</resp>
+          <name ref="#lauf-claude-opus-5-5-2026-10-07">Claude Opus 5.5</name>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Hyperdiplomatische Basistranskription der Handschrift Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –, Handschriftenabteilung; Ms. germ. fol. 244 </edition>
+        <editor>
+          <forename>Astrid</forename>
+          <surname>Böhm</surname>
+        </editor>
+        <principal>
+          <forename>Helmut W.</forename>
+          <surname>Klug</surname>
+        </principal>
+        <funder ref="https://www.fwf.ac.at/">FWF I 3614</funder>
+      </editionStmt>
+      <publicationStmt>
+        <publisher>
+          <ref target="https://informationsmodellierung.uni-graz.at"></ref>
+          <orgName ref="http://d-nb.info/gnd/1137284463">ZIM-ACDH, Universität Graz</orgName>
+        </publisher>
+        <authority>
+          <ref target="https://informationsmodellierung.uni-graz.at"></ref>
+          <orgName ref="http://d-nb.info/gnd/1137284463">Zentrum für Informationsmodellierung -
+                  Austrian Centre for Digital Humanities, Karl-Franzens-Universität Graz</orgName>
+        </authority>
+        <distributor>
+          <ref target="https://gams.uni-graz.at"></ref>
+          <orgName>GAMS - Geisteswissenschaftliches Asset Management System</orgName>
+        </distributor>
+        <availability>
+          <licence n="text" target="https://creativecommons.org/licenses/by/4.0">Creative Commons BY 4.0</licence>
+          <licence n="facsimile" target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons BY-NC-SA 4.0 </licence>
+        </availability>
+        <date when="2020-01-01"></date>
+        <pubPlace>Graz</pubPlace>
+        <idno type="PID">o:corema.b1</idno>
+        <ref target="info:fedora/context:corema" type="context"></ref>
+        <ref target="info:fedora/context:corema.glyph" type="context"></ref>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>Deutschland</country>
+            <settlement>
+							Berlin</settlement>
+            <institution ref="https://staatsbibliothek-berlin.de/">Staatsbibliothek – Preußischer Kulturbesitz –</institution>
+            <repository>Handschriftenabteilung</repository>
+            <idno ref="https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN785884734&amp;PHYSID=PHYS_0001&amp;DMDID=">Ms. germ. fol. 244 </idno>
+            <altIdentifier type="abbr">
+              <idno>B1</idno>
+            </altIdentifier>
+          </msIdentifier>
+          <msContents>
+            <textLang ana="manuscript">
+              <lang ana="main" n="Q707007">Rhine Franconian</lang>
+            </textLang>
+          </msContents>
+          <physDesc>
+            <objectDesc form="composite-Manuscript">
+              <supportDesc>
+                <extent>
+                  <measure type="leavesCount" unit="leaf">307</measure>
+                  <dimensions type="block" unit="mm">
+                    <height>370</height>
+                    <width>260-270</width>
+                  </dimensions>
+                </extent>
+                <foliation>
+                  <ab type="completeness">7 ungezählte, leere Bll.;<lb></lb>
+										Bll. 8+9 fehlen in der Zählung; ab 23r eigene alte Zählung</ab>
+                </foliation>
+                <collation>
+                  <ab>Bll. 8+9 lose einliegend;<lb></lb>
+										zw. 91 und 92 fehlt ein Bl.;<lb></lb>
+										Bll. 131 und 142 vertauscht</ab>
+                </collation>
+                <condition>
+                  <desc>Benutzereinträge zum Jahr 1447 (12v, 16v).</desc>
+                  <material xml:lang="de">Papier</material>
+                  <material xml:lang="en">paper</material>
+                  <watermark xml:id="Ochse">Ochse, Piccard Vierfüßler, VI, 1031+1033 [1440-1444]</watermark>
+                </condition>
+              </supportDesc>
+              <layoutDesc>
+                <layout columns="1">
+                  <p ana="lines">18-26</p>
+                  <p ana="text">2-5-zeilige rote oder schwarz umrandete Blattgoldinitialen, oft mit Ranken, Gesichtern, 
+										Profilfratzen;<lb></lb>
+										158 kolorierte Federzeichnungen (Monats- und Sternbilder);<lb></lb>
+										zahlreiche Kreisdiagramme, Planetenzirkel und Tabellen</p>
+                </layout>
+              </layoutDesc>
+            </objectDesc>
+            <handDesc hands="1">
+              <handNote>Gesamte Handschrift in sorgfältiger <term>Textura</term> geschrieben.</handNote>
+            </handDesc>
+            <scriptDesc facs="fol. 285r-294v" resp="Astrid Böhm">
+              <scriptNote>
+                <desc>allgemeine Beobachtung</desc>
+                <p>typische Textura, gebrochene Schrift, wenig Ligaturen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Duktus</desc>
+                <p>Haarstriche am Schaftende oben und unten</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;a&gt;</desc>
+                <p>zweistöckiges &lt;a&gt;, geschlossen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;l&gt;</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;g&gt;</desc>
+                <p>geschlossener oder fast geschlossener Unterbogen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;e&gt;</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Leitbuchstabe &lt;m&gt;, &lt;n&gt;</desc>
+                <p>relativ gerade Unterschäfte, gebrochen; Bogenverbindung bei &lt;n&gt; teils unten und nicht oben </p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Langschäfte &lt;b&gt;, &lt;d&gt;, &lt;h&gt;, &lt;k&gt;, &lt;l&gt;</desc>
+                <p>relativ gerade Langschäfte, gebrochen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>&lt;f&gt;, Schaft-s Unterlänge</desc>
+                <p>keine Unterlänge</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verschiedene r-Formen</desc>
+                <p>gerades &lt;r&gt; (hakenförmig)</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verschiedene z-Formen</desc>
+                <p>geschwänztes &lt;z&gt;, Mittelband + Unterlänge</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Bögen/Unterlänge von &lt;h&gt;, &lt;y&gt; und geschwänztem &lt;z&gt;</desc>
+                <p>&lt;h&gt; leichte Unterlänge, gerade oder leicht nach links gebogen; &lt;y&gt; leichte Unterlänge, nach links ausgerichtet</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verwendung von Schaft-s und rundem &lt;s&gt;</desc>
+                <p>Schaft-s: initial + medial; rundes &lt;s&gt;: final</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verwendung von geradem und rundem &lt;d&gt;</desc>
+                <p>rundes &lt;d&gt;</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>i-Markierung</desc>
+                <p>i-Punkt unregelmäßig, punkt- und strichförmig</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Besonderheiten anderer Grapheme</desc>
+                <p>&lt;u&gt; häufig wie &lt;n&gt; geformt, d.h. Verbindung am oberen Schaftende und unten offen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Zahlzeichen</desc>   
+             <p>römische Ziffern/lat. Buchstaben</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Majuskeln (Verwendung)</desc>
+                <p>Initialen, Hervorhebung</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Verzierungen</desc>
+                <p>Haarstriche s.o. / Initialen</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Rubrizierung</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Diakritika</desc>
+                <p>Tremata punkt- und strichförmig über &lt;u&gt;, &lt;y&gt;, &lt;i&gt;, &lt;j&gt;</p>
+                <p>teilweise hauchdünn, schwer zu erkennen, ob Trema oder Einschlüsse im Papier</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Abbreviaturen</desc>
+                <p>Kürzungsstrich, Kürzungshaken </p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Interpunktion</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Terminatoren</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Worttrennung</desc>
+              </scriptNote>
+              <scriptNote>
+                <desc>Korrekturen</desc>
+                <p>Einfügungen interlinear, Streichung</p>
+              </scriptNote>
+              <scriptNote>
+                <desc>Offensichtliche Schreiberwechsel</desc>
+                <p>letzter Eintrag 294v Z. 14-16: Schreibduktus ändert sich, vorher nach rechts geneigt, jetzt nach links geneigt; Kopf von &lt;a&gt; Haarstrich</p>
+              </scriptNote>
+            </scriptDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate>
+                <date notAfter="1450" notBefore="1440" xml:lang="de">ca. 1445</date>
+                <date notAfter="1450" notBefore="1440" xml:lang="en">ca. 1445</date>
+              </origDate>
+              <origDate corresp="&apos;#012v">1447</origDate>
+              <origDate corresp="&apos;#016v">1447</origDate>
+              <origPlace>
+                <placeName xml:lang="de">Gegend von Mainz</placeName>
+                <placeName xml:lang="en">area of Mainz</placeName>: Aufgrund von Wasserzeichen, der rheinfränkischen Sprache und einem Kalender der Diözese Mainz dort verortet.</origPlace>
+            </origin>
+            <provenance>Vorbesitzer wohl ein Würzburger Mantiker und Astrologe.<lb></lb>
+							Die Hs. wurde 1801 auf linksrheinischem Gebiet für die Pariser Nationalbibliothek konfisziert und kam nach dem Wiener Kongress 1815 an die Königliche Bibliothek Berlin.</provenance>
+          </history>
+          <msPart n="1r-6r">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.1r-6r.1">
+                <locus ana="folio">1r-6r</locus>
+                <title>Planetenlehre</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="6v-10r">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <msItem corresp="#leer" xml:id="b1.6v-10r.2">
+                <locus ana="folio">6v-10r</locus>
+                <title>leer</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="10v">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#time" xml:id="b1.10v.3">
+                <locus ana="folio">10v</locus>
+                <title>Mondkalender</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="11r-22v">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#time" xml:id="b1.11r-22v.4">
+                <locus>11r-22v</locus>
+                <title>Kalender der Diözese Mainz (Volkskalender)</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="45r-89v">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.45r-89v.5">
+                <locus ana="folio">45r-89v</locus>
+                <title>Michael Scotus: Liber quatuor distinctionum, Dist. II, dt. (Stern- und Planetenbildertraktat)</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="89v-93v">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.89v-93v.6">
+                <locus ana="folio">89v-93v</locus>
+                <title>Von den sieben Planeten</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="95r-138v + 142rv">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.95r-138v142rv.7">
+                <locus ana="folio">95r-138v + 142rv</locus>
+                <title>Fünf Traktate von den zwölf Tierkreiszeichen und ihrem Einfluss auf die Menschen</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="141rv + 143r-158v">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.141rv143r-158v.8">
+                <locus ana="folio">141rv + 143r-158v</locus>
+                <title>Vom Lauf der Sonne durch die Tierkreiszeichen und ihrem Einfluss auf die Menschen</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="160r-166r">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.160r-166r.9">
+                <locus ana="folio">160r-166r</locus>
+                <title>Vom Einfluss der Geburtsmonate auf den Menschen</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="166r-172r">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes #eso" xml:id="b1.166r-172r.10">
+                <locus ana="folio">166r-172r</locus>
+                <title>Wochentagsprognose</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="174r-191r">
+            <msIdentifier>
+              <idno>Astrologisch-mantisch-diätetische Sammlung</idno>
+            </msIdentifier>
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#artes" xml:id="b1.174r-191r.11">
+                <locus ana="folio">174r-191r</locus>
+                <title>Von den Sieben Planeten und ihren Kindern</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="192r-194v">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#eso" xml:id="b1.192r-194v.12">
+                <locus ana="folio">192r-194v</locus>
+                <title>Phisitors Onomatomantia</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="195r-216v">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#eso" xml:id="b1.195r-216v.13">
+                <locus ana="folio">195r-216v</locus>
+                <title>Prognostik</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="217r-249r">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#eso" xml:id="b1.217r-249r.14">
+                <locus ana="folio">217r-249r</locus>
+                <title>Losbuch von den Planeten</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="250r-284v">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#eso" xml:id="b1.250r-284v.15">
+                <locus ana="folio">250r-284v</locus>
+                <title>Lehrbuch der Geomantie (Punktierkunst)</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart ana="cooking_recipes" n="285r-294v">
+            <head>Rheinfränkisches Kochbuch</head>
+            <msContents>
+              <textLang>
+                <lang ana="main" corresp="cg" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#cooking" xml:id="b1.285r-294v.16">
+                <locus ana="folio">285r-294v</locus>
+                <title>Kochrezepttextsammlung</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="295">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#house #eso" xml:id="b1.295r.17">
+                <locus ana="folio">295r</locus>
+                <title>Drei Rezepte für Goldtinten, zwei Beschwörungsformeln</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="295v-296v">
+            <msContents>
+              <msItem corresp="#leer" xml:id="b1.295v-296v.18">
+                <locus ana="folio">295v-296v</locus>
+                <title>leer</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="297v-301r">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#house" xml:id="b1.297v-301r.19">
+                <locus ana="folio">297v-301r</locus>
+                <title>Rezepte zur Herstellung von Farben für die Buch- und Ölmalerei</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="301v">
+            <msContents>
+              <msItem corresp="#leer" xml:id="b1.301v.20">      
+          <locus ana="folio">301v</locus>
+                <title>leer</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="302r-303v">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#med_hum" xml:id="b1.302r-303v.21">
+                <locus ana="folio">302r-303v</locus>
+                <title>Diätetische Badevorschriften</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="304">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#med_pharm" xml:id="b1.304r-304v.22">
+                <locus ana="folio">304r-304v</locus>
+                <title>Salbenrezepte</title>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="305r-306r">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#med_pharm" xml:id="b1.305r-306r.23">
+                <locus ana="folio">305r-306r</locus>
+                <title>Rezepte für Sirup, Heiltränke und Ingwerkonfekt </title>
+                <note>eingelegte Blätter: 
+									Zeichnung der Reihenfolge der vier Elemente und der Himmelssphären Doppelblatt mit Bruchstücken einer Chiromantie</note>
+              </msItem>
+            </msContents>
+          </msPart>
+          <msPart n="lose Blätter">
+            <msContents>
+              <textLang>
+                <lang ana="main" n="Q707007">Rhine Franconian</lang>
+              </textLang>
+              <msItem corresp="#eso" xml:id="b1.loseBltter.24">
+                <locus ana="folio">lose Blätter</locus>
+                <title>Fragment eingelegte Blätter</title>
+                <note>lose Bl. 8-9: Bruchstücken einer Chiromantie; 
+									Bl. 10: Zeichnung der Reihenfolge der vier Elemente und der 10 Himmelssphären</note>
+              </msItem>
+            </msContents>
+          </msPart>
+        </msDesc>
+        <listBibl type="catalogues">
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/IH5QVSHZ" type="book" xml:id="Ott_Norbert_H._start._Hella_Frühmorgen-Voss_fin._Norbert_H._Ott1991">
+            <monogr>
+              <title level="m">Katalog der deutschsprachigen illustrierten Handschriften des
+								Mittelalters</title>
+              <idno type="callNumber">B4;037213709 GBV</idno>
+              <editor>
+                <name>Ott, Norbert H., start. Hella Frühmorgen-Voss, fin. Norbert H.
+								Ott</name>
+              </editor>
+              <imprint>
+                <pubPlace>München</pubPlace>
+                <publisher>Beck</publisher>
+                <date>1991</date>
+              </imprint>
+            </monogr>
+            <series>
+              <title level="s">Veröffentlichungen der Kommission für Deutsche Literatur des
+							Mittelalters der Bayerischen Akademie der Wissenschaften</title>
+            </series>
+            <citedRange unit="page">375-380</citedRange>
+            <note type="display">Ott, Norbert H., start. Hella Frühmorgen-Voss, fin. Norbert H. Ott (ed.) (1991) 
+							<hi rend="italic">Katalog der deutschsprachigen illustrierten Handschriften des Mittelalters</hi>. München: Beck (Veröffentlichungen der Kommission für Deutsche Literatur des Mittelalters der Bayerischen Akademie der Wissenschaften), pp. 375-380.</note>
+          </biblStruct>
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/CZIVHDZR" type="book" xml:id="Honold2005">
+            <monogr>
+              <title level="m">Studie zur Funktionsgeschichte der spätmittelalterlichen
+								deutschsprachigen Kochrezepthandschriften</title>
+              <idno type="ISBN">3-8260-3283-7</idno>
+              <author>
+                <forename>Marianne</forename>
+                <surname>Honold</surname>             
+ </author>
+              <imprint>               
+ <pubPlace>Würzburg</pubPlace>
+                <publisher>Königshausen &amp; Neumann</publisher>
+                <date>2005</date>
+              </imprint>
+            </monogr>
+            <series>
+              <title level="s">Würzburger medizinhistorische Forschungen. 87.</title>
+            </series>
+            <citedRange unit="page">47</citedRange>
+            <note type="display">Honold, M. (2005) <hi rend="italic">Studie zur Funktionsgeschichte der spätmittelalterlichen deutschsprachigen Kochrezepthandschriften</hi>. Würzburg: Königshausen &amp; Neumann (Würzburger medizinhistorische Forschungen. 87.), p. 47.
+						</note>
+          </biblStruct>
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/3CIVJ8J2" type="book" xml:id="Becker2003">
+            <monogr>
+              <title level="m">Aderlaß und Seelentrost. Die Überlieferung deutscher Texte im Spiegel
+								Berliner Handschriften und Inkunabeln. (Staatsbibliothek zu Berlin - Preußischer
+								Kulturbesitz. Ausstellungskataloge N.F. 48)</title>
+              <editor>
+                <forename>Peter Jörg</forename>
+                <surname>Becker</surname>
+              </editor>
+              <editor>
+                <forename>Eef</forename>
+                <surname>Overgaauw</surname>
+              </editor>
+              <imprint>
+                <pubPlace>Mainz</pubPlace>
+                <publisher>Zabern</publisher>
+                <date>2003</date>
+              </imprint>
+            </monogr>
+            <citedRange unit="page">363-366 (Nr. 173)</citedRange>
+            <note type="display">Becker, P. J. and Overgaauw, E. (eds) (2003) 
+							<hi rend="italic">Aderlaß und Seelentrost. Die Überlieferung deutscher Texte im Spiegel Berliner Handschriften und Inkunabeln</hi>. (Staatsbibliothek zu Berlin - Preußischer Kulturbesitz. Ausstellungskataloge N.F. 48). Mainz: Zabern, pp. 363-366 (no. 173).
+						</note>
+          </biblStruct>
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/K9T8265W" type="webpage" xml:id="zoteroItem_K9T8265W">
+            <analytic>
+              <title level="a">Handschriftencensus | Berlin, Staatsbibl., mgf 244</title>
+            </analytic>
+            <monogr>
+              <title level="m">Handschriftencensus</title>
+              <imprint>
+                <date>2018</date>
+                <note type="accessed">2020-10-05T13:02:11Z</note>
+                <note type="url">https://handschriftencensus.de/8786</note>
+              </imprint>
+            </monogr>
+            <note type="display">
+              <hi rend="italic">Handschriftencensus | Berlin, Staatsbibl., mgf 244</hi> (2018) <hi rend="italic">Handschriftencensus</hi>. Available at: <ref target="https://handschriftencensus.de/8786">https://handschriftencensus.de/8786</ref> (Accessed: 5 October 2020).
+						</note>
+          </biblStruct>
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/3A6MGHQV" type="webpage" xml:id="Riecke">
+            <analytic>
+              <title level="a">Berlin, Staatsbibliothek zu Berlin - Preußischer Kulturbesitz - Ms.
+								germ. fol. 244</title>
+              <author>
+                <forename>Anne-Beate</forename>
+                <surname>Riecke</surname>
+              </author>
+            </analytic>
+            <monogr>
+              <title level="m">Manuscripta Mediaevalia</title>
+              <imprint>
+                <date></date>
+                <note type="accessed">2020-10-05T13:08:37Z</note>
+                <note type="url">http://www.manuscripta-mediaevalia.de/dokumente/html/obj31250270,T</note>
+              </imprint>
+            </monogr>
+            <note type="display">Riecke, A.-B. (no date) <hi rend="italic">Berlin, Staatsbibliothek zu Berlin - Preußischer Kulturbesitz - Ms. germ. fol. 244, Manuscripta Mediaevalia</hi>. Available at: <ref target="http://www.manuscripta-mediaevalia.de/dokumente/html/obj31250270,T">http://www.manuscripta-mediaevalia.de/dokumente/html/obj31250270,T</ref> (Accessed: 5 October 2020).						
+</note>
+          </biblStruct>
+        </listBibl>
+        <listBibl type="digital facsimiles">
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/JY9R2DGZ" type="webpage" xml:id="Staatsbibliothek_zu_Berlinb">
+            <analytic>
+              <title level="a">Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –,
+								Handschriftenabteilung; Ms. germ. fol. 244</title>
+              <author>
+                <name>Staatsbibliothek zu Berlin</name>
+              </author>
+            </analytic>
+            <monogr>
+              <title level="m">Staatsbibliothek zu Berlin – Digitalisierte Sammlungen der
+								Staatsbibliothek zu Berlin</title>
+              <imprint>
+                <date></date>
+                <note type="accessed">2020-10-05T13:03:28Z</note>
+                <note type="url">https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN785884734&amp;PHYSID=PHYS_0001&amp;DMDID=</note>
+              </imprint>
+            </monogr>
+            <note type="display">Staatsbibliothek zu Berlin (no date) <hi rend="italic">Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –, Handschriftenabteilung; Ms. germ. fol. 244, Staatsbibliothek zu Berlin – Digitalisierte Sammlungen der Staatsbibliothek zu Berlin</hi>. Available at: <ref target="https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN785884734&amp;PHYSID=PHYS_0001&amp;DMDID=">https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN785884734&amp;PHYSID=PHYS_0001&amp;DMDID=</ref> (Accessed: 5 October 2020).
+						</note>
+          </biblStruct>
+        </listBibl>
+        <listBibl type="transcriptions">
+          <biblStruct corresp="http://zotero.org/groups/2455111/items/DAPTD7TZ" type="book" xml:id="Gloning1998">
+            <monogr>
+              <title level="m">Rheinfränkisches Kochbuch um 1445</title>
+              <idno type="ISBN">3-403-03131-4</idno>
+              <idno type="callNumber">KBV Eb1;71890</idno>
+              <author>
+                <forename>Thomas</forename>
+                <surname>Gloning</surname>
+              </author>
+              <imprint>
+                <pubPlace>Frankfurt a. M.</pubPlace>
+                <publisher>Tupperware</publisher>
+                <date>1998</date>
+              </imprint>
+            </monogr>
+            <note type="display">Gloning, T. (1998) Rheinfränkisches Kochbuch um 1445. Frankfurt a. M.: Tupperware.
+						</note>
+          </biblStruct>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="claude-opus-5-5" version="5.5" when="2026-10-05" xml:id="lauf-claude-opus-5-5-2026-10-05">
+          <label>Claude Opus 5.5</label>
+          <desc type="role">Entscheidung, Umsetzung</desc>
+          <desc type="task">Issue #33</desc>
+          <ref target="https://github.com/DigitalHumanitiesCraft/corema/issues/33"></ref>
+        </application>
+        <application ident="claude-opus-5-5" version="5.5" when="2026-10-07" xml:id="lauf-claude-opus-5-5-2026-10-07">
+          <label>Claude Opus 5.5</label>
+          <desc type="role">Umsetzung</desc>
+          <desc type="task">Issue #274</desc>
+          <ref target="https://github.com/DigitalHumanitiesCraft/corema/issues/274"></ref>
+        </application>
+      </appInfo>
+      <charDecl>
+        <char xml:id="i">
+          <charName>LATIN SMALL LETTER I</charName>
+          <mapping></mapping>
+        </char>
+        <glyph ana="allograph" corresp="#i" resp="https://bora.uib.no/handle/1956/10699" source="p.48" xml:id="inodot">
+          <glyphName>LATIN SMALL LETTER DOTLESS I</glyphName>
+          <mapping type="normalized">i</mapping>
+          <mapping type="transcription">i2</mapping>
+          <mapping subtype="LatExtA" type="unicode_codepoint">0131</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">ı</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">ı</mapping>
+        </glyph>
+        <char xml:id="j">
+          <charName>LATIN SMALL LETTER J</charName>
+          <mapping></mapping>
+        </char>
+        <glyph ana="allograph" corresp="#j" resp="https://bora.uib.no/handle/1956/10699" source="p.52" xml:id="jnodot">
+          <glyphName>LATIN SMALL LETTER DOTLESS J</glyphName>
+          <mapping type="normalized">j</mapping>
+          <mapping type="transcription">j2</mapping>
+          <mapping subtype="LatExB" type="unicode_codepoint">0237</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">ȷ</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">ȷ</mapping>
+        </glyph>
+        <char xml:id="s">
+          <charName>LATIN SMALL LETTER S</charName>
+          <mapping></mapping>
+        </char>
+        <glyph ana="brevigraph" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.89" xml:id="slongflour">
+          <glyphName>LATIN SMALL LETTER LONG S WITH FLOURISH</glyphName>
+          <mapping type="normalized">ser</mapping>
+          <mapping type="transcription">§€</mapping>
+          <mapping subtype="PUA-5" type="unicode_codepoint">E8B7</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex"></mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint"></mapping>
+        </glyph>
+        <glyph ana="allograph" corresp="#s" resp="https://bora.uib.no/handle/1956/10699" source="p.89" xml:id="slong">
+          <glyphName>LATIN SMALL LETTER LONG S</glyphName>
+          <mapping type="normalized">s</mapping>
+          <mapping type="transcription">§</mapping>
+          <mapping subtype="LatExtA" type="unicode_codepoint">017F</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">ſ</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">ſ</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.129" xml:id="bar_n">
+          <glyphName>COMBINING OVERLINE</glyphName>
+          <mapping type="normalized">n</mapping>
+          <mapping type="transcription">\-2</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0305</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̅</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̅</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.129" xml:id="bar_m">
+          <glyphName>COMBINING OVERLINE</glyphName>
+          <mapping type="normalized">m</mapping>
+          <mapping type="transcription">\-3</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0305</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̅</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̅</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.130" xml:id="combcomma_er">
+          <glyphName>COMBINING COMMA ABOVE RIGHT</glyphName>
+          <mapping type="normalized">er</mapping>
+          <mapping type="transcription">&apos;2</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0315</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̕</mapping>
+          <mapping type="unicode_symbol">̕</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.130" xml:id="combcomma_ir">
+          <glyphName>COMBINING COMMA ABOVE RIGHT</glyphName>
+          <mapping type="normalized">ir</mapping>
+          <mapping type="transcription">&apos;3</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0315</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̕</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̕</mapping>
+        </glyph>
+        <glyph ana="abbreviation_mark" n="abbr" resp="https://bora.uib.no/handle/1956/10699" source="p.130" xml:id="combcomma_vnde">
+          <glyphName>COMBINING COMMA ABOVE RIGHT</glyphName>
+          <mapping type="normalized"></mapping>
+          <mapping type="transcription">&apos;####</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0315</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̕</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̕</mapping>
+        </glyph>
+        <glyph resp="https://bora.uib.no/handle/1956/10699" source="p.128" xml:id="combuml">
+          <glyphName>COMBINING DIAERESIS</glyphName>
+          <mapping type="normalized"></mapping>
+          <mapping type="transcription">:</mapping>
+          <mapping subtype="CombDiaMk" type="unicode_codepoint">0308</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">̈</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">̈</mapping>
+        </glyph>
+        <glyph ana="pct" resp="https://bora.uib.no/handle/1956/10699" source="p.140" xml:id="fracsol">
+          <glyphName>FRACTION SLASH</glyphName>
+          <mapping type="normalized"></mapping>
+          <mapping type="transcription">/</mapping>
+          <mapping subtype="GenPunct" type="unicode_codepoint">2044</mapping>
+          <mapping subtype="html_entity" type="unicode_codepoint_hex">⁄</mapping>
+          <mapping subtype="unicode_symbol" type="unicode_codepoint">⁄</mapping>
+        </glyph>
+      </charDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <listChange>
+        <change when="2026-10-07" who="#agent-claude-opus-5-5-2026-10-07" xml:id="chg-2026-10-07-combuml-111png">
+          <ab>The glyph combuml carried a figure with a graphic (111.png) that has no xml:id. The image does not exist on GAMS (404), and the IIIF service of the facsimile viewer took this graphic as the first entry of the image list of the manuscript, so the viewer started on a broken image. Figure removed; the glyph is unchanged otherwise. The full reason is recorded once under the identifier &quot;2026-10-07-combuml-111png&quot; in data/KORREKTUR-SACHVERHALTE.json; repository issue #274.</ab>
+        </change>
+        <change when="2026-10-05" who="#agent-claude-opus-5-5-2026-10-05" xml:id="chg-2026-10-05-glyph-fallback-33">
+          <ab>Every &lt;g&gt; element of this file now has content, and every @ref resolves within the file. Empty &lt;g&gt; inside &lt;am&gt; (abbreviation markers, whose expansion stands in the neighbouring &lt;ex&gt;) received the character given in mapping[@type=&quot;unicode_codepoint&quot;] of the character declaration, combining characters as combining characters; the few &lt;g&gt; inside &lt;am&gt; whose content repeated the expansion received that character as well. Empty &lt;g&gt; outside &lt;am&gt; received the normalized form where the same reference is filled that way elsewhere in the corpus (as slong, rrot and inodot have been since 2020), and otherwise the character from unicode_codepoint (for instance combuml, fracsol, verbar). Filled &lt;g&gt; outside &lt;am&gt; are unchanged. Malformed @ref values with an unambiguous target were corrected (typing errors, a leading apostrophe, a missing &quot;#&quot;, rend instead of ref). The encodingDesc now carries a charDecl with exactly the &lt;char&gt; and &lt;glyph&gt; entries this file uses, copied verbatim from data/model/character-declaration.xml; scripts/validate.py checks that they stay identical. Coding decided and executed by claude-opus-5-5 under ADR-52. The full reason is recorded once under the identifier &quot;2026-10-05-glyph-fallback-33&quot; in data/KORREKTUR-SACHVERHALTE.json; repository issue #33.</ab>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface start="#B1_285r">
+      <graphic url="berlin_staatsbibl_mgf_244_285r.jpg" xml:id="IMG.285r"></graphic>
+    </surface>
+    <surface start="#B1_285v">
+      <graphic url="berlin_staatsbibl_mgf_244_285v.jpg" xml:id="IMG.285v"></graphic>
+    </surface>
+    <surface start="#B1_286r">
+      <graphic url="berlin_staatsbibl_mgf_244_286r.jpg" xml:id="IMG.286r"></graphic>
+    </surface>
+    <surface start="#B1_286v">
+      <graphic url="berlin_staatsbibl_mgf_244_286v.jpg" xml:id="IMG.286v"></graphic>
+    </surface>
+    <surface start="#B1_287r">
+      <graphic url="berlin_staatsbibl_mgf_244_287r.jpg" xml:id="IMG.287r"></graphic>
+    </surface>
+    <surface start="#B1_287v">
+      <graphic url="berlin_staatsbibl_mgf_244_287v.jpg" xml:id="IMG.287v"></graphic>
+    </surface>
+    <surface start="#B1_288r">
+      <graphic url="berlin_staatsbibl_mgf_244_288r.jpg" xml:id="IMG.288r"></graphic>
+    </surface>
+    <surface start="#B1_288v">
+      <graphic url="berlin_staatsbibl_mgf_244_288v.jpg" xml:id="IMG.288v"></graphic>
+    </surface>
+    <surface start="#B1_289r">
+      <graphic url="berlin_staatsbibl_mgf_244_289r.jpg" xml:id="IMG.289r"></graphic>
+    </surface>
+    <surface start="#B1_289v">
+      <graphic url="berlin_staatsbibl_mgf_244_289v.jpg" xml:id="IMG.289v"></graphic>
+    </surface>
+    <surface start="#B1_290r">
+      <graphic url="berlin_staatsbibl_mgf_244_290r.jpg" xml:id="IMG.290r"></graphic>
+    </surface>
+    <surface start="#B1_290v">
+      <graphic url="berlin_staatsbibl_mgf_244_290v.jpg" xml:id="IMG.290v"></graphic>
+    </surface>
+    <surface start="#B1_291r">
+      <graphic url="berlin_staatsbibl_mgf_244_291r.jpg" xml:id="IMG.291r"></graphic>
+    </surface>
+    <surface start="#B1_291v">
+      <graphic url="berlin_staatsbibl_mgf_244_291v.jpg" xml:id="IMG.291v"></graphic>
+    </surface>
+    <surface start="#B1_292r">
+      <graphic url="berlin_staatsbibl_mgf_244_292r.jpg" xml:id="IMG.292r"></graphic>
+    </surface>
+    <surface start="#B1_292v">
+      <graphic url="berlin_staatsbibl_mgf_244_292v.jpg" xml:id="IMG.292v"></graphic>
+    </surface>
+    <surface start="#B1_293r">
+      <graphic url="berlin_staatsbibl_mgf_244_293r.jpg" xml:id="IMG.293r"></graphic>
+    </surface>
+    <surface start="#B1_293v">
+      <graphic url="berlin_staatsbibl_mgf_244_293v.jpg" xml:id="IMG.293v"></graphic>
+    </surface>
+    <surface start="#B1_294r">
+      <graphic url="berlin_staatsbibl_mgf_244_294r.jpg" xml:id="IMG.294r"></graphic>
+    </surface>
+    <surface start="#B1_294v">
+      <graphic url="berlin_staatsbibl_mgf_244_294v.jpg" xml:id="IMG.294v"></graphic>
+    </surface>
+    <surface start="#">
+      <graphic url="cutouts/b1.jpg" xml:id="CUTOUT"></graphic>
+    </surface>
+  </facsimile>
+  <text>
+    <body xml:space="preserve"><ab>
+			<seg><pb n="285r" xml:id="B1_285r"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi>iltu machen kreppelin inder fa<g ref="#slong">s</g>ten <g ref="#slong">s</g>o nym nu<g ref="#combuml">̈</g><g ref="#slong">s</g>z vnde <abbr>fige<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr>
+				<lb n="N002"></lb>vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z d<g ref="#inodot">i</g>e cleine vnd<g ref="#inodot">i</g>r ein ander vnd wu<g ref="#combuml">̈</g>rcz i<g ref="#slong">s</g>z nach 
+				<lb n="N003"></lb>dinem w<g ref="#inodot">i</g>llen vnd werme <g ref="#inodot">i</g><g ref="#slong">s</g>z in oley vnd erwelle <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g>n eime 
+				<lb n="N004"></lb>erhabendem deyge <g ref="#inodot">i</g>n creppelin wi<g ref="#slong">s</g>e in e<g ref="#inodot">i</g>ner pannen vnd g<g ref="#inodot">i</g>p 
+				<lb n="N005"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z kalt ub<g ref="#inodot">i</g>r di<g ref="#slong">s</g>ch daz <g ref="#slong">s</g><g ref="#inodot">i</g>nt wol <g ref="#slong">s</g>macken kreppel<g ref="#inodot">i</g>n</seg><seg>
+				<lb n="N006"></lb><hi>W</hi><g ref="#inodot">i</g>ltu fladen in der fa<g ref="#slong">s</g>ten machen <g ref="#slong">s</g>o nym allerley fi<g ref="#slong">s</g>chrogen 
+				<lb n="N007"></lb>an barben rogen vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g>e clein m<g ref="#inodot">i</g>t enwenig w<g ref="#inodot">i</g><g ref="#slong">s</g>zes 
+				<lb n="N008"></lb>meles daz <g ref="#inodot">i</g><g ref="#slong">s</g>z werde als ein <g ref="#slong">s</g>tru<g ref="#combuml">̈</g>ben de<g ref="#inodot">i</g>g vnd ferbe i<g ref="#slong">s</g>z vnd gu<g ref="#slong">s</g>z i<g ref="#slong">s</g>z 
+				<lb n="N009"></lb>uff den fladen deig vnd back yne <g ref="#inodot">i</g>n eime oben daz werden gar 
+				<lb n="N010"></lb><g ref="#slong">s</g>chone vnd gude fladen</seg><seg>
+				<lb n="N011"></lb><hi>W</hi>iltu felthuner inder fa<g ref="#slong">s</g>ten e<g ref="#slong">s</g>zen <g ref="#slong">s</g>o nym czwey ergraben 
+				<lb n="N012"></lb>hu<g ref="#combuml">̈</g>lczer inder formen als ein raphu<g ref="#combuml">̈</g>ne vnde nym fi<g ref="#slong">s</g>che 
+				<lb n="N013"></lb>vnd du die hut vnd grete <abbr>dauo<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> vnd hacke <g ref="#slong">s</g>ie gar clein vnd worcz 
+				<lb n="N014"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z gar wol vnd drucke i<g ref="#slong">s</g>z in die formen vnde <g ref="#slong">s</g>u<g ref="#combuml">̈</g>t i<g ref="#slong">s</g>z da mit So ge 
+				<lb n="N015"></lb>wynnet i<g ref="#slong">s</g>z e<g ref="#inodot">i</g>n forme als ein rephune vnd <g ref="#slong">s</g>alt <g ref="#inodot">i</g><g ref="#slong">s</g>z dan braden vnd 
+				<lb n="N016"></lb>mit hechten <g ref="#slong">s</g>picken <g ref="#slong">s</g>o ha<g ref="#slong">s</g>tu ein gebraden raphu<g ref="#combuml">̈</g>n vnd i<g ref="#slong">s</g>t <abbr>fro<ex>m</ex><am><g ref="#bar_m">̅</g></am>de</abbr> e<g ref="#slong">s</g>zen
+			
+			<pb n="285v" xml:id="B1_285v"></pb>
+			
+				<lb n="N001"></lb>Auch mach<g ref="#slong">s</g>tu machen daz <g ref="#inodot">i</g>n waz formen du wilt vnd mag<g ref="#inodot">i</g><g ref="#slong">s</g>tu auch 
+				<lb n="N002"></lb>da von fullen fi<g ref="#slong">s</g>ch derme bla<g ref="#slong">s</g>en vnd magen</seg><seg>
+				<lb n="N003"></lb><hi>W</hi><g ref="#inodot">i</g>ltu gebacken <g ref="#slong">s</g>tru<g ref="#combuml">̈</g>ben von f<g ref="#inodot">i</g><g ref="#slong">s</g>chen machen <g ref="#slong">s</g>o nym w<g ref="#inodot">i</g>lcherley 
+				<lb n="N004"></lb>f<g ref="#inodot">i</g><g ref="#slong">s</g>che du w<g ref="#inodot">i</g>lt vnd du d<g ref="#inodot">i</g>e hu<g ref="#combuml">̈</g>t vnd grede abe vnd hacke d<g ref="#inodot">i</g>e 
+				<lb n="N005"></lb>fi<g ref="#slong">s</g>che clein vnd r<g ref="#inodot">i</g><g ref="#jnodot">j</g>b dar vnder ein bro<g ref="#slong">s</g>zem brodes vnd wu<g ref="#combuml">̈</g>rcze <g ref="#inodot">i</g><g ref="#slong">s</g>z wol 
+				<lb n="N006"></lb>vnd <g ref="#slong">s</g>trijch i<g ref="#slong">s</g>z mit eime na<g ref="#slong">s</g><g ref="#slong">s</g>en me<g ref="#slong">s</g><g ref="#slong">s</g>er czu<g ref="#combuml">̈</g> <g ref="#slong">s</g>amen Inder formen als 
+				<lb n="N007"></lb>ein brot vnd lege i<g ref="#slong">s</g>z indie panne vnd erwelle <g ref="#inodot">i</g><g ref="#slong">s</g>z Darnach gijp 
+				<lb n="N008"></lb>yme ein forme als <g ref="#slong">s</g>tru<g ref="#combuml">̈</g>ben vnd du <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g>n <abbr>eine<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> <g ref="#slong">s</g>pi<g ref="#slong">s</g>z vnd <g ref="#slong">s</g>p<g ref="#inodot">i</g>cke <g ref="#inodot">i</g><g ref="#slong">s</g>z mit
+				<lb n="N009"></lb>hecht braden</seg><seg>
+				<lb n="N010"></lb><hi>W</hi>Iltu gebacken kreppelin von f<g ref="#inodot">i</g><g ref="#slong">s</g>chen machen <g ref="#slong">s</g>o nym f<g ref="#inodot">i</g><g ref="#slong">s</g>che 
+				<lb n="N011"></lb>vnd du yne al<g ref="#slong">s</g>o dauor <g ref="#slong">s</g>tat vnd du <abbr>ey<ex>n</ex><am><g ref="#bar_n">̅</g></am>wenig</abbr> winber darin 
+				<lb n="N012"></lb>vnd <g ref="#slong">s</g><g ref="#inodot">i</g>nt d<g ref="#inodot">i</g>e fi<g ref="#slong">s</g>che gro<g ref="#slong">s</g>z <g ref="#slong">s</g>int So mache daz gederme vnd d<g ref="#inodot">i</g>e <abbr>mage<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> 
+				<lb n="N013"></lb><g ref="#slong">s</g>chon vnd kere <g ref="#slong">s</g><g ref="#inodot">i</g>e <abbr>v<ex>m</ex><am><g ref="#bar_m">̅</g></am>me</abbr> vnd fulle <g ref="#slong">s</g><g ref="#inodot">i</g>e mit dem gehecke vnd <g ref="#slong">s</g>u<g ref="#combuml">̈</g>it <g ref="#slong">s</g>ie 
+				<lb n="N014"></lb>vnd waz von dem gehecke ubir blybet daz mach czu<g ref="#combuml">̈</g> <g ref="#slong">s</g>amen vnd 
+				<lb n="N015"></lb>welle i<g ref="#slong">s</g>z irgent in vnd su<g ref="#combuml">̈</g>t <g ref="#inodot">i</g><g ref="#slong">s</g>z dan vnd g<g ref="#inodot">i</g>b i<g ref="#slong">s</g>z mit den leberen vnd  
+				<lb n="N016"></lb>mit den gebraten rucken <g ref="#inodot">i</g>n eyme gelen peffer <g ref="#slong">s</g>o ha<g ref="#slong">s</g>tu<g ref="#combuml">̈</g> <abbr>ey<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> gut e<g ref="#slong">s</g>zen</seg><seg>
+				<lb n="N017"></lb><hi>W</hi>iltu machen ein roit mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z von kreb<g ref="#inodot">i</g><g ref="#slong">s</g>chen <g ref="#slong">s</g>o nym krebe<g ref="#slong">s</g>z vnd 
+				<lb n="N018"></lb>czu<g ref="#combuml">̈</g>g daz bo<g ref="#slong">s</g>e u<g ref="#slong">s</g>z den augen vnd czuch auch den vadem u<g ref="#slong">s</g>z dem 
+				<lb n="N019"></lb>czagel vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z daz ander gar wol vnd rijb ein w<g ref="#inodot">i</g>j<g ref="#slong">s</g>z bro<g ref="#slong">s</g>cham brots 
+			
+			<pb n="286r" xml:id="B1_286r"></pb>
+			
+				<lb n="N001"></lb>dar vnder vnd trybe i<g ref="#slong">s</g>z mit my<g ref="#combuml">̈</g>lch dorch ein wij<g ref="#slong">s</g>z du<g ref="#combuml">̈</g>ch vnd cloppe eyer 
+				<lb n="N002"></lb>dar vnder vnd du<g ref="#combuml">̈</g> i<g ref="#slong">s</g>z <g ref="#inodot">i</g>n eyn panne <g ref="#slong">s</g>o wirt ein recht roit mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z dar u<g ref="#slong">s</g>z 
+				<lb n="N003"></lb>du magi<g ref="#slong">s</g>tu <g ref="#inodot">i</g><g ref="#slong">s</g>z wu<g ref="#combuml">̈</g>rczen ob du w<g ref="#inodot">i</g>lt</seg><seg>
+				<lb n="N004"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen einen peffer an <abbr>kreb<g ref="#inodot">i</g><g ref="#slong">s</g>ze<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> So ny<g ref="#combuml">̈</g>m recht ge<g ref="#slong">s</g>oden kre 
+				<lb n="N005"></lb>bi<g ref="#slong">s</g>z vnd du die <g ref="#slong">s</g>chalen dauon vnd br<g ref="#inodot">i</g>che die bey<g ref="#combuml">̈</g>n dauon Darnach 
+				<lb n="N006"></lb><g ref="#slong">s</g>o nym ander kreb<g ref="#inodot">i</g><g ref="#slong">s</g>z vnd <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>de die auch czu<g ref="#combuml">̈</g> den au<g ref="#combuml">̈</g>gen abe vnd du die
+				<lb n="N007"></lb>magen dau<g ref="#slong">s</g>z vnd <g ref="#slong">s</g>u<g ref="#combuml">̈</g>t die <del>magen</del> gar wol vnd <g ref="#slong">s</g>lag <g ref="#slong">s</g><g ref="#inodot">i</g>e dorch mit wyne 
+				<lb n="N008"></lb>adir mit e<g ref="#slong">s</g>z<g ref="#inodot">i</g>ge vnd beworcze <g ref="#slong">s</g><g ref="#inodot">i</g>e vnd ferbe <g ref="#slong">s</g><g ref="#inodot">i</g>e auch nach dinem w<g ref="#inodot">i</g>llen 
+				<lb n="N009"></lb>vnd mach al<g ref="#slong">s</g>o e<g ref="#inodot">i</g>nen peffer mit den ge<g ref="#slong">s</g>chilten krebe<g ref="#slong">s</g>chen daz i<g ref="#slong">s</g>t e<g ref="#inodot">i</g>n frymde 
+				<lb n="N010"></lb><g ref="#fracsol">⁄</g><g ref="#fracsol">⁄</g> e<g ref="#slong">s</g>zen<note xml:lang="de">Wort am rechten Zeilenrand eingefügt, fast auf Höhe von Zeile 11.</note><note xml:lang="en">Word added on the right side nearly at the same hight as line 11.</note>
+</seg><seg>				<lb n="N011"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen gefult kreb<g ref="#inodot">i</g><g ref="#slong">s</g>che <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m gro<g ref="#slong">s</g>z krebi<g ref="#slong">s</g>che vnd 
+				<lb n="N012"></lb>du d<g ref="#inodot">i</g>e <g ref="#slong">s</g>chalen dauon vnd als gancze vnd du daz  Inner<g ref="#slong">s</g>t 
+				<lb n="N013"></lb>daru<g ref="#slong">s</g>z vnd wirff daz bo<g ref="#slong">s</g>e dauon vnd hacke das vnd<g ref="#inodot">i</g>r ein ander 
+				<lb n="N014"></lb>vnd <g ref="#slong">s</g>lage gebacken eyer darvnder vnd wurcze <g ref="#inodot">i</g><g ref="#slong">s</g>z vnd ferbe i<g ref="#slong">s</g>z 
+				<lb n="N015"></lb>vnd fulle d<g ref="#inodot">i</g>e <abbr><g ref="#slong">s</g>chale<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> <sic>d<g ref="#inodot">i</g>e <g ref="#slong">s</g>chalen</sic> w<g ref="#inodot">i</g>dder damit vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z d<g ref="#inodot">i</g>e <g ref="#slong">s</g>cha
+				<lb n="N016"></lb>len vnder ein ander vn <g ref="#slong">s</g>to<g ref="#slong">s</g>z <g ref="#slong">s</g>ij an ein <g ref="#slong">s</g>pi<g ref="#slong">s</g><g ref="#slong">s</g>elin vnd brade <g ref="#slong">s</g>ij uff 
+				<lb n="N017"></lb>eime roi<g ref="#slong">s</g>t <supplied reason="missing">A</supplied>ber<note xml:lang="de">Größe der Lücke deutet auf Initiale / Majuskel.</note><note xml:lang="en">Size of the empty space indicates initial / majuscle.</note> inder fa<g ref="#slong">s</g>ten <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m bro<g ref="#slong">s</g>zem brodes vor die 
+				<lb n="N018"></lb>ey<g ref="#combuml">̈</g>er vnd ander dinck daz czuder fa<g ref="#slong">s</g>ten gehoret vnd fulle <g ref="#slong">s</g>ij damit</seg>
+		<seg><lb n="N019"></lb><hi>W</hi>Iltu czu <g ref="#slong">s</g>ommer galrein ubir f<g ref="#inodot">i</g><g ref="#slong">s</g>che machen So behalt die 
+			
+			<pb n="286v" xml:id="B1_286v"></pb>
+			
+				<lb n="N001"></lb><g ref="#slong">s</g>chu<g ref="#combuml">̈</g>ppen von allen fi<g ref="#slong">s</g>chen vnd besu<g ref="#combuml">̈</g>nder von hechten vnd wan du
+				<lb n="N002"></lb><g ref="#slong">s</g>u<g ref="#combuml">̈</g>lczen wilt So nym die <g ref="#slong">s</g>chu<g ref="#combuml">̈</g>ppen vnd du <g ref="#slong">s</g><g ref="#inodot">i</g>e in ein wy<g ref="#slong">s</g>z du<g ref="#combuml">̈</g>chelgin 
+				<lb n="N003"></lb>adir <g ref="#slong">s</g>eckelgin vnd <g ref="#slong">s</g>u<g ref="#combuml">̈</g>de daz mit den fi<g ref="#slong">s</g>chen vnd <g ref="#slong">s</g>o <g ref="#slong">s</g>ie ge<g ref="#slong">s</g>oden <g ref="#slong">s</g>int 
+				<lb n="N004"></lb><g ref="#slong">s</g>o dru<g ref="#combuml">̈</g>cke daz <g ref="#slong">s</g>eckelin u<g ref="#slong">s</g>z vnd du<g ref="#combuml">̈</g> worcze vnd <g ref="#slong">s</g>affran dar ane 
+				<lb n="N005"></lb>vnd d<g ref="#inodot">i</g>e u<g ref="#slong">s</g>zgedru<g ref="#combuml">̈</g>cket bruwe</seg><seg>
+				<lb n="N006"></lb><hi>W</hi>Jltu galreinen puluer machen So <g ref="#slong">s</g>altu nemen v<g ref="#inodot">i</g>l f<g ref="#inodot">i</g><g ref="#slong">s</g>ch 
+				<lb n="N007"></lb>bla<g ref="#slong">s</g>en vnd czu<g ref="#combuml">̈</g> hau<g ref="#combuml">̈</g>ff <g ref="#slong">s</g>amenen vnd <g ref="#slong">s</g>u<g ref="#combuml">̈</g>de <g ref="#slong">s</g>ie gar wol daz 
+				<lb n="N008"></lb><g ref="#slong">s</g><g ref="#inodot">i</g>e <g ref="#slong">s</g><g ref="#inodot">i</g>ch czurtriben la<g ref="#slong">s</g>zen vnd daz der bru<g ref="#combuml">̈</g>we wenig <g ref="#slong">s</g>ij vnd <g ref="#slong">s</g>ecze <g ref="#inodot">i</g><g ref="#slong">s</g>z 
+				<lb n="N009"></lb><g ref="#inodot">i</g>n ein gele<g ref="#slong">s</g>et panne vnd la<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z erharten darnach <g ref="#slong">s</g>to<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z czu pul 
+				<lb n="N010"></lb>uer vnd wan du galre<g ref="#inodot">i</g>n machen w<g ref="#inodot">i</g>lt <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m des <g ref="#slong">s</g>elben <abbr>pulu<ex>er</ex><am><g ref="#combcomma_er">̕</g></am></abbr>
+				<lb n="N011"></lb>als hieuorge<g ref="#slong">s</g>chr<g ref="#inodot">i</g>ben <g ref="#inodot">i</g><g ref="#slong">s</g>t m<g ref="#inodot">i</g>t der wagen Du <g ref="#slong">s</g>alt nemen czu yder 
+				<lb n="N012"></lb>ma<g ref="#slong">s</g>z ein halb gederret loit puluers</seg><seg>
+				<lb n="N013"></lb><hi>W</hi>bir<note xml:lang="de">A writing error? Lies: &apos;Abir&apos;.</note><note xml:lang="en">A scribal error? Read: &apos;Abir&apos;.</note> ein puluer czu galreinen Nym bonen erwei<g ref="#slong">s</g>z ad<g ref="#inodot">i</g>r w<g ref="#inodot">i</g>c 
+				<lb n="N014"></lb>ken blut vnd derre daz ander lu<g ref="#combuml">̈</g>fft vnd puluers vnd <g ref="#slong">s</g>o du 
+				<lb n="N015"></lb>e<g ref="#inodot">i</g>n galrein machen w<g ref="#inodot">i</g>lt <g ref="#slong">s</g>o du des <g ref="#slong">s</g>elben puluers <g ref="#inodot">i</g>n e<g ref="#inodot">i</g>n cleine 
+				<lb n="N016"></lb><g ref="#slong">s</g>eckel<g ref="#inodot">i</g>n vnd <g ref="#slong">s</g>ut <g ref="#inodot">i</g><g ref="#slong">s</g>z m<g ref="#inodot">i</g>t den fi<g ref="#slong">s</g>chen vnd <g ref="#slong">s</g>o <g ref="#slong">s</g><g ref="#inodot">i</g>e ge<g ref="#slong">s</g>oden <g ref="#slong">s</g>int <g ref="#slong">s</g>o druck 
+				<lb n="N017"></lb>daz <g ref="#slong">s</g>eckelin u<g ref="#slong">s</g>z vnd du worcz vnd <g ref="#slong">s</g>affran dar ane als du w<g ref="#inodot">i</g>lt vnd 
+				<lb n="N018"></lb>nym czu<g ref="#combuml">̈</g> y<g ref="#combuml">̈</g>der <abbr>ey<ex>n</ex><am><g ref="#bar_n">̅</g></am>re</abbr> ma<g ref="#slong">s</g>z des puluers czwey loit</seg><seg>
+				<lb n="N019"></lb><hi>W</hi>Jltu ab<g ref="#inodot">i</g>r e<g ref="#inodot">i</g>n galrein machen <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m kelber<g ref="#inodot">i</g>n fu<g ref="#slong">s</g>z vnd mach
+			
+			<pb n="287r" xml:id="B1_287r"></pb>
+			
+				<lb n="N001"></lb>die re<g ref="#inodot">i</g>n vnd <g ref="#slong">s</g>ude <g ref="#slong">s</g>ij als <g ref="#slong">s</g>ere daz daz gebein ab falle vnd das <g ref="#slong">s</g><g ref="#inodot">i</g>e <g ref="#slong">s</g><g ref="#inodot">i</g>ch 
+				<lb n="N002"></lb>la<g ref="#slong">s</g>zen czu<g ref="#combuml">̈</g>rtriben als ein mu<g ref="#slong">s</g>z So gu<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z u<g ref="#slong">s</g>z in e<g ref="#inodot">i</g>n <g ref="#slong">s</g>ub<g ref="#inodot">i</g>r ge<g ref="#slong">s</g>ch<g ref="#inodot">i</g>rre vnd 
+				<lb n="N003"></lb>la<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z ander lufft erherten als lyme vnd mach daz czu poluer vnde 
+				<lb n="N004"></lb><g ref="#slong">s</g>ulcze da mit fi<g ref="#slong">s</g>che adir flei<g ref="#slong">s</g>ch wan du w<g ref="#inodot">i</g>lt in dem <g ref="#jnodot">j</g>ar So be<g ref="#slong">s</g>tet <g ref="#inodot">i</g><g ref="#slong">s</g>z
+				<lb n="N005"></lb>fe<g ref="#slong">s</g>te man mag <g ref="#inodot">i</g><g ref="#slong">s</g>z auch wol <g ref="#slong">s</g>ulzen ub<g ref="#inodot">i</g>r ein <g ref="#jnodot">j</g>arr ad<g ref="#inodot">i</g>r czwe<g ref="#inodot">i</g> od<g ref="#inodot">i</g>r wan 
+				<lb n="N006"></lb>man w<g ref="#inodot">i</g>l</seg><seg>
+				<lb n="N007"></lb><hi>W</hi>Jltu ab<g ref="#inodot">i</g>r ein hart be<g ref="#slong">s</g>tanden galrey machen <g ref="#inodot">i</g>n alre h<g ref="#inodot">i</g>cze indem 
+				<lb n="N008"></lb><g ref="#inodot">i</g>are So nym hu<g ref="#slong">s</g>en bla<g ref="#slong">s</g>en davon be<g ref="#slong">s</g>teet <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> <g ref="#slong">s</g>chon vnd hart 
+				<lb n="N009"></lb>wan vnd wie d<g ref="#inodot">i</g>ck man w<g ref="#inodot">i</g>l an allen czwy<g ref="#combuml">̈</g>uel Auch <g ref="#slong">s</g><g ref="#inodot">i</g>nt alle f<g ref="#inodot">i</g><g ref="#slong">s</g>chbla<g ref="#slong">s</g>en 
+				<lb n="N010"></lb>gut in galreinen czube<g ref="#slong">s</g>tehen</seg><seg>
+				<lb n="N011"></lb><hi>W</hi>Jltu ab<g ref="#inodot">i</g>r galrein machen <g ref="#slong">s</g>o la<g ref="#slong">s</g>z d<g ref="#inodot">i</g>r machen ein ge<g ref="#slong">s</g>ch<g ref="#inodot">i</g>rre von 
+				<lb n="N012"></lb>erden daz u<g ref="#combuml">̈</g>b<g ref="#inodot">i</g>rgle<g ref="#slong">s</g>et <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> dar <g ref="#inodot">i</g>n gu<g ref="#combuml">̈</g><g ref="#slong">s</g>z d<g ref="#inodot">i</g>e galrein czu <g ref="#slong">s</g>ommer vnd 
+				<lb n="N013"></lb>grab daz ge<g ref="#slong">s</g>chirre indie erde e<g ref="#inodot">i</g>ner <g ref="#slong">s</g>pannen dieff <g ref="#slong">s</g>o be<g ref="#slong">s</g>teet <g ref="#slong">s</g>i<g ref="#jnodot">j</g>
+				</seg><seg><lb n="N014"></lb><hi>W</hi>iltu ab<g ref="#inodot">i</g>r ein galrey machen von einer rechu<g ref="#combuml">̈</g>t <g ref="#slong">s</g>o nym d<g ref="#inodot">i</g>e hu<g ref="#combuml">̈</g>t vnd 
+				<lb n="N015"></lb>bru<g ref="#combuml">̈</g>we das hare abe vnd mach <g ref="#slong">s</g><g ref="#inodot">i</g>e gar <g ref="#slong">s</g>uberl<g ref="#inodot">i</g>ch vnd <g ref="#slong">s</g>ude <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> vnd 
+				<lb n="N016"></lb>krymp <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> czu <g ref="#slong">s</g>amen dan czu <g ref="#slong">s</g>nyde <g ref="#slong">s</g>ij <g ref="#slong">s</g>pannen lang vnd czweyer finger
+				<lb n="N017"></lb>breyt vnd mach ein gude <g ref="#slong">s</g>u<g ref="#combuml">̈</g>lcze dar u<g ref="#slong">s</g>z wol ge<g ref="#slong">s</g>tanden</seg><seg>
+				<lb n="N018"></lb><hi>W</hi>Jltu<g ref="#combuml">̈</g> ein vigen bruwe machen <g ref="#slong">s</g>o nym vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z ye <g ref="#slong">s</g>e<g ref="#slong">s</g>z vygen
+			
+			<pb n="287v" xml:id="B1_287v"></pb>
+			
+				<lb n="N001"></lb>an eynen <g ref="#slong">s</g>p<g ref="#inodot">i</g><g ref="#slong">s</g>z vnd mach dir als v<g ref="#inodot">i</g>l du w<g ref="#inodot">i</g>lt vnde <g ref="#slong">s</g>ude <g ref="#slong">s</g>ij in eime ke<g ref="#slong">s</g><g ref="#slong">s</g>el 
+				<lb n="N002"></lb>adir haben vnd ny<g ref="#combuml">̈</g>m win gl<g ref="#inodot">i</g>jch vnd gu<g ref="#combuml">̈</g><g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z dar an Darnach nym
+				<lb n="N003"></lb>pefferbro<g ref="#inodot">i</g>t vnd auch enwenig wi<g ref="#slong">s</g>z brodes darczu getreben vnd du <g ref="#inodot">i</g><g ref="#slong">s</g>z 
+				<lb n="N004"></lb><g ref="#inodot">i</g>n die <g ref="#slong">s</g>oppen von den vigen vnd honig vnd e<g ref="#slong">s</g>zig vnd <g ref="#slong">s</g>lage i<g ref="#slong">s</g>z dorch e<g ref="#inodot">i</g>n
+				<lb n="N005"></lb>duch vnd beworcze <g ref="#inodot">i</g><g ref="#slong">s</g>z alles vnder ein ander vnd lege d<g ref="#inodot">i</g>e vihen in ein 
+				<lb n="N006"></lb>ge<g ref="#slong">s</g>ch<g ref="#inodot">i</g>rre vnd gu<g ref="#combuml">̈</g><g ref="#slong">s</g>z i<g ref="#slong">s</g>z darane vnd wan du<g ref="#combuml">̈</g> i<g ref="#slong">s</g>z an richten wilt So <g ref="#slong">s</g>trau
+				<lb n="N007"></lb>we erwilte winber als vil du<g ref="#combuml">̈</g> wilt daruff</seg><seg>
+				<lb n="N008"></lb><hi>W</hi>Jltu machen ein mandel mu<g ref="#slong">s</g>z So ny<g ref="#combuml">̈</g>m mandelen vnd <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> 
+				<lb n="N009"></lb>wol vnd mache ein dicke my<g ref="#combuml">̈</g>lch dauon vnd <g ref="#slong">s</g>lag <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> dorch ein du<g ref="#combuml">̈</g>ch 
+				<lb n="N010"></lb><g ref="#inodot">i</g>n e<g ref="#inodot">i</g>n panne vnd ri<g ref="#jnodot">j</g>p enwenig wi<g ref="#slong">s</g>z brodes dar vnder vnd gu<g ref="#slong">s</g>z enwenig 
+				<lb n="N011"></lb>wins dar ane vnd la<g ref="#slong">s</g>z i<g ref="#slong">s</g>z erwallen Darnach <g ref="#slong">s</g>chudde <g ref="#inodot">i</g><g ref="#slong">s</g>z in ein <g ref="#slong">s</g>y<g ref="#combuml">̈</g>ep 
+				<lb n="N012"></lb>vnd <g ref="#slong">s</g>ijhe daz wa<g ref="#slong">s</g><g ref="#slong">s</g>er dauon vnd richte <g ref="#inodot">i</g><g ref="#slong">s</g>z langlecht an mit mandelkern 
+				<lb n="N013"></lb>vnd gu<g ref="#slong">s</g>z auch mandelen my<g ref="#combuml">̈</g>lch daru<g ref="#combuml">̈</g>ff als v<g ref="#inodot">i</g>l d<g ref="#inodot">i</g>ch gu<g ref="#combuml">̈</g>t du<g ref="#combuml">̈</g>ncket</seg><seg>
+				<lb n="N014"></lb><hi>W</hi>Jltu machen ein lebermu<g ref="#slong">s</g>z So<note xml:lang="de">Verzierte S-Majuskel.</note><note xml:lang="en">Decorated S-majuscle.</note> ny<g ref="#combuml">̈</g>m ein hy<g ref="#combuml">̈</g>rcze lebern vnd brayt <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> 
+				<lb n="N015"></lb>vnde <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>t dan daz u<g ref="#combuml">̈</g><g ref="#slong">s</g>ztey<g ref="#combuml">̈</g>l abe vnd <g ref="#slong">s</g>toi<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z wol mit ruckeme brode 
+				<lb n="N016"></lb>mit honig win vnd e<g ref="#slong">s</g>zig vnd try<g ref="#combuml">̈</g>be <g ref="#inodot">i</g><g ref="#slong">s</g>z dorch ein duch vnde worcze i<g ref="#slong">s</g>z wol 
+				<lb n="N017"></lb>vnde erwelle i<g ref="#slong">s</g>z <g ref="#slong">s</g>o w<g ref="#inodot">i</g>rt i<g ref="#slong">s</g>z <g ref="#slong">s</g>warcze vnd gib i<g ref="#slong">s</g>z kalt czu der leberen du <g ref="#slong">s</g>alt 
+				<lb n="N018"></lb>ab<g ref="#inodot">i</g>r vor die leber erwellen</seg><seg> 
+				<lb n="N019"></lb><hi>W</hi>Jltu machen ein gebraden leber <g ref="#inodot">i</g>n peffer So ny<g ref="#combuml">̈</g>m ein fri<g ref="#slong">s</g>che leberen
+			
+			<pb n="288r" xml:id="B1_288r"></pb>
+			
+				<lb n="N001"></lb>vnd brait die als uor <g ref="#slong">s</g>tait vnd <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>de daz u<g ref="#combuml">̈</g><g ref="#slong">s</g>zer<g ref="#slong">s</g>t abe vnd <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g>e m<g ref="#inodot">i</g>t 
+				<lb n="N002"></lb>ruckem brode vnd du bru<g ref="#combuml">̈</g>we daran vnd win ad<g ref="#inodot">i</g>r e<g ref="#slong">s</g>zig vnde <g ref="#slong">s</g>nyde die 
+				<lb n="N003"></lb>leber czu <g ref="#slong">s</g>nyden vnd lege <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> in peffer vnde wu<g ref="#combuml">̈</g>rcze i<g ref="#slong">s</g>z vnd erwelle <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g>n
+				<lb n="N004"></lb>einer pannen</seg><seg>
+				<lb n="N005"></lb><hi>W</hi>Jltu machen ein gebraten mylch So ny<g ref="#combuml">̈</g>m mylch vnd eyer gl<g ref="#inodot">i</g><g ref="#jnodot">j</g>ch 
+				<lb n="N006"></lb>v<g ref="#inodot">i</g>l vnd <g ref="#slong">s</g>lag daz fa<g ref="#slong">s</g>te vnd<g ref="#inodot">i</g>r ein ander vnd du <g ref="#slong">s</g>alcze vnde <g ref="#slong">s</g>affran 
+				<lb n="N007"></lb>dar ane vnd du <g ref="#inodot">i</g><g ref="#slong">s</g>z in einen hauen vnd <g ref="#slong">s</g>ecze den in e<g ref="#inodot">i</g>nen <abbr><g ref="#slong">s</g><g ref="#inodot">i</g>edende<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> ke<g ref="#slong">s</g><g ref="#slong">s</g>el 
+				<lb n="N008"></lb><g ref="#slong">s</g>o daz daz wa<g ref="#slong">s</g><g ref="#slong">s</g>er nit inden hauen gee vnd lai<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g>eden b<g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z hart wirt 
+				<lb n="N009"></lb>vnd gib i<g ref="#slong">s</g>z vor ein mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z wiltu <g ref="#inodot">i</g><g ref="#slong">s</g>z abir braden <g ref="#slong">s</g>o <g ref="#slong">s</g>chu<g ref="#combuml">̈</g>dde <g ref="#inodot">i</g><g ref="#slong">s</g>z uff ein du<g ref="#combuml">̈</g>ch 
+				<lb n="N010"></lb>vnd ringe daz duch vmb daz daz wa<g ref="#slong">s</g><g ref="#slong">s</g>er u<g ref="#slong">s</g>z gee <g ref="#slong">s</g>o wirt <g ref="#inodot">i</g><g ref="#slong">s</g>z hart als e<g ref="#inodot">i</g>n 
+				<lb n="N011"></lb>ke<g ref="#slong">s</g>e darnach <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>t daz czu<g ref="#combuml">̈</g> <g ref="#slong">s</g>chiben vnd brat d<g ref="#inodot">i</g>e <g ref="#slong">s</g>ch<g ref="#inodot">i</g>ben uff eime ro<g ref="#slong">s</g>t vnd
+				<lb n="N012"></lb>begu<g ref="#combuml">̈</g><g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z mit <g ref="#slong">s</g>malcze vnd <g ref="#slong">s</g>prewe worcze daruff</seg><seg>
+				<lb n="N013"></lb><hi>W</hi>Jltu machen ein cru<g ref="#slong">s</g>elecht mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z So ny<g ref="#combuml">̈</g>m ey<g ref="#combuml">̈</g>er vnd mele vnde 
+				<lb n="N014"></lb>mach <abbr>eine<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> harten deych daru<g ref="#combuml">̈</g><g ref="#slong">s</g>z darnach mach den dey<g ref="#combuml">̈</g>g czu <abbr>du<ex>n</ex><am><g ref="#bar_n">̅</g></am>nen</abbr>
+				<lb n="N015"></lb>bleteren vnd be<g ref="#slong">s</g>pree <g ref="#slong">s</g>ie mit mele daz <g ref="#slong">s</g><g ref="#inodot">i</g>e nit cleiben vnd winde 
+				<lb n="N016"></lb>daz ubir ein ander vnd <g ref="#slong">s</g>charbe <g ref="#slong">s</g>ie clein als der peter<g ref="#slong">s</g><g ref="#inodot">i</g>lge <g ref="#slong">s</g>charbet
+				<lb n="N017"></lb>darnach ny<g ref="#combuml">̈</g>m eyer milch vnd enwenig meles vnd mach e<g ref="#inodot">i</g>n <abbr>du<ex>n</ex><am><g ref="#bar_n">̅</g></am>ne</abbr> 
+				<lb n="N018"></lb>wi<g ref="#slong">s</g>z mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z vnd la<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z erwallen vnd du daz ge<g ref="#slong">s</g>charbte indaz mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z 
+				<lb n="N019"></lb>vnd laz i<g ref="#slong">s</g>z erwallen vnd <g ref="#slong">s</g>o du<g ref="#combuml">̈</g> <g ref="#inodot">i</g><g ref="#slong">s</g>z ane richte<g ref="#slong">s</g>t <g ref="#slong">s</g>o mache<g ref="#slong">s</g>tu<g ref="#combuml">̈</g> <g ref="#inodot">i</g><g ref="#slong">s</g>z mit
+				<lb n="N020"></lb>czu<g ref="#combuml">̈</g>cker be<g ref="#slong">s</g>trau<g ref="#combuml">̈</g>wen</seg><seg>
+			
+			<pb n="288v" xml:id="B1_288v"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen ein holder mu<g ref="#slong">s</g>z So nym hulder plumen vnd milch 
+				<lb n="N002"></lb>vnd <g ref="#slong">s</g>ude die plumen da in wol darnach <g ref="#slong">s</g>lach <g ref="#slong">s</g><g ref="#inodot">i</g>e dorch e<g ref="#inodot">i</g>n 
+				<lb n="N003"></lb>duch dan ny<g ref="#combuml">̈</g>m gereben <g ref="#slong">s</g>emelen vnd ey<g ref="#combuml">̈</g>er vnd mach ein mu<g ref="#slong">s</g>z 
+				<lb n="N004"></lb>dauon vnd wu<g ref="#combuml">̈</g>rcze i<g ref="#slong">s</g>z abdu wilt</seg><seg>
+				<lb n="N005"></lb><hi>W</hi>iltu machen ein lauchmu<g ref="#slong">s</g>z So ny<g ref="#combuml">̈</g>m wy<g ref="#combuml">̈</g><g ref="#slong">s</g>zen lauch vnd <g ref="#slong">s</g>nde<note xml:lang="de">Lies: &apos;snide&apos;.</note><note xml:lang="en">Read: &apos;snide&apos;.</note>
+				<lb n="N006"></lb>den eins vinger lang vnd brat ine m<g ref="#inodot">i</g>t <g ref="#slong">s</g>malcze garwol vnde 
+				<lb n="N007"></lb>gu<g ref="#slong">s</g>z wa<g ref="#slong">s</g><g ref="#slong">s</g>er dar ane vnd lai<g ref="#slong">s</g>z i<g ref="#slong">s</g>z erwallen vnde lege i<g ref="#slong">s</g>z in ein <g ref="#slong">s</g>y<g ref="#combuml">̈</g>ep 
+				<lb n="N008"></lb><g ref="#slong">s</g>o get daz na<g ref="#slong">s</g>che herabe darnach <g ref="#slong">s</g>o lege i<g ref="#slong">s</g>z in <abbr>eine<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> hauen vnde gu<g ref="#slong">s</g>z 
+				<lb n="N009"></lb>milche dar ane d<g ref="#inodot">i</g>e mit wy<g ref="#slong">s</g>zem brode dorch ein duch geczogen <g ref="#slong">s</g>ij vnd 
+				<lb n="N010"></lb>du<g ref="#combuml">̈</g> <g ref="#slong">s</g>malcze dar ane<note xml:lang="de">Revision: finales &apos;e&apos; evtl. gestrichen.</note><note xml:lang="en">Revision: final &apos;e&apos; could have been deleted.</note> vnd <g ref="#slong">s</g>ude <g ref="#inodot">i</g><g ref="#slong">s</g>z mit <abbr><g ref="#slong">s</g>wine<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> flei<g ref="#slong">s</g>che</seg><seg>
+				<lb n="N011"></lb><hi>W</hi>Jltu machen ein wachtel kru<g ref="#combuml">̈</g>t So ny<g ref="#combuml">̈</g>m wy<g ref="#combuml">̈</g>n peter<g ref="#slong">s</g>el<g ref="#inodot">i</g>ge vnde 
+				<lb n="N012"></lb><g ref="#slong">s</g>nde<note xml:lang="de">Lies: &apos;snide&apos;.</note><note xml:lang="en">Read: &apos;snide&apos;.</note> <g ref="#slong">s</g>y eingliddes lang vnde ny<g ref="#combuml">̈</g>m ein wachtel d<g ref="#inodot">i</g>e wol <g ref="#inodot">i</g>ntwey<g ref="#combuml">̈</g>t 
+				<lb n="N013"></lb><g ref="#slong">s</g>ij vnd daz des cru<g ref="#combuml">̈</g>des czwirnit als v<g ref="#inodot">i</g>l <g ref="#slong">s</g>ij als die wachtel gro<g ref="#slong">s</g>z i<g ref="#slong">s</g>t vnd 
+				<lb n="N014"></lb><g ref="#slong">s</g>ude i<g ref="#slong">s</g>z in einem hauen vnder ein ander</seg><seg>
+				<lb n="N015"></lb><hi>W</hi>iltu machen einen wachtel bry<g ref="#combuml">̈</g> <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m ein adir w<g ref="#inodot">i</g>e v<g ref="#inodot">i</g>l du 
+				<lb n="N016"></lb>wilt der wachtelen vnd <g ref="#slong">s</g>ude <g ref="#slong">s</g>ij <g ref="#inodot">i</g>n einem hauen darnach du 
+				<lb n="N017"></lb>i<g ref="#slong">s</g>z u<g ref="#combuml">̈</g><g ref="#slong">s</g>z vnd <g ref="#slong">s</g>u<g ref="#combuml">̈</g>de hy<g ref="#combuml">̈</g>r<g ref="#slong">s</g>en inder wachtelen bru<g ref="#combuml">̈</g>we vnd roi<g ref="#slong">s</g>te d<g ref="#inodot">i</g>e wachtel 
+				<lb n="N018"></lb>uff <abbr>ey<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> roi<g ref="#slong">s</g>t vnd gib i<g ref="#slong">s</g>z <add>uff<note xml:lang="de">Revision: &apos;uff&apos; oberhalb eingefügt mit einfachen Einnweisungszeichen.</note><note xml:lang="en">Revision: &apos;uff&apos; added above with single metamark.</note></add> den <g ref="#slong">s</g>elben bry<g ref="#combuml">̈</g>e</seg><seg>
+			
+			<pb n="289r" xml:id="B1_289r"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi>iltu machen ein 
+				<lb n="N002"></lb>ku<g ref="#combuml">̈</g>rbes mu<g ref="#slong">s</g>z <g ref="#slong">s</g>o nym ku<g ref="#combuml">̈</g>rbes vnd <g ref="#slong">s</g>n<add>i</add>de die v<g ref="#slong">s</g>zer<g ref="#slong">s</g>te hu<g ref="#combuml">̈</g>t da
+				<lb n="N003"></lb>von <g ref="#slong">s</g>o das d<g ref="#inodot">i</g>e ku<g ref="#combuml">̈</g>rbe<g ref="#slong">s</g>ze nit czu<g ref="#combuml">̈</g> alt <g ref="#slong">s</g>in vnd bru<g ref="#combuml">̈</g>we <g ref="#slong">s</g><g ref="#inodot">i</g>e in <g ref="#slong">s</g>iedem <abbr>wa<g ref="#slong">s</g><ex>ser</ex><am><g ref="#slongflour"></g></am></abbr> 
+				<lb n="N004"></lb>vnd hacke <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> dan clein vnd <g ref="#slong">s</g>ude <g ref="#slong">s</g>ij mit gudem ka<g ref="#slong">s</g>tru<g ref="#combuml">̈</g>nem fley<g ref="#slong">s</g>z 
+				<lb n="N005"></lb>vnde wan <g ref="#slong">s</g>ie <g ref="#slong">s</g>ch<g ref="#inodot">i</g>ere ge<g ref="#slong">s</g>oden <g ref="#slong">s</g>int <g ref="#slong">s</g>o nym daz fley<g ref="#slong">s</g>che daru<g ref="#combuml">̈</g><g ref="#slong">s</g>z vnd 
+				<lb n="N006"></lb>gu<g ref="#combuml">̈</g><g ref="#slong">s</g>ze milch darane vnd la<g ref="#slong">s</g>z i<g ref="#slong">s</g>z wol <g ref="#slong">s</g>i<g ref="#jnodot">j</g>den vnd gyp daz fle<g ref="#inodot">i</g><g ref="#slong">s</g>che damit</seg><seg>
+				<lb n="N007"></lb><hi>N</hi>ym gru<g ref="#combuml">̈</g>ndelen vnde auch <g ref="#slong">s</g>pecke vnd <g ref="#slong">s</g>nde<note xml:lang="de">Lies: &apos;snide&apos;.</note><note xml:lang="en">Read: &apos;snide&apos;.</note> den <g ref="#slong">s</g>pecke als lang 
+				<lb n="N008"></lb><sic>als</sic> die gru<g ref="#combuml">̈</g>ndelen vnde <g ref="#slong">s</g>ude das alles mit ein ander dan gelichet 
+				<lb n="N009"></lb>daz alles gru<g ref="#combuml">̈</g>ndelen</seg><seg>
+				<lb n="N010"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen e<g ref="#inodot">i</g>n gu<g ref="#combuml">̈</g>de gefalden wor<g ref="#slong">s</g>t <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m e<g ref="#inodot">i</g>nen h<g ref="#inodot">i</g>nderen 
+				<lb n="N011"></lb>darm von eime kalbe vnd <g ref="#slong">s</g>chabe yn u<g ref="#combuml">̈</g><g ref="#slong">s</g>zer hei<g ref="#slong">s</g>zem wa<g ref="#slong">s</g><g ref="#slong">s</g>er vnd 
+				<lb n="N012"></lb>mache y<g ref="#combuml">̈</g>ne rein vnde hacke die lu<g ref="#combuml">̈</g>nge vnd <g ref="#slong">s</g>pecke vnd wu<g ref="#combuml">̈</g>rcze i<g ref="#slong">s</g>z wol 
+				<lb n="N013"></lb>vnd fa<g ref="#slong">s</g>ze i<g ref="#slong">s</g>z inden darme Auch <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>mpt man gern daz hirn vnde 
+				<lb n="N014"></lb>eyer doteren peter<g ref="#slong">s</g>ilige vnde m<g ref="#inodot">i</g>lch darczu <g ref="#slong">s</g>o hei<g ref="#slong">s</g>t i<g ref="#slong">s</g>z dan ein hy<g ref="#combuml">̈</g>rn 
+				<lb n="N015"></lb>worn<g ref="#slong">s</g>t darnach <g ref="#slong">s</g>o <g ref="#slong">s</g>ude <g ref="#slong">s</g>ij vnd brade <sic>brade</sic> <g ref="#slong">s</g>ij dan u<g ref="#combuml">̈</g>ff eime roi<g ref="#slong">s</g>t 
+				<lb n="N016"></lb>vnd gib i<g ref="#slong">s</g>z drocken ad<g ref="#inodot">i</g>r mach i<g ref="#slong">s</g>z in ein gele bruwe dar u<g ref="#combuml">̈</g>bir ein 
+				<lb n="N017"></lb>wenig wines vnd worcze i<g ref="#slong">s</g>z</seg><seg>
+				<lb n="N018"></lb><hi>W</hi><g ref="#inodot">i</g>ltu einen kalb<g ref="#slong">s</g>cop fullen vnde braden <g ref="#slong">s</g>o <g ref="#slong">s</g>ude in wol darnach 
+				<lb n="N019"></lb>br<g ref="#inodot">i</g>che yme die hy<g ref="#combuml">̈</g>rn<g ref="#slong">s</g>chalen vnd du<g ref="#combuml">̈</g> gude worcze dar in vnd 
+				<lb n="N020"></lb>gu<g ref="#combuml">̈</g><g ref="#slong">s</g>z hey<g ref="#combuml">̈</g><g ref="#slong">s</g>z <g ref="#slong">s</g>malcze dar in vnd brat y<g ref="#combuml">̈</g>ne uff <abbr>ey<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> ro<g ref="#inodot">i</g><g ref="#slong">s</g>t vnd gip i<g ref="#slong">s</g>z hey<g ref="#slong">s</g>z</seg><seg>
+			
+			<pb n="289v" xml:id="B1_289v"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi>iltu<g ref="#combuml">̈</g> einen behenden guden kappus machen <g ref="#slong">s</g>o grab mangolt u<g ref="#slong">s</g>z 
+				<lb n="N002"></lb>mit den worczelen vnd we<g ref="#slong">s</g>che daz gar <g ref="#slong">s</g>u<g ref="#combuml">̈</g>berlich vnde <g ref="#slong">s</g>u<g ref="#combuml">̈</g>de <g ref="#inodot">i</g><g ref="#slong">s</g>z in 
+				<lb n="N003"></lb>ge<g ref="#slong">s</g>alczem wa<g ref="#slong">s</g><g ref="#slong">s</g>er <g ref="#inodot">i</g>n eime ke<g ref="#slong">s</g><g ref="#slong">s</g>el bi<g ref="#slong">s</g>z daz i<g ref="#slong">s</g>z genu<g ref="#combuml">̈</g>ch <g ref="#slong">s</g>ij So czuge i<g ref="#slong">s</g>z u<g ref="#slong">s</g>z 
+				<lb n="N004"></lb>vnd lege i<g ref="#slong">s</g>z von ein ander uff ein <g ref="#slong">s</g>chone bret ad<g ref="#inodot">i</g>r du<g ref="#combuml">̈</g>ch vnd la<g ref="#slong">s</g>z i<g ref="#slong">s</g>z wol 
+				<lb n="N005"></lb>kalten So du yme d<g ref="#inodot">i</g>e u<g ref="#combuml">̈</g>birhu<g ref="#combuml">̈</g>t abe vnd lege i<g ref="#slong">s</g>z dan in e<g ref="#inodot">i</g>ne ge<g ref="#slong">s</g>chirre 
+				<lb n="N006"></lb>vnd du <g ref="#slong">s</g>enff e<g ref="#slong">s</g>zig hon<g ref="#inodot">i</g>g vnd <g ref="#slong">s</g>affran darczu <g ref="#slong">s</g>o ha<g ref="#slong">s</g>tu <abbr>eine<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> gu<g ref="#combuml">̈</g>den kappu<g ref="#slong">s</g>z</seg><seg>
+				<lb n="N007"></lb><hi>D</hi>en <g ref="#slong">s</g>elben kappus magi<g ref="#slong">s</g>tu auch machen m<g ref="#inodot">i</g>t <g ref="#slong">s</g>u<g ref="#combuml">̈</g><g ref="#slong">s</g>zem pu<g ref="#combuml">̈</g>luer vnd 
+				<lb n="N008"></lb>vigen da in <g ref="#slong">s</g>ieden vnd win e<g ref="#slong">s</g>zig vnd winber vnd mandelkerne dar 
+				<lb n="N009"></lb>uff <g ref="#slong">s</g>trau<g ref="#combuml">̈</g>wen vnd du magi<g ref="#slong">s</g>t auch mi<g ref="#slong">s</g>pelen beren vnd allerhande dar 
+				<lb n="N010"></lb><g ref="#inodot">i</g>n du<g ref="#combuml">̈</g>ne be<g ref="#inodot">i</g>de ru<g ref="#combuml">̈</g>ben <g ref="#slong">s</g>nydde vnd kappu<g ref="#slong">s</g>z</seg><seg>
+				<lb n="N011"></lb><hi>W</hi><g ref="#inodot">i</g>ltu ein rechleber machen So ny<g ref="#combuml">̈</g>m die leber vnd roi<g ref="#slong">s</g>t <g ref="#slong">s</g>ij 
+				<lb n="N012"></lb>adir <g ref="#slong">s</g>u<g ref="#combuml">̈</g>de <g ref="#slong">s</g>ie gar wol vnd hacke <g ref="#slong">s</g>ij darnach cley<g ref="#combuml">̈</g>n vnd <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z 
+				<lb n="N013"></lb><g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> mit ru<g ref="#combuml">̈</g>ckem brode vnd du<g ref="#combuml">̈</g> an die bru<g ref="#combuml">̈</g>we win e<g ref="#slong">s</g>czig vnd <g ref="#slong">s</g>ude 
+				<lb n="N014"></lb>das <g ref="#slong">s</g>o wirt <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#slong">s</g>warcze darnach hacke <g ref="#slong">s</g>pecke klein dar in vnde 
+				<lb n="N015"></lb>wan i<g ref="#slong">s</g>z gar gesu<g ref="#combuml">̈</g>det <g ref="#slong">s</g>o mach ein blae von ey<g ref="#combuml">̈</g>eren Jn einer pannen 
+				<lb n="N016"></lb>vnd wan du i<g ref="#slong">s</g>z angerichte<g ref="#slong">s</g>t <g ref="#slong">s</g>o lege<g ref="#slong">s</g>tu<g ref="#combuml">̈</g> daz <g ref="#slong">s</g>elbe blat daru<g ref="#combuml">̈</g>ff</seg><seg>
+				<lb n="N017"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen ein clapwor<g ref="#slong">s</g>t von e<g ref="#inodot">i</g>ner leberen <g ref="#slong">s</g>o nym d<g ref="#inodot">i</g>e leber 
+				<lb n="N018"></lb>vnd hacke <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> clein al<g ref="#slong">s</g>o grune vnd hacke eye<g ref="#combuml">̈</g>r dar in vnd wi<g ref="#slong">s</g>zbroit 
+				<lb n="N019"></lb>vnd wurcze <g ref="#inodot">i</g><g ref="#slong">s</g>z <abbr>v<ex>n</ex>d<ex>e</ex><am><g ref="#combcomma_vnde">̕</g></am></abbr> ferbe i<g ref="#slong">s</g>z vnd wint i<g ref="#slong">s</g>z in necze und brate i<g ref="#slong">s</g>z</seg><seg>
+			
+			<pb n="290r" xml:id="B1_290r"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi>iltu machen ein leber <g ref="#slong">s</g>ulcze von 
+				<lb n="N002"></lb>rechaltern vogelen <g ref="#slong">s</g>o nym die vogel vnd berey<g ref="#combuml">̈</g>t <g ref="#slong">s</g><g ref="#inodot">i</g>e <g ref="#slong">s</g>chone vnd 
+				<lb n="N003"></lb>la<g ref="#slong">s</g>z die magen gancze dain vnd erwelle <g ref="#slong">s</g><g ref="#inodot">i</g>e in einer pannen mit 
+				<lb n="N004"></lb>flei<g ref="#slong">s</g>che bru<g ref="#combuml">̈</g>we dar nach brait <g ref="#slong">s</g>ie in <g ref="#slong">s</g>malcze So ny<g ref="#combuml">̈</g>m dan ein leber 
+				<lb n="N005"></lb>von eime <g ref="#slong">s</g>chaff odir von eime kalbe vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z die wol vnd nym al<g ref="#slong">s</g>o 
+				<lb n="N006"></lb>vil brots auch darczu vnd gu<g ref="#slong">s</g>z wenig wins vnde e<g ref="#slong">s</g>ziges dar ane 
+				<lb n="N007"></lb>vnd <g ref="#slong">s</g>lach <g ref="#inodot">i</g><g ref="#slong">s</g>z durch ein duche vnd worcze i<g ref="#slong">s</g>z vnd verbe i<g ref="#slong">s</g>z wol vnde
+				<lb n="N008"></lb>lai<g ref="#slong">s</g>z i<g ref="#slong">s</g>z erwallen vnd gip die vogel daru<g ref="#combuml">̈</g>ff</seg><seg>
+				<lb n="N009"></lb><hi>W</hi>Jltu machen ein vore<g ref="#slong">s</g>zen von ey<g ref="#combuml">̈</g>me ha<g ref="#slong">s</g>en So nym d<g ref="#inodot">i</g>e lunge 
+				<lb n="N010"></lb>die leberen die wu<g ref="#combuml">̈</g><g ref="#slong">s</g>te die <g ref="#slong">s</g>wancze von den ha<g ref="#slong">s</g>en vnd <g ref="#slong">s</g>nde<note xml:lang="de">Lies: &apos;snide&apos;.</note><note xml:lang="en">Read: &apos;snide&apos;.</note> i<g ref="#slong">s</g>z 
+				<lb n="N011"></lb>clein wu<g ref="#combuml">̈</g>rfelecht vnd back den <g ref="#slong">s</g>wancze mit wine adir m<g ref="#inodot">i</g>t e<g ref="#slong">s</g>zige vnd 
+				<lb n="N012"></lb><g ref="#slong">s</g>ude i<g ref="#slong">s</g>z damit vnd du<g ref="#combuml">̈</g> wenig bruwe darane vnde win vnd e<g ref="#slong">s</g>z<g ref="#inodot">i</g>g das 
+				<lb n="N013"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z genug <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> vnd hacke <g ref="#slong">s</g>pecke daran</seg><seg>
+				<lb n="N014"></lb><hi>W</hi>Jltu ein <g ref="#slong">s</g>ulcze czu<g ref="#combuml">̈</g> einer gans machen <g ref="#slong">s</g>o nym ein <g ref="#jnodot">j</g>unge gans 
+				<lb n="N015"></lb><g ref="#slong">s</g>o <g ref="#slong">s</g>ij ander wele <g ref="#slong">s</g>ij vnd brat die gar <g ref="#slong">s</g>chone Darnach <g ref="#slong">s</g>o nym clobelauch 
+				<lb n="N016"></lb>vnd wy<g ref="#combuml">̈</g><g ref="#slong">s</g>z brot glijch v<g ref="#inodot">i</g>l vnd <g ref="#slong">s</g>toi<g ref="#slong">s</g>z das wol vnd gu<g ref="#slong">s</g>z win dar ane 
+				<lb n="N017"></lb>vnd e<g ref="#slong">s</g>czig vnd <g ref="#slong">s</g>trijch i<g ref="#slong">s</g>z dar ane vnd worcze i<g ref="#slong">s</g>z wol wan der <abbr><g ref="#slong">s</g>affera<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr>
+				<lb n="N018"></lb><abbr>beny<ex>m</ex><am><g ref="#bar_m">̅</g></am>met</abbr> yme den ge<g ref="#slong">s</g>macke</seg><seg>
+			
+			<pb n="290v" xml:id="B1_290v"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi><g ref="#inodot">i</g>ltu e<g ref="#inodot">i</g>n fulle machen czu einer gans d<g ref="#inodot">i</g>e da <g ref="#jnodot">j</g>ung <g ref="#slong">s</g>ij vnd <g ref="#inodot">i</g>n der welle 
+				<lb n="N002"></lb><g ref="#slong">s</g>ij odir elter <g ref="#slong">s</g>o lufft <g ref="#slong">s</g><g ref="#inodot">i</g>e als ein hune vnd <g ref="#slong">s</g>toi<g ref="#slong">s</g>z knobelauch vnd 
+				<lb n="N003"></lb>peffer in ey<g ref="#combuml">̈</g>me <g ref="#slong">s</g>tein vnde fulle die gans da m<g ref="#inodot">i</g>t vnd au<g ref="#combuml">̈</g>ch m<g ref="#inodot">i</g>t wecholtern 
+				<lb n="N004"></lb>beren vnd <g ref="#slong">s</g>toi<g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g>e au<g ref="#combuml">̈</g>ch inwenig vnd hacke <g ref="#slong">s</g>pecke darczu vnd du grune 
+				<lb n="N005"></lb>winber dar vnder als v<g ref="#inodot">i</g>l du w<g ref="#inodot">i</g>lt vnd fulle <g ref="#inodot">i</g><g ref="#slong">s</g>z dam<g ref="#inodot">i</g>t</seg><seg>
+				<lb n="N006"></lb><hi>W</hi>Jltu machen gude <g ref="#slong">s</g>alze czu eime lenden braden <g ref="#slong">s</g>o brade yne <g ref="#slong">s</g>chon 
+				<lb n="N007"></lb>darnach <g ref="#slong">s</g>o nym rucken bro<g ref="#inodot">i</g>t e<g ref="#slong">s</g><g ref="#slong">s</g><g ref="#inodot">i</g>g vnd peter<g ref="#slong">s</g><g ref="#inodot">i</g>lge vnd <g ref="#slong">s</g>toi<g ref="#slong">s</g>z daz gar 
+				<lb n="N008"></lb>wol <g ref="#inodot">i</g>n eime mor<g ref="#slong">s</g>el<g ref="#slong">s</g>tein vnd r<g ref="#inodot">i</g><g ref="#jnodot">j</g>be i<g ref="#slong">s</g>z dan <g ref="#slong">s</g>ubir dorch ein wy<g ref="#slong">s</g>z duch 
+				<lb n="N009"></lb>vnd gy<g ref="#combuml">̈</g>b <g ref="#inodot">i</g><g ref="#slong">s</g>z ub<g ref="#inodot">i</g>r di<g ref="#slong">s</g><g ref="#slong">s</g>e czu dem gebraten</seg><seg>
+				<lb n="N010"></lb><hi>W</hi><g ref="#inodot">i</g>ltu ba<g ref="#slong">s</g>teden machen So nym harten wol gewallen de<g ref="#inodot">i</g>g vnd 
+				<lb n="N011"></lb>hacke ein <g ref="#jnodot">j</g>unge dube ein <g ref="#jnodot">j</g>ung hune vnd guden <g ref="#slong">s</g>pecke <g ref="#slong">s</g>nyde clein wor 
+				<lb n="N012"></lb>ffellecht vnd lege daz inden dey<g ref="#combuml">̈</g>g vnde wurcze i<g ref="#slong">s</g>z wol vnd lege ein blat 
+				<lb n="N013"></lb>von einem ey<g ref="#combuml">̈</g>er dey<g ref="#combuml">̈</g>ge darubir vnd backe <g ref="#inodot">i</g><g ref="#slong">s</g>z dan in <abbr>eine<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> offen</seg><seg>
+				<lb n="N014"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen einen buben pulbe <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m eins kalbes czunge 
+				<lb n="N015"></lb>vnd lungen vnd <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>t die gar wol vnd <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>t <g ref="#slong">s</g>pecke dar vnder vnde 
+				<lb n="N016"></lb>hacke i<g ref="#slong">s</g>z clein vnd <g ref="#slong">s</g>lage eyer darane vnd <g ref="#slong">s</g>affran vnd peffer vnde 
+				<lb n="N017"></lb>mach dan eyer bleter vnd bewelle i<g ref="#slong">s</g>z dar in vnd be<g ref="#slong">s</g>tri<g ref="#jnodot">j</g>ch i<g ref="#slong">s</g>z andem 
+				<lb n="N018"></lb>ende mit eyeren vnd back i<g ref="#slong">s</g>z in<g ref="#slong">s</g>malcze</seg><seg>
+				<lb n="N019"></lb><supplied reason="missing"><hi>W</hi></supplied><g ref="#inodot">i</g>ltu machen <abbr>kru<ex>m</ex><am><g ref="#bar_m">̅</g></am>me</abbr> kreppelin al<g ref="#slong">s</g>o ro<g ref="#slong">s</g>z y<g ref="#slong">s</g>en <g ref="#slong">s</g>o <abbr>ny<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> gereben ke<g ref="#slong">s</g>e
+			
+			<pb n="291r" xml:id="B1_291r"></pb>
+			
+				<lb n="N001"></lb>vnd halb al<g ref="#slong">s</g>o v<g ref="#inodot">i</g>l meles vnd <g ref="#slong">s</g>lag ey<g ref="#combuml">̈</g>er dar in vnd wu<g ref="#combuml">̈</g>rcze <g ref="#inodot">i</g><g ref="#slong">s</g>z vnde 
+				<lb n="N002"></lb><g ref="#slong">s</g>ude i<g ref="#slong">s</g>z vndir ein ander vnd walge i<g ref="#slong">s</g>z uff eime brede vnd mach lang
+				<lb n="N003"></lb><g ref="#slong">s</g>tu<g ref="#combuml">̈</g>czel vnd <abbr>du<ex>n</ex><am><g ref="#bar_n">̅</g></am>ne</abbr> vnd backe i<g ref="#slong">s</g>z <g ref="#inodot">i</g>n vil <g ref="#slong">s</g>malczes dar nach <g ref="#slong">s</g>u<g ref="#combuml">̈</g>de <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g>n einer 
+				<lb n="N004"></lb><g ref="#slong">s</g>uffen vnd gyp <g ref="#inodot">i</g><g ref="#slong">s</g>z czu di<g ref="#slong">s</g>che</seg><seg>
+				<lb n="N005"></lb><hi>W</hi>iltu<g ref="#combuml">̈</g> machen einen hey<g ref="#combuml">̈</g>den<g ref="#slong">s</g>chen kuchen <g ref="#slong">s</g>o mag <abbr>eine<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> deyg mit 
+				<lb n="N006"></lb>ydelen eyeren <g ref="#slong">s</g>o du<g ref="#combuml">̈</g> aller harte<g ref="#slong">s</g>te magi<g ref="#slong">s</g>t vnd verbe <g ref="#inodot">i</g><g ref="#slong">s</g>z vnd welle 
+				<lb n="N007"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z czu <abbr>du<ex>n</ex><am><g ref="#bar_n">̅</g></am>nen</abbr> bladeren vnd back <g ref="#inodot">i</g><g ref="#slong">s</g>z in <g ref="#slong">s</g>malcze vnd nym gu<g ref="#combuml">̈</g>ten w<g ref="#inodot">i</g>n vnd 
+				<lb n="N008"></lb>halb al<g ref="#slong">s</g>o v<g ref="#inodot">i</g>l hon<g ref="#inodot">i</g>ges vnde erwelle i<g ref="#slong">s</g>z mit e<g ref="#inodot">i</g>n ander vnd czuch das ge
+				<lb n="N009"></lb>backen dar du<g ref="#combuml">̈</g>rch vnd be<g ref="#slong">s</g>trauwe <g ref="#inodot">i</g><g ref="#slong">s</g>z wol mit gu<g ref="#combuml">̈</g>ten winberen ab du wilt</seg><seg>
+				<lb n="N010"></lb><hi>W</hi>iltu machen gulden 
+				<lb n="N011"></lb><g ref="#slong">s</g>ny<g ref="#combuml">̈</g>dden So ny<g ref="#combuml">̈</g>m ey<g ref="#combuml">̈</g>er doderen <g ref="#slong">s</g>affran vnd <g ref="#slong">s</g>alcze vnd cloppe i<g ref="#slong">s</g>z 
+				<lb n="N012"></lb>vnd czuch d<g ref="#inodot">i</g>e <g ref="#slong">s</g>ny<g ref="#combuml">̈</g>den da dorch vnd backe <g ref="#slong">s</g>ij vnd du czucker dar uff 
+				<lb n="N013"></lb>vnd gy<g ref="#combuml">̈</g>p <g ref="#slong">s</g>alce darbij</seg><seg>
+				<lb n="N014"></lb><hi>W</hi>iltu gebacken morach machen <g ref="#slong">s</g>o nym cle<g ref="#inodot">i</g>n morech vnd we<g ref="#slong">s</g>che 
+				<lb n="N015"></lb><g ref="#slong">s</g>ie <g ref="#slong">s</g>chon vnde <g ref="#slong">s</g>nyde d<g ref="#inodot">i</g>e bu<g ref="#combuml">̈</g>czelin dauon vnd mach einen <abbr>du<ex>n</ex><am><g ref="#bar_n">̅</g></am>nen</abbr> 
+				<lb n="N016"></lb>deig von wy<g ref="#combuml">̈</g><g ref="#slong">s</g>zem mele vnde gu<g ref="#slong">s</g>z enwenig wins dar ane vnd ferbe 
+				<lb n="N017"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z vnd czu<g ref="#combuml">̈</g>ch d<g ref="#inodot">i</g>e morach da durch vnd backe <g ref="#slong">s</g>ij</seg><seg>
+				<lb n="N018"></lb><hi>W</hi>iltu gebraden ey<g ref="#combuml">̈</g>er backen 
+				<lb n="N019"></lb><g ref="#slong">s</g>o nym eyer vnde brade die vnd ny<g ref="#combuml">̈</g>m einwenig <g ref="#slong">s</g>malczes <g ref="#inodot">i</g>n ein <abbr>pa<ex>n</ex><am><g ref="#bar_n">̅</g></am>ne</abbr> 
+				<lb n="N020"></lb>das <g ref="#slong">s</g>ie ku<g ref="#combuml">̈</g>me na<g ref="#slong">s</g>z davon werde vnd br<g ref="#inodot">i</g>ch die ey<g ref="#combuml">̈</g>er uff mit eime me<g ref="#slong">s</g><g ref="#slong">s</g>er 
+				<lb n="N021"></lb>an der <g ref="#slong">s</g>p<g ref="#inodot">i</g>czen uff das dr<g ref="#inodot">i</g>tteteil vnd gu<g ref="#slong">s</g>z die <g ref="#inodot">i</g>n <abbr>pa<ex>n</ex><am><g ref="#bar_n">̅</g></am>ne</abbr> vnd back <g ref="#slong">s</g>ij</seg><seg>
+			
+			<pb n="291v" xml:id="B1_291v"></pb>
+			
+				<lb n="N001"></lb><hi>W</hi>iltu machen e<g ref="#inodot">i</g>n gebackens von czeger vnd ke<g ref="#slong">s</g>e <g ref="#slong">s</g>o mach 
+				<lb n="N002"></lb>einen deig von mele vnd von czeger geliich vnd <g ref="#slong">s</g>lage eyer 
+				<lb n="N003"></lb>dar <g ref="#inodot">i</g>n vnd verbe i<g ref="#slong">s</g>z vnd daz der dey<g ref="#combuml">̈</g>g dick <g ref="#slong">s</g>ij darnach <g ref="#slong">s</g>o nym <abbr>eine<ex>n</ex><am><g ref="#bar_n">̅</g></am></abbr> 
+				<lb n="N004"></lb><sic>einen</sic> teller vnd du<g ref="#combuml">̈</g> des tey<g ref="#combuml">̈</g>ges eins koch leffelfolle dar uff vnd 
+				<lb n="N005"></lb><g ref="#slong">s</g>trijch <g ref="#inodot">i</g><g ref="#slong">s</g>z lengelecht m<g ref="#inodot">i</g>t einem me<g ref="#slong">s</g><g ref="#slong">s</g>er dar abe <g ref="#inodot">i</g>n hey<g ref="#slong">s</g>z <g ref="#slong">s</g>malcze 
+				<lb n="N006"></lb><g ref="#slong">s</g>o ha<g ref="#slong">s</g>tu <g ref="#slong">s</g>chone gebacken kuchelin d<g ref="#inodot">i</g>e gy<g ref="#combuml">̈</g>p mit czucker</seg><seg>
+				<lb n="N007"></lb><hi>W</hi><g ref="#inodot">i</g>ltu kru<g ref="#slong">s</g>e eyer machen <g ref="#slong">s</g>o br<g ref="#inodot">i</g>ch die eyer ander gro<g ref="#slong">s</g>zen <g ref="#slong">s</g>p<g ref="#inodot">i</g>czen 
+				<lb n="N008"></lb>uff vnd lere d<g ref="#inodot">i</g>e <g ref="#slong">s</g>chalen vnd ny<g ref="#combuml">̈</g>m ydel eyer doteren vnde <g ref="#slong">s</g>lag die 
+				<lb n="N009"></lb>wol vnd du<g ref="#combuml">̈</g> wu<g ref="#combuml">̈</g>rcze <g ref="#slong">s</g>affran vnd ge<g ref="#slong">s</g>charffte peter<g ref="#slong">s</g><g ref="#inodot">i</g>lge adir <g ref="#slong">s</g>elbe dar
+				<lb n="N010"></lb>in vnd ro<g ref="#inodot">i</g><g ref="#slong">s</g>te i<g ref="#slong">s</g>z <g ref="#inodot">i</g>n einer pannen vnd hacke i<g ref="#slong">s</g>z clein vnd du<g ref="#combuml">̈</g> i<g ref="#slong">s</g>z w<g ref="#inodot">i</g>dder 
+				<lb n="N011"></lb><g ref="#inodot">i</g>ndie <g ref="#slong">s</g>chalen vnd <g ref="#slong">s</g>to<g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g>e an ein <g ref="#slong">s</g>pi<g ref="#slong">s</g><g ref="#slong">s</g>elin <abbr>v<ex>n</ex>d<ex>e</ex><am><g ref="#combcomma_vnde">̕</g></am></abbr> brat <g ref="#slong">s</g>ie uff <abbr>ey<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> ro<g ref="#slong">s</g>t</seg><seg>
+				<lb n="N012"></lb><hi>W</hi>iltu gebraden <g ref="#slong">s</g>truben 
+				<lb n="N013"></lb>machen <g ref="#slong">s</g>o <abbr>ny<ex>m</ex><am><g ref="#bar_m">̅</g></am></abbr> <g ref="#slong">s</g>truben vnd hacke die clein vnd <g ref="#slong">s</g>ude <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> in d<g ref="#inodot">i</g>cker 
+				<lb n="N014"></lb>mylch vnd cloppe czwey ey<g ref="#combuml">̈</g>er ad<g ref="#inodot">i</g>r dru<g ref="#combuml">̈</g> darczu vnd ferbe i<g ref="#slong">s</g>z vnd puluer 
+				<lb n="N015"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z vnd <g ref="#slong">s</g>o du <g ref="#inodot">i</g><g ref="#slong">s</g>z an r<g ref="#inodot">i</g>chten wolle<g ref="#slong">s</g>t <g ref="#slong">s</g>o be<g ref="#slong">s</g>trau<g ref="#combuml">̈</g>we i<g ref="#slong">s</g>z mit etwaz</seg><seg>
+				<lb n="N016"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen ein gebraten 
+				<lb n="N017"></lb>mu<g ref="#combuml">̈</g><g ref="#slong">s</g>z <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m ydel ey<g ref="#combuml">̈</g>er vnd al<g ref="#slong">s</g>o vil <g ref="#slong">s</g>malczes vnde <g ref="#slong">s</g>alczes vnd 
+				<lb n="N018"></lb>mach i<g ref="#slong">s</g>z nit czuhe<g ref="#inodot">i</g><g ref="#slong">s</g>z vnd du <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g>n e<g ref="#inodot">i</g>n panne vnde brade i<g ref="#slong">s</g>z da <g ref="#inodot">i</g>n</seg><seg>
+				<lb n="N019"></lb><hi>W</hi>iltu machen ein 
+				<lb n="N020"></lb><g ref="#slong">s</g>u<g ref="#combuml">̈</g>lcze czu huneren <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m alte hunere vnd br<g ref="#inodot">i</g>che <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> von e<g ref="#inodot">i</g>n
+			
+			<pb n="292r" xml:id="B1_292r"></pb>
+			
+				<lb n="N001"></lb>ander vnd <g ref="#slong">s</g>nde<note xml:lang="de">Lies: &apos;snide&apos;.</note><note xml:lang="en">Read: &apos;snide&apos;.</note> das gebrat dauon al<g ref="#slong">s</g>o daz d<g ref="#inodot">i</g>e bein an ein ander 
+				<lb n="N002"></lb>hefften vnd czuhack daz gebrete vnd du<g ref="#combuml">̈</g> brot <g ref="#slong">s</g>pecke vnd wurcze dar 
+				<lb n="N003"></lb>vnder vnd lege <g ref="#inodot">i</g><g ref="#slong">s</g>z widder an <g ref="#slong">s</g><g ref="#inodot">i</g>n gebey<g ref="#combuml">̈</g>n vnd du d<g ref="#inodot">i</g>e hu<g ref="#combuml">̈</g>t dar ub<g ref="#inodot">i</g>r vnd 
+				<lb n="N004"></lb>heffte <g ref="#slong">s</g><g ref="#inodot">i</g>e czu<g ref="#combuml">̈</g><g ref="#slong">s</g>amen daz <g ref="#slong">s</g><g ref="#inodot">i</g>e <g ref="#slong">s</g><g ref="#inodot">i</g>ch nit <g ref="#slong">s</g>trube vnd <g ref="#slong">s</g>ude i<g ref="#slong">s</g>z auch wol vnde 
+				<lb n="N005"></lb><g ref="#slong">s</g>ubir vnd gy<g ref="#combuml">̈</g>p <g ref="#inodot">i</g><g ref="#slong">s</g>z mit der bru<g ref="#combuml">̈</g>we</seg><seg>
+				<lb n="N006"></lb><hi>W</hi><g ref="#inodot">i</g>ltu <g ref="#slong">s</g>pinferkelen wol vnd <g ref="#slong">s</g>uber braden <g ref="#slong">s</g>o nym ey<g ref="#combuml">̈</g>er in <g ref="#slong">s</g>malcze 
+				<lb n="N007"></lb>geru<g ref="#combuml">̈</g>rt vnd hacke die lungen darvnder vnd wu<g ref="#combuml">̈</g>rcze <g ref="#inodot">i</g><g ref="#slong">s</g>z wol vnd fulle 
+				<lb n="N008"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>z dam<g ref="#inodot">i</g>t vnde erwelle i<g ref="#slong">s</g>z <g ref="#inodot">i</g>n einem ke<g ref="#slong">s</g><g ref="#slong">s</g>el vnd brade <g ref="#inodot">i</g><g ref="#slong">s</g>z dan in e<g ref="#inodot">i</g>nem 
+				<lb n="N009"></lb><g ref="#slong">s</g>pi<g ref="#slong">s</g><g ref="#slong">s</g>e vnd czuch yme ein wor<g ref="#slong">s</g>t nach der lenge dorch den munt Au<g ref="#combuml">̈</g>ch 
+				<lb n="N010"></lb><g ref="#inodot">i</g><g ref="#slong">s</g>t gu<g ref="#combuml">̈</g>t fullen mit wacholder vnd knobelauch der <g ref="#inodot">i</g><g ref="#slong">s</g>z gern ha<g ref="#inodot">i</g>t</seg><seg>
+				<lb n="N011"></lb><hi>W</hi><g ref="#inodot">i</g>ltu machen e<g ref="#inodot">i</g>ne 
+				<lb n="N012"></lb><g ref="#slong">s</g>lehen <g ref="#slong">s</g>ulcze <g ref="#slong">s</g>o ny<g ref="#combuml">̈</g>m czijt<g ref="#inodot">i</g>ge <g ref="#slong">s</g>lehen vnde <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g><note xml:lang="de">Wort fehlt: &apos;vnd sude sii&apos;</note><note xml:lang="en">Word missing: &apos;vnd sude sii&apos;.</note> <g ref="#inodot">i</g>n e<g ref="#inodot">i</g>ner pannen 
+				<lb n="N013"></lb>mit enwenig wins vnd m<g ref="#inodot">i</g>t e<g ref="#slong">s</g>czig vnd mit einer bro<g ref="#slong">s</g>chem brodes 
+				<lb n="N014"></lb>vnd <g ref="#slong">s</g>o i<g ref="#slong">s</g>z ge<g ref="#slong">s</g>oden <g ref="#inodot">i</g><g ref="#slong">s</g>t <g ref="#slong">s</g>o <g ref="#slong">s</g>lage <g ref="#inodot">i</g><g ref="#slong">s</g>z du<g ref="#combuml">̈</g>rch ein duch</seg><seg>
+				<lb n="N015"></lb><hi>A</hi>n vogel ad<g ref="#inodot">i</g>r an hunre <g ref="#slong">s</g>ude rechalter vogel gar wol <g ref="#inodot">i</g>n einer 
+				<lb n="N016"></lb>pannen mit fr<g ref="#inodot">i</g><g ref="#slong">s</g>cher fley<g ref="#combuml">̈</g><g ref="#slong">s</g>che bru<g ref="#combuml">̈</g>wen vnd das <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> dar in erwallen dar 
+				<lb n="N017"></lb>nach roi<g ref="#slong">s</g>te <g ref="#slong">s</g><g ref="#inodot">i</g>e wol <g ref="#inodot">i</g>n <g ref="#slong">s</g>malcze Nu ny<g ref="#combuml">̈</g>m ein <g ref="#slong">s</g>cheffen ad<g ref="#inodot">i</g>r kelberm leber 
+				<lb n="N018"></lb>vnde <g ref="#slong">s</g>ude d<g ref="#inodot">i</g>e vnd <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#slong">s</g><g ref="#inodot">i</g>e garclein mit al<g ref="#slong">s</g>o v<g ref="#inodot">i</g>l brodes vnd gu<g ref="#slong">s</g>z w<g ref="#inodot">i</g>n 
+				<lb n="N019"></lb>ad<g ref="#inodot">i</g>r e<g ref="#slong">s</g>cz<g ref="#inodot">i</g>g ar <g ref="#slong">s</g>ie beyde daran vnd czuge <g ref="#inodot">i</g><g ref="#slong">s</g>z dorch vnd worcz i<g ref="#slong">s</g>z vnde 
+			
+			<pb n="292v" xml:id="B1_292v"></pb>
+			
+				<lb n="N001"></lb>vnd verbe i<g ref="#slong">s</g>z vnd la<g ref="#inodot">i</g><g ref="#slong">s</g>z i<g ref="#slong">s</g>z ewallen vnd g<g ref="#inodot">i</g>p d<g ref="#inodot">i</g>e vogel darin</seg><seg>
+				<lb n="N002"></lb><hi>W</hi><g ref="#inodot">i</g>ltu<g ref="#combuml">̈</g> <g ref="#inodot">i</g><g ref="#slong">s</g>z ab<g ref="#inodot">i</g>r gern <g ref="#slong">s</g>u<g ref="#slong">s</g>ze e<g ref="#slong">s</g>zen vnd <g ref="#slong">s</g>o du ein gut teyl hon<g ref="#inodot">i</g>ges dar
+				<lb n="N003"></lb>vnder nach dinem willen Dar in magi<g ref="#slong">s</g>tu<g ref="#combuml">̈</g> geben rephuner vogelle 
+				<lb n="N004"></lb>czame huner gebraden vnd e<g ref="#inodot">i</g>nen gepra<g ref="#slong">s</g>ten kop e<g ref="#inodot">i</g>n gebraden hirze 
+				<lb n="N005"></lb>leberen ad<g ref="#inodot">i</g>r ander ding</seg><seg>
+				<lb n="N006"></lb><hi>N</hi>im e<g ref="#slong">s</g>zig wy<g ref="#combuml">̈</g>n vnd honig vnd pefferbrot vnd <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z vnder ein 
+				<lb n="N007"></lb>ander vnd <g ref="#slong">s</g>lage i<g ref="#slong">s</g>z du<g ref="#combuml">̈</g>rch vnd mach <g ref="#inodot">i</g><g ref="#slong">s</g>z dunne vnd wurcze <g ref="#inodot">i</g><g ref="#slong">s</g>z vnde 
+				<lb n="N008"></lb>erwelle i<g ref="#slong">s</g>z vnd gib i<g ref="#slong">s</g>z kalt ab du w<g ref="#inodot">i</g>lt N<g ref="#inodot">i</g>m f<g ref="#inodot">i</g><g ref="#slong">s</g>che ad<g ref="#inodot">i</g>r fle<g ref="#inodot">i</g><g ref="#slong">s</g>che ad<g ref="#inodot">i</g>r 
+				<lb n="N009"></lb>wiltbrait ge<g ref="#slong">s</g>odens ad<g ref="#inodot">i</g>r gebradens darczu<g ref="#combuml">̈</g></seg><seg>
+				<lb n="N010"></lb><hi>E</hi>in knobellach galrat czu einer gans Nym ein Junge gans <abbr>v<ex>n</ex>d<ex>e</ex><am><g ref="#combcomma_vnde">̕</g></am></abbr>
+				<lb n="N011"></lb>brade <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> <g ref="#slong">s</g>chon darnach nym knobelauch vnd wy<g ref="#combuml">̈</g><g ref="#slong">s</g>z broit gelijch v<g ref="#inodot">i</g>l 
+				<lb n="N012"></lb>vnd <g ref="#slong">s</g>toi<g ref="#slong">s</g>z das wol vnd du dan wy<g ref="#combuml">̈</g>n e<g ref="#slong">s</g>z<g ref="#inodot">i</g>g dar an vnd honig vnde 
+				<lb n="N013"></lb><g ref="#slong">s</g>lage <g ref="#inodot">i</g><g ref="#slong">s</g>z dorch vorhin vnd magi<g ref="#slong">s</g>t i<g ref="#slong">s</g>z beworczen abe du wilt I<g ref="#slong">s</g>z i<g ref="#slong">s</g>t 
+				<lb n="N014"></lb>ab<g ref="#inodot">i</g>r nit gewonl<g ref="#inodot">i</g>ch</seg><seg>
+				<lb n="N015"></lb><hi>W</hi>ber<note xml:lang="de">Vermutlich ein Fehler: lies &apos;uber&apos;.</note><note xml:lang="en">Probably an error: read &apos;uber&apos;.</note> ein fulle nym <g ref="#slong">s</g>pecke vnd gru<g ref="#combuml">̈</g>ne beren vnde wacholteren 
+				<lb n="N016"></lb>vnd peter<g ref="#slong">s</g><g ref="#inodot">i</g>lige gehack<g ref="#inodot">i</g>t vnd fulle <g ref="#slong">s</g>i<g ref="#jnodot">j</g> mit czwibollen vnd peter 
+				<lb n="N017"></lb><g ref="#slong">s</g><g ref="#inodot">i</g>lgen vnde <g ref="#slong">s</g>peck adir wo mit du wilt</seg><seg>
+				<lb n="N018"></lb><hi>N</hi>ym clein rorlin vnd <g ref="#slong">s</g>nyde d<g ref="#inodot">i</g>e knoppe dar abe vnd czug dar 
+				<lb n="N019"></lb>ub<g ref="#inodot">i</g>r einen <g ref="#slong">s</g>tarken dey<g ref="#combuml">̈</g>g vnd backe <g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#inodot">i</g>n v<g ref="#inodot">i</g>l <g ref="#slong">s</g>malczes vnd czuch 
+				<lb n="N020"></lb>d<g ref="#inodot">i</g>e rorlin daru<g ref="#slong">s</g>z <g ref="#slong">s</g>o w<g ref="#inodot">i</g>rt daz gebacken als <g ref="#inodot">i</g><g ref="#slong">s</g>z pyffen werden hoil vnd
+			
+			<pb n="293r" xml:id="B1_293r"></pb>
+			
+				<lb n="N001"></lb>be<g ref="#slong">s</g>trauwe <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> m<g ref="#inodot">i</g>t czu<g ref="#combuml">̈</g>cker ab du<g ref="#combuml">̈</g> wilt</seg><seg>
+				<lb n="N002"></lb><hi><g ref="#slong">s</g></hi>nyde <g ref="#slong">s</g>enuel<note xml:lang="de">Lies evtl.: &apos;<g ref="#slong">s</g>em<g ref="#inodot">i</g>el&apos;</note><note xml:lang="en">Or read: &apos;<g ref="#slong">s</g>em<g ref="#inodot">i</g>el&apos;</note> eppel clein worffellecht als <g ref="#slong">s</g>pecke vnd brat d<g ref="#inodot">i</g>e <g ref="#inodot">i</g>n 
+				<lb n="N003"></lb><g ref="#slong">s</g>malcze buttern adir oley bi<g ref="#slong">s</g>z <g ref="#inodot">i</g><g ref="#slong">s</g>z brune wirt vnd <g ref="#slong">s</g>trauwe i<g ref="#slong">s</g>z dan 
+				<lb n="N004"></lb>uff mu<g ref="#slong">s</g>z adir bry als gryben Das <g ref="#inodot">i</g><g ref="#slong">s</g>t hobel<g ref="#inodot">i</g>ch <g ref="#inodot">i</g>nder fa<g ref="#slong">s</g>ten</seg><seg>
+				<lb n="N005"></lb><hi>W</hi>iltu einen <g ref="#slong">s</g>u<g ref="#combuml">̈</g>ren kappus 
+				<lb n="N006"></lb>machen <g ref="#slong">s</g>o nym <g ref="#slong">s</g>uren heuen deyg darczu vnd gemalen <g ref="#slong">s</g>enff ad<g ref="#inodot">i</g>r 
+				<lb n="N007"></lb><g ref="#slong">s</g>ude win ad<g ref="#inodot">i</g>r wa<g ref="#slong">s</g><g ref="#slong">s</g>er m<g ref="#inodot">i</g>t wyn<g ref="#slong">s</g>teinen vnd la<g ref="#slong">s</g>z daz lu<g ref="#combuml">̈</g>ter werden vnde 
+				<lb n="N008"></lb>gu<g ref="#slong">s</g>z daz dar vnder mit rowen gehacketen zwybollen</seg><seg>
+				<lb n="N009"></lb><hi>N</hi>ym win vnd honig glijch vil 
+				<lb n="N010"></lb>vnd erwelle <g ref="#inodot">i</g><g ref="#slong">s</g>z vnd <g ref="#slong">s</g>chume das wol darnach nym <g ref="#slong">s</g>lehen dye 
+				<lb n="N011"></lb>wol <abbr>gerey<ex>n</ex><am><g ref="#bar_n">̅</g></am>get</abbr> <g ref="#slong">s</g><g ref="#inodot">i</g>n vnd lege <g ref="#slong">s</g><g ref="#inodot">i</g>e dar in al<g ref="#slong">s</g>o gewu<g ref="#combuml">̈</g>rczit Auch mag<g ref="#inodot">i</g><g ref="#slong">s</g>tu 
+				<lb n="N012"></lb>m<g ref="#inodot">i</g><g ref="#slong">s</g>pelen vnd beren dar in ge<g ref="#slong">s</g>p<g ref="#inodot">i</g>cket geben m<g ref="#inodot">i</g>t wu<g ref="#combuml">̈</g>rczen Vnd nym 
+				<lb n="N013"></lb><g ref="#slong">s</g>o v<g ref="#inodot">i</g>l du an r<g ref="#inodot">i</g>chte<g ref="#slong">s</g>t So bl<g ref="#inodot">i</g>bet dem gewurcziten <g ref="#slong">s</g><g ref="#inodot">i</g>n crafft</seg><seg>
+				<lb n="N014"></lb><hi>d</hi>u mag<g ref="#inodot">i</g><g ref="#slong">s</g>t auch machen 
+				<lb n="N015"></lb><g ref="#slong">s</g>als von pet<g ref="#inodot">i</g>r<g ref="#slong">s</g><g ref="#inodot">i</g>ll<g ref="#inodot">i</g>gen m<g ref="#inodot">i</g>t ruckem brode vnd dorg ge<g ref="#slong">s</g>lagen 
+				<lb n="N016"></lb>m<g ref="#inodot">i</g>t e<g ref="#slong">s</g>zige d<g ref="#inodot">i</g>e <g ref="#slong">s</g>al<g ref="#slong">s</g>e <g ref="#inodot">i</g><g ref="#slong">s</g>t gu<g ref="#combuml">̈</g>t czu e<g ref="#inodot">i</g>nem braden</seg><seg>
+				<lb n="N017"></lb><hi>V</hi>on czyd<g ref="#inodot">i</g>gen <g ref="#slong">s</g>lehen mach auch al<g ref="#slong">s</g>o ein <g ref="#slong">s</g>alcze von muleberen 
+				<lb n="N018"></lb>mach auch al<g ref="#slong">s</g>o e<g ref="#inodot">i</g>n <g ref="#slong">s</g>alcze <g ref="#slong">s</g>ude <g ref="#slong">s</g><g ref="#inodot">i</g><g ref="#jnodot">j</g> mit w<g ref="#inodot">i</g>n vnd mit honig vnde 
+				<lb n="N019"></lb>mit e<g ref="#slong">s</g>z<g ref="#inodot">i</g>ge vnd m<g ref="#inodot">i</g>t brode vnde <g ref="#slong">s</g>lage i<g ref="#slong">s</g>z dorg das i<g ref="#slong">s</g>z dicke werde als 
+				<lb n="N020"></lb>ein latwerge vnd worcze <g ref="#inodot">i</g><g ref="#slong">s</g>z vnd <g ref="#slong">s</g>lage i<g ref="#slong">s</g>z uff ein bret daz <g ref="#inodot">i</g><g ref="#slong">s</g>z dru<g ref="#combuml">̈</g>cken 
+				<lb n="N021"></lb>werde vnde <g ref="#slong">s</g>nde<note xml:lang="de">Lies: &apos;snide&apos;.</note><note xml:lang="en">Read &apos;snide&apos;.</note> i<g ref="#slong">s</g>z vnd wan du <g ref="#inodot">i</g><g ref="#slong">s</g>z geben w<g ref="#inodot">i</g>lt <g ref="#slong">s</g>o czu<g ref="#combuml">̈</g> drybe <g ref="#inodot">i</g><g ref="#slong">s</g>z mit 
+				<lb n="N022"></lb>warmem win</seg><seg>
+			
+			<pb n="293v" xml:id="B1_293v"></pb>
+			
+				<lb n="N001"></lb><hi>M</hi>ach aber ein forme ub<g ref="#inodot">i</g>r e<g ref="#inodot">i</g>n model w<g ref="#inodot">i</g>e du w<g ref="#inodot">i</g>lt u<g ref="#slong">s</g>z e<g ref="#inodot">i</g>nem dey 
+				<lb n="N002"></lb>ge von eyeren vnd backe den enwen<g ref="#inodot">i</g>g uff e<g ref="#inodot">i</g>nem breyden d<g ref="#inodot">i</g>ng 
+				<lb n="N003"></lb><g ref="#inodot">i</g>n e<g ref="#inodot">i</g>nem oben das die forme der ma<g ref="#slong">s</g>z du haben w<g ref="#inodot">i</g>lt hart werde 
+				<lb n="N004"></lb>dan du das widder heru<g ref="#combuml">̈</g><g ref="#slong">s</g>z dan nym ein wol ge<g ref="#slong">s</g>oten czur<g ref="#slong">s</g>to<g ref="#slong">s</g>zen 
+				<lb n="N005"></lb>hune vnd du dar <g ref="#inodot">i</g>n ey<g ref="#combuml">̈</g>er wurcze vnd hon<g ref="#inodot">i</g>g vnd <g ref="#slong">s</g>lag das alles 
+				<lb n="N006"></lb>dorch vnd du ye in ein forme als man<g ref="#inodot">i</g>ch du mach<g ref="#inodot">i</g><g ref="#slong">s</g>t e<g ref="#inodot">i</g>nen leffel 
+				<lb n="N007"></lb>vol vnd <g ref="#slong">s</g>ecze d<g ref="#inodot">i</g>e w<g ref="#inodot">i</g>dder in den offen <g ref="#slong">s</g>o wirt das uff gen vnde w<g ref="#inodot">i</g>rt 
+				<lb n="N008"></lb>e<g ref="#inodot">i</g>n hoffelich e<g ref="#slong">s</g><g ref="#slong">s</g>en</seg><seg>
+				<lb n="N009"></lb><hi>N</hi>ym v<g ref="#inodot">i</g>gen winbern vnde honig hacke <g ref="#inodot">i</g><g ref="#slong">s</g>z vnder ein ander myt 
+				<lb n="N010"></lb>wu<g ref="#combuml">̈</g>rczen vnde guden dingen vnd du<g ref="#combuml">̈</g> i<g ref="#slong">s</g>z in eppel vnde heffte <g ref="#inodot">i</g><g ref="#slong">s</g>z m<g ref="#inodot">i</g>t 
+				<lb n="N011"></lb>eime hulczen <g ref="#slong">s</g>pi<g ref="#slong">s</g>gin czu <g ref="#slong">s</g>amen vnd backe <g ref="#inodot">i</g><g ref="#slong">s</g>z in eime degel m<g ref="#inodot">i</g>t win 
+				<lb n="N012"></lb>das wirt houelich</seg><seg>
+				<lb n="N013"></lb><hi><g ref="#slong">s</g></hi>lag<note xml:lang="de">Kleines Schaft-s, als Platzhalter für die Initiale eingezeichnet, noch zu sehen.</note><note xml:lang="en">Small long-s as placeholder still visible.</note> ein ge<g ref="#slong">s</g>oten hyrn myt eyeren vnd w<g ref="#inodot">i</g><g ref="#slong">s</g><g ref="#slong">s</g>em brode dorch ein duch 
+				<lb n="N014"></lb>vnd <g ref="#slong">s</g>ude daz m<g ref="#inodot">i</g>t fey<g ref="#combuml">̈</g><g ref="#slong">s</g>ter bruwe <g ref="#slong">s</g>o wirt <g ref="#inodot">i</g><g ref="#slong">s</g>z ein hyrn mu<g ref="#slong">s</g>z</seg><seg>
+				<lb n="N015"></lb><hi>N</hi>ym k<g ref="#inodot">i</g>r<g ref="#slong">s</g>en ad<g ref="#inodot">i</g>r <g ref="#slong">s</g>lehen my<g ref="#slong">s</g>pelen ad<g ref="#inodot">i</g>r waz von <g ref="#slong">s</g>tein ob<g ref="#inodot">i</g><g ref="#slong">s</g>ze i<g ref="#slong">s</g>t 
+				<lb n="N016"></lb>vnd <g ref="#slong">s</g>lag i<g ref="#slong">s</g>z durch vnd brenge ein wen<g ref="#inodot">i</g>g hon<g ref="#inodot">i</g>ges dar in vnd du 
+				<lb n="N017"></lb>i<g ref="#slong">s</g>z czu<g ref="#combuml">̈</g> dem fu<g ref="#combuml">̈</g>re <g ref="#inodot">i</g>n einen haffen vnd lai<g ref="#slong">s</g>z i<g ref="#slong">s</g>z dicke werden <g ref="#slong">s</g>o wyrt 
+				<lb n="N018"></lb>von yderley e<g ref="#inodot">i</g>n be<g ref="#slong">s</g>under gut e<g ref="#slong">s</g>zen</seg><seg>
+				<lb n="N019"></lb><supplied reason="missing"><hi><g ref="#slong">s</g></hi></supplied>lag<note xml:lang="de">Kleines Schaft-s, als Platzhalter für die Initiale eingezeichnet, noch zu sehen. Initiale fehlt.</note><note xml:lang="en">Small long-s as placeholder still visible. Initial is missing.</note> erperen dorch m<g ref="#inodot">i</g>t w<g ref="#inodot">i</g><g ref="#slong">s</g>zem brode vnd mit honige vnde mit 
+				<lb n="N020"></lb>wu<g ref="#combuml">̈</g>rczen vnde mit e<g ref="#slong">s</g>zige daz i<g ref="#slong">s</g>t <g ref="#slong">s</g>elczen</seg><seg>
+			
+			<pb n="294r" xml:id="B1_294r"></pb>
+			
+				<lb n="N001"></lb><hi>e</hi>in gebackens von <g ref="#slong">s</g>ieben farben be<g ref="#slong">s</g>trijch e<g ref="#inodot">i</g>n panne mit <g ref="#slong">s</g>malcz 
+				<lb n="N002"></lb>vnd <g ref="#slong">s</g>lag das wij<g ref="#slong">s</g>z von eyeren dar in daz d<g ref="#inodot">i</g>e nit burnen ane 
+				<lb n="N003"></lb>vnd ferbe ein ygl<g ref="#inodot">i</g>chs eyes wy<g ref="#slong">s</g>z mit e<g ref="#inodot">i</g>nerley farben w<g ref="#inodot">i</g>lch du w<g ref="#inodot">i</g>lt vnd 
+				<lb n="N004"></lb>wan du<g ref="#combuml">̈</g> dan al<g ref="#slong">s</g>o gebecke<g ref="#slong">s</g>t als v<g ref="#inodot">i</g>l du w<g ref="#inodot">i</g>lt <g ref="#slong">s</g>o lege dan ye e<g ref="#inodot">i</g>ns uff 
+				<lb n="N005"></lb>das ander vnd be<g ref="#slong">s</g>trijch d<g ref="#inodot">i</g>e ende al vmb m<g ref="#inodot">i</g>t eime eyer deygel<g ref="#inodot">i</g>n 
+				<lb n="N006"></lb>vnd lege yne dan w<g ref="#inodot">i</g>dder ind<g ref="#inodot">i</g>e panne m<g ref="#inodot">i</g>t <g ref="#slong">s</g>malcze <g ref="#slong">s</g>o w<g ref="#inodot">i</g><g ref="#slong">s</g>t <g ref="#inodot">i</g><g ref="#slong">s</g>z czu 
+				<lb n="N007"></lb><g ref="#slong">s</g>amen vnd i<g ref="#slong">s</g>t houel<g ref="#inodot">i</g>ch</seg><seg>
+				<lb n="N008"></lb><hi>N</hi>ym einen erwelten fi<g ref="#slong">s</g>che bij drin <g ref="#slong">s</g>tucken gro<g ref="#slong">s</g>z vnd das du 
+				<lb n="N009"></lb>w<g ref="#inodot">i</g>lt ge<g ref="#slong">s</g>oden hain das bewint mit ey<g ref="#combuml">̈</g>me duchelin <g ref="#inodot">i</g>n e<g ref="#slong">s</g>cz<g ref="#inodot">i</g>g ge
+				<lb n="N010"></lb>neczet vnd lege den v<g ref="#inodot">i</g><g ref="#slong">s</g>ch uff einen roi<g ref="#slong">s</g>t vnd begu<g ref="#combuml">̈</g><g ref="#slong">s</g>z das ander <g ref="#slong">s</g>tuck 
+				<lb n="N011"></lb>mit <g ref="#slong">s</g>malcze vnd du e<g ref="#inodot">i</g>n melebly<g ref="#combuml">̈</g> dar uff daz dritte laz <g ref="#slong">s</g>u<g ref="#slong">s</g>t braden</seg><seg>
+				<lb n="N012"></lb><hi>N</hi>ym gehack<g ref="#inodot">i</g>t dru<g ref="#combuml">̈</g>ben 
+				<lb n="N013"></lb>czwey adir dru<g ref="#combuml">̈</g> ey<g ref="#combuml">̈</g>er darczu<g ref="#combuml">̈</g> gecloppet vnd <g ref="#slong">s</g>ude i<g ref="#slong">s</g>z in dicker 
+				<lb n="N014"></lb>my<g ref="#combuml">̈</g>lch verbe i<g ref="#slong">s</g>z vnd <g ref="#slong">s</g>trau<g ref="#combuml">̈</g>we wu<g ref="#combuml">̈</g>rcze daruff</seg><seg>
+				<lb n="N015"></lb><supplied reason="missing"><hi><g ref="#slong">s</g></hi></supplied>to<g ref="#slong">s</g>z<note xml:lang="de">Kleines Schaft-s, als Platzhalter für die Initiale eingezeichnet, noch zu sehen.</note><note xml:lang="en">Small long-s as placeholder still visible.</note> knobelauch peffer <g ref="#slong">s</g>pecke wecholter vnde ein bere my<g ref="#combuml">̈</g>t 
+				<lb n="N016"></lb>enwenig brodes vnd tru<g ref="#combuml">̈</g>ben vnd fulle da mit d<g ref="#inodot">i</g>e gan<g ref="#slong">s</g>z</seg><seg>
+				<lb n="N017"></lb><hi>e</hi>in hoffel<g ref="#inodot">i</g>chs gebackens 
+				<lb n="N018"></lb>mach ub<g ref="#inodot">i</g>r ein forme ub<g ref="#inodot">i</g>r ein model ub<g ref="#inodot">i</g>r ein <g ref="#slong">s</g>chu<g ref="#slong">s</g><g ref="#slong">s</g>el adir 
+				<lb n="N019"></lb>becher ad<g ref="#inodot">i</g>r waz du gern habi<g ref="#slong">s</g>t u<g ref="#slong">s</g>z einem deyge von eyeren das 
+				<lb n="N020"></lb>den in einem ke<g ref="#slong">s</g><g ref="#slong">s</g>in den <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z czweckly <g ref="#inodot">i</g>ndas <del>?</del> gebacken dan <g ref="#slong">s</g>o 
+				<lb n="N021"></lb>du rorlin uff das czw<g ref="#inodot">i</g>cklyn vnd be<g ref="#slong">s</g>tecke <g ref="#inodot">i</g><g ref="#slong">s</g>z allenthalben vnd du			
+
+			<pb n="294v" xml:id="B1_294v"></pb>
+			
+				<lb n="N001"></lb>prumen ab was du w<g ref="#inodot">i</g>lt in das geku<g ref="#combuml">̈</g>ch</seg><seg>
+				<lb n="N002"></lb><hi>N</hi>ym baumnu<g ref="#slong">s</g>z d<g ref="#inodot">i</g>e wyl d<g ref="#inodot">i</g>e <g ref="#slong">s</g>chalen nit vahent an czu harten 
+				<lb n="N003"></lb>vnd dorch <g ref="#slong">s</g>tich <g ref="#slong">s</g><g ref="#inodot">i</g>e mit einre <g ref="#slong">s</g>ulen vnd lege <g ref="#slong">s</g><g ref="#inodot">i</g>e inge<g ref="#slong">s</g>alczen wa<g ref="#slong">s</g><g ref="#slong">s</g>er 
+				<lb n="N004"></lb>viij tage So czuhet i<g ref="#slong">s</g>z yme die bitterkeit u<g ref="#slong">s</g>z dar nach we<g ref="#slong">s</g>che <g ref="#slong">s</g>ie 
+				<lb n="N005"></lb><g ref="#slong">s</g>uber vnd <g ref="#slong">s</g>ude <g ref="#slong">s</g>ie mit win vnd honig garwol be<g ref="#slong">s</g>trau<g ref="#combuml">̈</g>we <g ref="#slong">s</g>ij mit 
+				<lb n="N006"></lb>worczen vnde wu<g ref="#combuml">̈</g>rcze d<g ref="#inodot">i</g>e bruwe auch vnd halt <g ref="#inodot">i</g><g ref="#slong">s</g>z inder bru<g ref="#combuml">̈</g>we 
+				<lb n="N007"></lb><g ref="#inodot">i</g>n eim gle<g ref="#slong">s</g>en ge<g ref="#slong">s</g>ch<g ref="#inodot">i</g>rre al<g ref="#slong">s</g>o das die bruwe d<g ref="#inodot">i</g>e nu<g ref="#combuml">̈</g><g ref="#slong">s</g>ze bedecken das 
+				<lb n="N008"></lb><g ref="#slong">s</g>ij nit <abbr><g ref="#slong">s</g>chy<ex>m</ex><am><g ref="#bar_m">̅</g></am>melich</abbr> werden Al<g ref="#slong">s</g>o bewu<g ref="#combuml">̈</g>rcze m<g ref="#inodot">i</g>t mu<g ref="#combuml">̈</g><g ref="#slong">s</g>caden kanel ad<g ref="#inodot">i</g>r 
+				<lb n="N009"></lb><abbr>czy<ex>m</ex><am><g ref="#bar_m">̅</g></am>menry<g ref="#combuml">̈</g>nden</abbr> adir ander <g ref="#slong">s</g>u<g ref="#slong">s</g>t wu<g ref="#combuml">̈</g>rcze</seg><seg>
+				<lb n="N010"></lb><hi>M</hi>ntphach<note xml:lang="de">Lies: &apos;Entphach&apos;.</note><note xml:lang="en">Read: &apos;Entphach&apos;.</note> meydau<g ref="#combuml">̈</g>we m<g ref="#inodot">i</g>t eime l<g ref="#inodot">i</g>lachen vnd lege peterlyn <g ref="#slong">s</g>a 
+				<lb n="N011"></lb>men dar in ein nacht ad<g ref="#inodot">i</g>r einen dag vnd bey<g ref="#combuml">̈</g><g ref="#slong">s</g>z y<g ref="#combuml">̈</g>n dar in dan <g ref="#slong">s</g>o 
+				<lb n="N012"></lb>nym bonen vnd <g ref="#slong">s</g>to<g ref="#inodot">i</g><g ref="#slong">s</g>z <g ref="#slong">s</g>ie czu pu<g ref="#combuml">̈</g>luer lege daz pu<g ref="#combuml">̈</g>luer war du wilt 
+				<lb n="N013"></lb>vnd werff den peter<g ref="#slong">s</g>el<g ref="#inodot">i</g>gen <g ref="#slong">s</g>amen dar in <g ref="#slong">s</g>o wy<g ref="#combuml">̈</g><g ref="#slong">s</g>t er</seg><seg>
+				<lb n="N014"></lb><handShift></handShift><note xml:lang="de">Text von anderer Hand.</note><note xml:lang="en">Written by different hand.</note> Das pet<g ref="#inodot">i</g>rl<g ref="#inodot">i</g>n wa<g ref="#slong">s</g>z von <g ref="#slong">s</g>tunt 
+				<lb n="N015"></lb>N<g ref="#inodot">i</g>m gebrantten win vnd lege peterl<g ref="#inodot">i</g>n <g ref="#slong">s</g>amen dar in dry<g ref="#combuml">̈</g> tag 
+				<lb n="N016"></lb>vnd <g ref="#slong">s</g>ehe den <g ref="#slong">s</g>amen <g ref="#inodot">i</g>n hei<g ref="#slong">s</g>z e<g ref="#slong">s</g>ze <abbr>ad<ex>ir</ex><am><g ref="#combcomma_ir">̕</g></am></abbr> fe<g ref="#inodot">i</g><g ref="#slong">s</g>t erde</seg>
+			
+		</ab></body>
+  </text>
+</TEI>

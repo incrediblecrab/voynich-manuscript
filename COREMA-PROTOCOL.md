@@ -18,3 +18,18 @@ Registered December 1, 2026, 11:15 a.m., before any CoReMA text was extracted or
 - Both are reported with the number of eligible manuscripts and their dates.
 
 **Limits.** German, not Latin or Romance. CoReMA covers cookery, not medical receptaria. The model-made encoding repairs affect only how abbreviation marks are represented, which is part of what this test measures.
+
+## Result
+
+Run December 1, 2026, 11:20 a.m. All 59 CoReMA TEI files were downloaded and extracted by [scripts/corema_extract.py](scripts/corema_extract.py), drafted by a Copilot worker from a fixed brief and checked here by its output. A sample of the diplomatic layer, read before measurement, shows abbreviation marks as written and no expansions, for example `gesoten̅`, `v̕dewet` and `It̅m`. Some manuscripts are dietetic rather than strictly culinary, such as Augsburg Cod. III.1.2°43, which cites Avicenna. Coupling by [scripts/corema_coupling.py](scripts/corema_coupling.py). [Per-manuscript values](data/index/corema-coupling.csv) · [extracted texts and metadata](data/controls/corema/extracted/).
+
+**39 of 59 manuscripts** had at least 2,000 within-line edge pairs.
+
+| | Raw bits | Normalized | Top-pair share |
+|---|---:|---:|---:|
+| Highest CoReMA values | 0.252 (Basel, Cod. D II 30) | 0.065 (same) | 0.164 (Berlin, Ms. germ. fol., c. 1445, `o`→`n`) |
+| MS 408 Currier B, registered grid | 0.20–0.30 | 0.084–0.112 | 0.47 (`y`→`q`) |
+
+**Size: not reached.** No manuscript reaches 0.084 normalized; the highest is 0.065. **Shape: not reached.** No manuscript's top pair carries more than 16% of its coupling.
+
+**Reading.** German recipe manuscripts written in the 15th century, with their own spelling and abbreviation marks, couple adjacent words as strongly as Currier B in **raw** bits: 0.23–0.25 for the Basel, Brixen (about 1430–40) and Heidelberg (1482–86) books. Their larger graphemic alphabet keeps their **normalized** coupling well below it. None concentrates its coupling in one junction. Combined with the English recipe editions, which reach Currier B's normalized range but are edition texts with fewer distinct signs, the result is consistent. Recipe writing produces strong word-to-word coupling. No recipe text tested produces Currier B's combination of high coupling per available sign and a single dominant junction. The `-y` | `q-` junction remains the specific thing to explain.
