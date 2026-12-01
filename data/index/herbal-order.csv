@@ -1,0 +1,5 @@
+text,statistic,same_pairs,pairs,null_mean_same_pairs,p_one_sided
+MS408-ZL-herbal,S1,11,36,10.4478,0.4831516848315168
+MS408-ZL-herbal,S2,6,36,8.7372,0.9199080091990801
+calibration-alphabetical,first letter,115,125,7.7141,9.999000099990002e-05
+calibration-random,first letter,10,125,7.6914,0.23697630236976303

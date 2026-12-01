@@ -1,0 +1,499 @@
+group,text,language,century,version,edge_pairs,coupling_bits,coupling_normalized,final_orphan_excess,initial_orphan_excess
+MS408,ZL Currier A,,,EVA letters,5841,0.11412,0.04210,0.12671,0.11887
+MS408,ZL Currier A,,,glyph units,5841,0.11983,0.04418,0.13203,0.12969
+MS408,ZL Currier B,,,EVA letters,16524,0.25084,0.11129,0.12937,0.15070
+MS408,ZL Currier B,,,glyph units,16524,0.25285,0.11200,0.14481,0.15081
+nonsense,Gaskell-Bowern pooled,,,letters,8415,0.03442,0.00808,0.05704,0.09071
+cipher,Naibbe Pliny ciphertext,,,letters,33701,0.00114,0.00046,-0.04554,-0.00554
+CATMuS,"Aarau, Aargauer Kantonsbibliothek, MsWettF 15",Latin,13,G,3093,0.16180,0.02998,0.12347,0.07230
+CATMuS,"Aarau, Aargauer Kantonsbibliothek, MsWettF 15",Latin,13,L,2716,0.04362,0.01159,0.11383,0.07200
+CATMuS,"Arras, Médiathèque de l'Abbaye Saint-Vaast - 315 (CGM 861)",Latin,14,G,2047,0.02708,0.00595,0.12193,0.06976
+CATMuS,"Arras, Médiathèque de l'Abbaye Saint-Vaast - 315 (CGM 861)",Latin,14,L,1969,,,0.10666,0.06766
+CATMuS,"Auxerre, Archives départementales de l'Yonne - H 2404",Latin,13,G,165,,,,
+CATMuS,"Auxerre, Archives départementales de l'Yonne - H 2404",Latin,13,L,157,,,,
+CATMuS,"Berlin, Staatsbibliothek, Germ. Oct. 511",Latin,15,G,114,,,,
+CATMuS,"Berlin, Staatsbibliothek, Germ. Oct. 511",Latin,15,L,114,,,,
+CATMuS,"Berlin, Staatsbibliothek, Hdschr. 25",Latin,15,G,705,,,,
+CATMuS,"Berlin, Staatsbibliothek, Hdschr. 25",Latin,15,L,696,,,,
+CATMuS,"Bern, Burgerbibliothek, 354",French,14,G,1073,,,,
+CATMuS,"Bern, Burgerbibliothek, 354",French,14,L,1009,,,,
+CATMuS,"Brussels, KBR, 1805",Middle Dutch,14,G,8185,0.09445,0.02449,0.12921,0.03104
+CATMuS,"Brussels, KBR, 1805",Middle Dutch,14,L,8185,0.04636,0.01563,0.12240,0.02307
+CATMuS,"Brussels, KBR, 2485",Middle Dutch,14,G,16699,0.08551,0.02563,0.13593,0.04293
+CATMuS,"Brussels, KBR, 2485",Middle Dutch,14,L,16691,0.06849,0.02604,0.14359,0.04675
+CATMuS,"Brussels, KBR, 2849-51",Middle Dutch,14,G,17175,0.09349,0.02387,0.11470,0.05570
+CATMuS,"Brussels, KBR, 2849-51",Middle Dutch,14,L,17175,0.04054,0.01342,0.11965,0.05848
+CATMuS,"Brussels, KBR, 2905",Middle Dutch,14,G,2362,0.06491,0.01677,0.17905,0.09255
+CATMuS,"Brussels, KBR, 2905",Middle Dutch,14,L,2362,0.03258,0.01080,0.18321,0.09521
+CATMuS,"Brussels, KBR, 2979",Middle Dutch,14,G,183,,,,
+CATMuS,"Brussels, KBR, 2979",Middle Dutch,14,L,183,,,,
+CATMuS,"Brussels, KBR, 3091",Middle Dutch,14,G,1883,,,,
+CATMuS,"Brussels, KBR, 3091",Middle Dutch,14,L,1883,,,,
+CATMuS,"Brussels, KBR, 3093-95",Middle Dutch,14,G,30438,0.06097,0.01574,0.09520,0.04937
+CATMuS,"Brussels, KBR, 3093-95",Middle Dutch,14,L,30426,0.02002,0.00665,0.08852,0.05019
+CATMuS,"Brussels, KBR, 394-98",Middle Dutch,14,G,3326,0.07344,0.02316,0.19077,0.03910
+CATMuS,"Brussels, KBR, 394-98",Middle Dutch,14,L,3326,0.05931,0.02228,0.18935,0.03585
+CATMuS,"Bruxelles, KBR, 9232",French,15,G,7339,0.04974,0.01608,0.09071,0.08755
+CATMuS,"Bruxelles, KBR, 9232",French,15,L,7335,0.04872,0.01572,0.09037,0.09837
+CATMuS,"Cambridge, Corpus Christi College, MS 165",Latin,16,G,1248,,,,
+CATMuS,"Cambridge, Corpus Christi College, MS 165",Latin,16,L,1241,,,,
+CATMuS,"Cambridge, Corpus Christi College, MS 236",Latin,13,G,973,,,,
+CATMuS,"Cambridge, Corpus Christi College, MS 236",Latin,13,L,957,,,,
+CATMuS,"Cambridge, Corpus Christi College, MS 29",Latin,13,G,7057,0.05269,0.01053,0.15212,0.09528
+CATMuS,"Cambridge, Corpus Christi College, MS 29",Latin,13,L,6448,0.01495,0.00400,0.13914,0.09514
+CATMuS,"Cambridge, University Library, MS Ff.1.28",Latin,14,G,614,,,,
+CATMuS,"Cambridge, University Library, MS Ff.1.28",Latin,14,L,589,,,,
+CATMuS,"Cambridge, University Library, ms. Add. 3020",Latin,14,G,1172,,,,
+CATMuS,"Cambridge, University Library, ms. Add. 3020",Latin,14,L,1130,,,,
+CATMuS,"Cambridge. Harvard University Library, MS Typ 316",Italian,15,G,1154,,,,
+CATMuS,"Cambridge. Harvard University Library, MS Typ 316",Italian,15,L,1151,,,,
+CATMuS,"Cologne, Bodmer, 168",French,13,G,12625,0.13459,0.03653,0.21333,-0.12184
+CATMuS,"Cologne, Bodmer, 168",French,13,L,12622,0.11819,0.03320,0.23122,-0.11828
+CATMuS,"Cologny-Geneve, Fondation Martin Bodmer, Cod. Bodmer 55",Italian,14,G,702,,,,
+CATMuS,"Cologny-Geneve, Fondation Martin Bodmer, Cod. Bodmer 55",Italian,14,L,679,,,,
+CATMuS,"Dublin, Library of Trinity College Dublin, ms. 524",Latin,13,G,1420,,,,
+CATMuS,"Dublin, Library of Trinity College Dublin, ms. 524",Latin,13,L,1249,,,,
+CATMuS,"Edimburgh, National Library of Scotland, Adv. ms. 34.5.3",Latin,14,G,1929,,,,
+CATMuS,"Edimburgh, National Library of Scotland, Adv. ms. 34.5.3",Latin,14,L,1691,,,,
+CATMuS,"Florence, BNCF, Conventi Soppressi C.III.1262",Italian,14,G,3557,0.08134,0.02658,0.48473,-0.05094
+CATMuS,"Florence, BNCF, Conventi Soppressi C.III.1262",Italian,14,L,3348,0.05343,0.01943,0.48519,-0.03448
+CATMuS,"Florence, BNCF, Palatino 343",Italian,15,G,2150,0.12773,0.03677,0.50182,-0.08468
+CATMuS,"Florence, BNCF, Palatino 343",Italian,15,L,2024,0.08754,0.02782,0.48031,-0.07769
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 33.31",Latin,14,G,1065,,,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 33.31",Latin,14,L,1046,,,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 39.34",Latin,15,G,636,,,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 39.34",Latin,15,L,633,,,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 40.25",Italian,14,G,2283,0.06818,0.02193,0.45900,-0.04933
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 40.25",Italian,14,L,2247,0.06153,0.02097,0.45453,-0.05330
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.08",Latin,15,G,2725,0.04720,0.01101,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.08",Latin,15,L,2609,0.01647,0.00477,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.09",Latin,15,G,1141,,,,
+CATMuS,"Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.09",Latin,15,L,1113,,,,
+CATMuS,"Ghent, UL, 941",Middle Dutch,14,G,11396,0.03237,0.00940,0.16958,0.02374
+CATMuS,"Ghent, UL, 941",Middle Dutch,14,L,11396,0.02241,0.00778,0.16385,0.03035
+CATMuS,"Ghent, UL, HS.0011",Latin,16,G,4554,0.03610,0.00930,0.11035,0.11269
+CATMuS,"Ghent, UL, HS.0011",Latin,16,L,4478,0.03166,0.00890,0.10660,0.11326
+CATMuS,"Graz, Universitätsbibliothek, Ms. 1265",Latin,13,G,6565,0.10622,0.02236,0.15824,0.11624
+CATMuS,"Graz, Universitätsbibliothek, Ms. 1265",Latin,13,L,5981,0.02287,0.00641,0.14533,0.09316
+CATMuS,"Leipzig, Universitäts Bibliothek Leipzig, Ms 758",Latin,14,G,3857,0.05773,0.01415,0.16545,0.15561
+CATMuS,"Leipzig, Universitäts Bibliothek Leipzig, Ms 758",Latin,14,L,3647,0.02825,0.00796,0.16126,0.15009
+CATMuS,"London, British Library, Harley MS 3041",Occitan,14,G,387,,,,
+CATMuS,"London, British Library, Harley MS 3041",Occitan,14,L,386,,,,
+CATMuS,"London, British Library, Harley MS 7403 ",Occitan,14,G,772,,,,
+CATMuS,"London, British Library, Harley MS 7403 ",Occitan,14,L,769,,,,
+CATMuS,"London, British Library, Nero E VI",Latin,15,G,10354,0.20088,0.04540,0.09268,0.09435
+CATMuS,"London, British Library, Nero E VI",Latin,15,L,9225,0.08648,0.02341,0.08413,0.09129
+CATMuS,"Madrid, BNE, Inc. 901",Castilian,15,G,32351,0.06761,0.02072,0.02798,0.07548
+CATMuS,"Madrid, BNE, Inc. 901",Castilian,15,L,31266,0.05558,0.01852,0.02780,0.07180
+CATMuS,"Madrid, BNE, MSS. 12732",Castilian,14,G,494,,,,
+CATMuS,"Madrid, BNE, MSS. 12732",Castilian,14,L,470,,,,
+CATMuS,"Madrid, BNE, MSS. 3995",Castilian,15,G,1058,,,,
+CATMuS,"Madrid, BNE, MSS. 3995",Castilian,15,L,983,,,,
+CATMuS,"Madrid, BNE, MSS. 6406",Castilian,14,G,297,,,,
+CATMuS,"Madrid, BNE, MSS. 6406",Castilian,14,L,269,,,,
+CATMuS,"Madrid, BNE, ms. 4183",Castilian,15,G,427,,,,
+CATMuS,"Madrid, BNE, ms. 4183",Castilian,15,L,412,,,,
+CATMuS,"Madrid, Biblioteca Real, ms. II/215",Castilian,15,G,1606,,,0.14170,0.17470
+CATMuS,"Madrid, Biblioteca Real, ms. II/215",Castilian,15,L,1542,,,0.15271,0.17521
+CATMuS,"Madrid, Fundación Lázaro Galdiano, mss 289",Castilian,15,G,32490,0.07635,0.02363,0.05270,0.04987
+CATMuS,"Madrid, Fundación Lázaro Galdiano, mss 289",Castilian,15,L,30938,0.05574,0.01803,0.04971,0.04488
+CATMuS,"Madrid, Instituto Valencia de don Juan, 2.6.I.5",Castilian,15,G,1860,,,0.15465,0.14198
+CATMuS,"Madrid, Instituto Valencia de don Juan, 2.6.I.5",Castilian,15,L,1772,,,0.15059,0.13626
+CATMuS,"Milano, BT, Triv. 1080",Italian,14,G,2282,0.10082,0.03278,0.50728,-0.03838
+CATMuS,"Milano, BT, Triv. 1080",Italian,14,L,2156,0.07378,0.02614,0.49029,-0.04354
+CATMuS,"Munich, Bayerische Staatsbibliothek, CLM 13027",Latin,13,G,5830,0.09377,0.01878,0.09215,0.14882
+CATMuS,"Munich, Bayerische Staatsbibliothek, CLM 13027",Latin,13,L,5182,0.02003,0.00545,0.07561,0.12295
+CATMuS,"Mâcon, Archives de Saône et Loire, G 443",Latin,13,G,1080,,,,
+CATMuS,"Mâcon, Archives de Saône et Loire, G 443",Latin,13,L,1019,,,,
+CATMuS,"Nice, AM, AA 1/04",Latin,13,G,133,,,,
+CATMuS,"Nice, AM, AA 1/04",Latin,13,L,121,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Canon. Ital. 160",Italian,15,G,877,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Canon. Ital. 160",Italian,15,L,856,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Canon. Ital. 260",Italian,15,G,2727,0.10942,0.03957,0.12079,0.08246
+CATMuS,"Oxford, Bodleian Library, MS. Canon. Ital. 260",Italian,15,L,2721,0.08353,0.03201,0.11983,0.08250
+CATMuS,"Oxford, Bodleian Library, MS. Canon. Ital. 49",Italian,15,G,1054,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Canon. Ital. 49",Italian,15,L,1023,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Digby 94",Italian,15,G,1906,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Digby 94",Italian,15,L,1793,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Rawl. B. 499",Latin,16,G,737,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Rawl. B. 499",Latin,16,L,721,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Span. d. 1",Castilian,15,G,112,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Span. d. 1",Castilian,15,L,110,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Span. d. 2/1",Castilian,15,G,245,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Span. d. 2/1",Castilian,15,L,233,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Top. Glouc. d. 2",Latin,16,G,1396,,,,
+CATMuS,"Oxford, Bodleian Library, MS. Top. Glouc. d. 2",Latin,16,L,1350,,,,
+CATMuS,"Oxford, Christ Church Archives, D&C VI.1",Latin,14,G,1594,,,,
+CATMuS,"Oxford, Christ Church Archives, D&C VI.1",Latin,14,L,1442,,,,
+CATMuS,"Paris, Archives nationales, LL 106B",Latin,14,G,548,,,,
+CATMuS,"Paris, Archives nationales, LL 106B",Latin,14,L,527,,,,
+CATMuS,"Paris, Archives nationales, LL 108A",Latin,14,G,2166,0.11063,0.02419,,
+CATMuS,"Paris, Archives nationales, LL 108A",Latin,14,L,2012,0.03371,0.00922,,
+CATMuS,"Paris, Archives nationales, LL 108B",Latin,14,G,1771,,,,
+CATMuS,"Paris, Archives nationales, LL 108B",Latin,14,L,1688,,,,
+CATMuS,"Paris, Archives nationales, LL 110",Latin,15,G,1381,,,,
+CATMuS,"Paris, Archives nationales, LL 110",Latin,15,L,1296,,,,
+CATMuS,"Paris, Archives nationales, LL 125",Latin,15,G,2031,0.10145,0.02600,,
+CATMuS,"Paris, Archives nationales, LL 125",Latin,15,L,1917,,,,
+CATMuS,"Paris, BIU Santé, Médecine, 5119",Latin,15,G,1554,,,,
+CATMuS,"Paris, BIU Santé, Médecine, 5119",Latin,15,L,1523,,,,
+CATMuS,"Paris, Bibliothèque inter-universitaire de la Sorbonne, 193",Latin,14,G,6089,0.08054,0.01602,0.00999,0.07883
+CATMuS,"Paris, Bibliothèque inter-universitaire de la Sorbonne, 193",Latin,14,L,5397,0.02302,0.00609,0.00219,0.07952
+CATMuS,"Paris, BnF, Arsenal, 1046",Latin,15,G,2070,0.18211,0.04377,0.12628,-0.02872
+CATMuS,"Paris, BnF, Arsenal, 1046",Latin,15,L,1995,,,0.09714,-0.05836
+CATMuS,"Paris, BnF, Arsenal, 3346",French,15,G,1465,,,,
+CATMuS,"Paris, BnF, Arsenal, 3346",French,15,L,1456,,,,
+CATMuS,"Paris, BnF, Arsenal, 3350",French,15,G,1593,,,,
+CATMuS,"Paris, BnF, Arsenal, 3350",French,15,L,1591,,,,
+CATMuS,"Paris, BnF, Arsenal, 3516",French,13,G,8957,0.07736,0.02067,0.22720,-0.02580
+CATMuS,"Paris, BnF, Arsenal, 3516",French,13,L,8409,0.06251,0.01924,0.20899,-0.02751
+CATMuS,"Paris, BnF, Arsenal, 3525",French,14,G,957,,,,
+CATMuS,"Paris, BnF, Arsenal, 3525",French,14,L,928,,,,
+CATMuS,"Paris, BnF, Arsenal, 5070",French,15,G,1143,,,,
+CATMuS,"Paris, BnF, Arsenal, 5070",French,15,L,1138,,,,
+CATMuS,"Paris, BnF, Arsenal, 5103",French,15,G,3392,0.11432,0.03596,0.07008,0.02425
+CATMuS,"Paris, BnF, Arsenal, 5103",French,15,L,3390,0.11777,0.03716,0.07221,0.02187
+CATMuS,"Paris, BnF, NAF 10039",French,13,G,653,,,,
+CATMuS,"Paris, BnF, NAF 10039",French,13,L,628,,,,
+CATMuS,"Paris, BnF, NAF 23686",French,13,G,3917,0.08144,0.02454,0.13571,0.11538
+CATMuS,"Paris, BnF, NAF 23686",French,13,L,3650,0.06429,0.02036,0.13757,0.10957
+CATMuS,"Paris, BnF, NAF 6213",French,15,G,2194,0.08479,0.02610,,
+CATMuS,"Paris, BnF, NAF 6213",French,15,L,2191,0.08099,0.02516,,
+CATMuS,"Paris, BnF, NAL 1909",Latin,16,G,996,,,,
+CATMuS,"Paris, BnF, NAL 1909",Latin,16,L,995,,,,
+CATMuS,"Paris, BnF, NAL 632",Latin,15,G,1236,,,,
+CATMuS,"Paris, BnF, NAL 632",Latin,15,L,1183,,,,
+CATMuS,"Paris, BnF, NAL 730",Latin,14,G,2090,0.06204,0.01479,,
+CATMuS,"Paris, BnF, NAL 730",Latin,14,L,2040,0.03789,0.01064,,
+CATMuS,"Paris, BnF, NAL 775",Latin,14,G,2524,0.08882,0.01927,0.14117,0.15600
+CATMuS,"Paris, BnF, NAL 775",Latin,14,L,2321,0.03124,0.00849,0.12954,0.14588
+CATMuS,"Paris, BnF, Rés. Y2-364",French,15,G,1244,,,,
+CATMuS,"Paris, BnF, Rés. Y2-364",French,15,L,1244,,,,
+CATMuS,"Paris, BnF, Rés. Y2-674",French,16,G,8727,0.05379,0.01567,0.07530,0.09630
+CATMuS,"Paris, BnF, Rés. Y2-674",French,16,L,8463,0.05037,0.01537,0.07778,0.09095
+CATMuS,"Paris, BnF, Rés. Y2-733",French,16,G,3654,0.10026,0.02907,0.12273,0.10256
+CATMuS,"Paris, BnF, Rés. Y2-733",French,16,L,3500,0.08281,0.02596,0.11220,0.09670
+CATMuS,"Paris, BnF, Rés. Y2-82",French,15,G,1935,,,0.10550,0.18083
+CATMuS,"Paris, BnF, Rés. Y2-82",French,15,L,1935,,,0.10766,0.18049
+CATMuS,"Paris, BnF, Rés. Y2-930",French,15,G,6322,0.10382,0.02950,0.36547,-0.06587
+CATMuS,"Paris, BnF, Rés. Y2-930",French,15,L,6246,0.10195,0.03002,0.37921,-0.06979
+CATMuS,"Paris, BnF, Rés. YE-1325",French,16,G,1924,,,0.43772,-0.06128
+CATMuS,"Paris, BnF, Rés. YE-1325",French,16,L,1917,,,0.44031,-0.05935
+CATMuS,"Paris, BnF, Rés. YE-1395",French,16,G,1807,,,0.30478,-0.07839
+CATMuS,"Paris, BnF, Rés. YE-1395",French,16,L,1794,,,0.30136,-0.07664
+CATMuS,"Paris, BnF, Rés. YE-281",French,15,G,1471,,,,
+CATMuS,"Paris, BnF, Rés. YE-281",French,15,L,1465,,,,
+CATMuS,"Paris, BnF, Rés. Z-2442",French,16,G,4257,0.06133,0.01837,0.10976,0.09243
+CATMuS,"Paris, BnF, Rés. Z-2442",French,16,L,4184,0.05753,0.01777,0.11173,0.08557
+CATMuS,"Paris, BnF, Smith-Lesouëf 11",Latin,15,G,1124,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 11",Latin,15,L,1111,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 12",Latin,15,G,636,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 12",Latin,15,L,613,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 16",Latin,16,G,688,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 16",Latin,16,L,687,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 35",Latin,16,G,826,,,,
+CATMuS,"Paris, BnF, Smith-Lesouëf 35",Latin,16,L,819,,,,
+CATMuS,"Paris, BnF, Velins 1103",French,16,G,8242,0.10174,0.02802,0.11588,0.15122
+CATMuS,"Paris, BnF, Velins 1103",French,16,L,7850,0.08304,0.02482,0.12106,0.12523
+CATMuS,"Paris, BnF, Velins 1159",French,15,G,2488,0.11386,0.03314,,
+CATMuS,"Paris, BnF, Velins 1159",French,15,L,2435,0.10320,0.03136,,
+CATMuS,"Paris, BnF, Velins 360",French,15,G,3037,0.11529,0.03381,,
+CATMuS,"Paris, BnF, Velins 360",French,15,L,2906,0.09972,0.03114,,
+CATMuS,"Paris, BnF, Velins 488",French,15,G,4559,0.08671,0.02688,0.18703,0.12070
+CATMuS,"Paris, BnF, Velins 488",French,15,L,4510,0.07893,0.02525,0.18951,0.12301
+CATMuS,"Paris, BnF, Velins 611",French,15,G,2441,0.08262,0.02514,0.11090,0.09890
+CATMuS,"Paris, BnF, Velins 611",French,15,L,2368,0.07422,0.02352,0.10961,0.09878
+CATMuS,"Paris, BnF, Velins 690",French,15,G,6669,0.09253,0.02713,0.11579,0.13313
+CATMuS,"Paris, BnF, Velins 690",French,15,L,6516,0.07994,0.02450,0.11428,0.13578
+CATMuS,"Paris, BnF, Velins 906",French,15,G,3559,0.08401,0.02665,0.15293,0.16476
+CATMuS,"Paris, BnF, Velins 906",French,15,L,3504,0.07942,0.02586,0.14837,0.16820
+CATMuS,"Paris, BnF, esp. 110",Castilian,15,G,2634,0.05493,0.01545,,
+CATMuS,"Paris, BnF, esp. 110",Castilian,15,L,2613,0.04855,0.01549,,
+CATMuS,"Paris, BnF, esp. 12",Castilian,15,G,1091,,,,
+CATMuS,"Paris, BnF, esp. 12",Castilian,15,L,1056,,,,
+CATMuS,"Paris, BnF, esp. 161",Castilian,16,G,3861,0.14219,0.04356,0.13622,0.16272
+CATMuS,"Paris, BnF, esp. 161",Castilian,16,L,3860,0.14019,0.04352,0.12735,0.16419
+CATMuS,"Paris, BnF, esp. 218",Castilian,15,G,326,,,,
+CATMuS,"Paris, BnF, esp. 218",Castilian,15,L,319,,,,
+CATMuS,"Paris, BnF, esp. 225",Catalan,16,G,986,,,,
+CATMuS,"Paris, BnF, esp. 225",Catalan,16,L,986,,,,
+CATMuS,"Paris, BnF, esp. 229",Castilian,15,G,880,,,,
+CATMuS,"Paris, BnF, esp. 229",Castilian,15,L,880,,,,
+CATMuS,"Paris, BnF, esp. 256",Castilian,13,G,2207,0.15019,0.04193,,
+CATMuS,"Paris, BnF, esp. 256",Castilian,13,L,2148,0.11604,0.03637,,
+CATMuS,"Paris, BnF, esp. 285",Castilian,15,G,1138,,,,
+CATMuS,"Paris, BnF, esp. 285",Castilian,15,L,1028,,,,
+CATMuS,"Paris, BnF, esp. 286",Castilian,15,G,1610,,,,
+CATMuS,"Paris, BnF, esp. 286",Castilian,15,L,1526,,,,
+CATMuS,"Paris, BnF, esp. 305",Catalan,15,G,1941,,,,
+CATMuS,"Paris, BnF, esp. 305",Catalan,15,L,1911,,,,
+CATMuS,"Paris, BnF, esp. 325",Castilian,16,G,2974,0.07064,0.02123,,
+CATMuS,"Paris, BnF, esp. 325",Castilian,16,L,2968,0.06297,0.02026,,
+CATMuS,"Paris, BnF, esp. 33",Castilian,14,G,3029,0.23183,0.06543,0.10926,0.09243
+CATMuS,"Paris, BnF, esp. 33",Castilian,14,L,2897,0.21562,0.06664,0.11073,0.09940
+CATMuS,"Paris, BnF, esp. 36",Castilian,14,G,3177,0.11566,0.03225,0.15248,0.11848
+CATMuS,"Paris, BnF, esp. 36",Castilian,14,L,3019,0.09738,0.03056,0.15053,0.11903
+CATMuS,"Paris, BnF, esp. 368",Castilian,16,G,1488,,,,
+CATMuS,"Paris, BnF, esp. 368",Castilian,16,L,1488,,,,
+CATMuS,"Paris, BnF, esp. 37",Gallician,16,G,1643,,,0.44306,-0.02477
+CATMuS,"Paris, BnF, esp. 37",Gallician,16,L,1584,,,0.43678,-0.02155
+CATMuS,"Paris, BnF, esp. 43",Castilian,14,G,4134,0.13439,0.03738,,
+CATMuS,"Paris, BnF, esp. 43",Castilian,14,L,3956,0.09639,0.02964,,
+CATMuS,"Paris, BnF, esp. 44",Catalan,14,G,2016,0.07256,0.02019,0.21101,0.06318
+CATMuS,"Paris, BnF, esp. 44",Catalan,14,L,1988,,,0.21428,0.05995
+CATMuS,"Paris, BnF, esp. 440",Castilian,14,G,1540,,,0.16394,0.08127
+CATMuS,"Paris, BnF, esp. 440",Castilian,14,L,1467,,,0.16007,0.09357
+CATMuS,"Paris, BnF, esp. 458",Castilian,15,G,4764,0.19295,0.05871,0.20919,0.13302
+CATMuS,"Paris, BnF, esp. 458",Castilian,15,L,4433,0.13371,0.04514,0.19879,0.12745
+CATMuS,"Paris, BnF, esp. 480",Castilian,13,G,2393,0.25399,0.06503,,
+CATMuS,"Paris, BnF, esp. 480",Castilian,13,L,2220,0.17443,0.05069,,
+CATMuS,"Paris, BnF, esp. 533",Castilian,15,G,1539,,,,
+CATMuS,"Paris, BnF, esp. 533",Castilian,15,L,1538,,,,
+CATMuS,"Paris, BnF, esp. 548",Catalan,16,G,977,,,,
+CATMuS,"Paris, BnF, esp. 548",Catalan,16,L,969,,,,
+CATMuS,"Paris, BnF, esp. 563",Catalan,14,G,2258,0.11594,0.03261,,
+CATMuS,"Paris, BnF, esp. 563",Catalan,14,L,2231,0.09050,0.02685,,
+CATMuS,"Paris, BnF, esp. 65",Navarrese,14,G,3129,0.11299,0.03328,0.12428,0.12078
+CATMuS,"Paris, BnF, esp. 65",Navarrese,14,L,3026,0.09541,0.02990,0.11912,0.11795
+CATMuS,"Paris, BnF, esp. 98",Catalan,15,G,2346,0.05925,0.01766,,
+CATMuS,"Paris, BnF, esp. 98",Catalan,15,L,2308,0.05253,0.01647,,
+CATMuS,"Paris, BnF, fr. 104",French,13,G,3522,0.09628,0.02944,0.11461,0.12061
+CATMuS,"Paris, BnF, fr. 104",French,13,L,3373,0.08354,0.02712,0.11577,0.12060
+CATMuS,"Paris, BnF, fr. 11610",French,15,G,966,,,,
+CATMuS,"Paris, BnF, fr. 11610",French,15,L,964,,,,
+CATMuS,"Paris, BnF, fr. 12551",French,15,G,972,,,,
+CATMuS,"Paris, BnF, fr. 12551",French,15,L,967,,,,
+CATMuS,"Paris, BnF, fr. 12554",French,14,G,1462,,,,
+CATMuS,"Paris, BnF, fr. 12554",French,14,L,1446,,,,
+CATMuS,"Paris, BnF, fr. 12558",French,13,G,3217,0.08393,0.02192,0.41681,-0.07569
+CATMuS,"Paris, BnF, fr. 12558",French,13,L,3017,0.05030,0.01520,0.41374,-0.05976
+CATMuS,"Paris, BnF, fr. 12563",French,15,G,1901,,,,
+CATMuS,"Paris, BnF, fr. 12563",French,15,L,1862,,,,
+CATMuS,"Paris, BnF, fr. 12575",French,15,G,1188,,,,
+CATMuS,"Paris, BnF, fr. 12575",French,15,L,1188,,,,
+CATMuS,"Paris, BnF, fr. 12581",French,13,G,2026,0.07533,0.02262,,
+CATMuS,"Paris, BnF, fr. 12581",French,13,L,1947,,,,
+CATMuS,"Paris, BnF, fr. 12603",French,13,G,3062,0.17127,0.04264,0.39456,-0.25827
+CATMuS,"Paris, BnF, fr. 12603",French,13,L,2921,0.08240,0.02325,0.37617,-0.24249
+CATMuS,"Paris, BnF, fr. 12615",French,13,G,701,,,,
+CATMuS,"Paris, BnF, fr. 12615",French,13,L,701,,,,
+CATMuS,"Paris, BnF, fr. 12779",French,15,G,1409,,,,
+CATMuS,"Paris, BnF, fr. 12779",French,15,L,1396,,,,
+CATMuS,"Paris, BnF, fr. 13496",French,13,G,734,,,,
+CATMuS,"Paris, BnF, fr. 13496",French,13,L,704,,,,
+CATMuS,"Paris, BnF, fr. 13509",Occitan,14,G,1379,,,0.31633,-0.08117
+CATMuS,"Paris, BnF, fr. 13509",Occitan,14,L,1378,,,0.31249,-0.08534
+CATMuS,"Paris, BnF, fr. 13568",French,14,G,705,,,,
+CATMuS,"Paris, BnF, fr. 13568",French,14,L,705,,,,
+CATMuS,"Paris, BnF, fr. 1357",French,15,G,2130,0.05474,0.01698,,
+CATMuS,"Paris, BnF, fr. 1357",French,15,L,2102,0.05158,0.01678,,
+CATMuS,"Paris, BnF, fr. 1376",French,14,G,3191,0.09863,0.02696,0.32170,-0.03380
+CATMuS,"Paris, BnF, fr. 1376",French,14,L,3071,0.07284,0.02194,0.30580,-0.04504
+CATMuS,"Paris, BnF, fr. 1419",French,15,G,1556,,,,
+CATMuS,"Paris, BnF, fr. 1419",French,15,L,1474,,,,
+CATMuS,"Paris, BnF, fr. 1443",French,13,G,2159,0.09806,0.02631,0.25083,-0.10667
+CATMuS,"Paris, BnF, fr. 1443",French,13,L,2018,0.06443,0.01895,0.23541,-0.08109
+CATMuS,"Paris, BnF, fr. 1450",French,13,G,3096,0.10899,0.02886,0.34361,-0.09472
+CATMuS,"Paris, BnF, fr. 1450",French,13,L,2840,0.05581,0.01643,0.32031,-0.09636
+CATMuS,"Paris, BnF, fr. 146",French,14,G,1780,,,0.37084,-0.07049
+CATMuS,"Paris, BnF, fr. 146",French,14,L,1723,,,0.35677,-0.06739
+CATMuS,"Paris, BnF, fr. 1553",French,13,G,2342,0.07371,0.02163,0.31419,-0.10831
+CATMuS,"Paris, BnF, fr. 1553",French,13,L,2242,0.06437,0.02027,0.31353,-0.09180
+CATMuS,"Paris, BnF, fr. 1593",French,13,G,1625,,,0.50881,-0.16885
+CATMuS,"Paris, BnF, fr. 1593",French,13,L,1571,,,0.50242,-0.15625
+CATMuS,"Paris, BnF, fr. 1635",French,13,G,1090,,,,
+CATMuS,"Paris, BnF, fr. 1635",French,13,L,1055,,,,
+CATMuS,"Paris, BnF, fr. 1669",French,13,G,2296,0.08377,0.02494,0.38486,-0.10281
+CATMuS,"Paris, BnF, fr. 1669",French,13,L,2282,0.07349,0.02316,0.37994,-0.10323
+CATMuS,"Paris, BnF, fr. 17229",French,13,G,3169,0.07178,0.02227,0.19860,0.06293
+CATMuS,"Paris, BnF, fr. 17229",French,13,L,3109,0.05496,0.01773,0.20423,0.05856
+CATMuS,"Paris, BnF, fr. 1728",French,14,G,2708,0.14789,0.04452,0.12778,0.11111
+CATMuS,"Paris, BnF, fr. 1728",French,14,L,2644,0.11815,0.03786,0.12769,0.11319
+CATMuS,"Paris, BnF, fr. 185",French,15,G,7500,0.08296,0.02567,0.14458,0.07608
+CATMuS,"Paris, BnF, fr. 185",French,15,L,7358,0.06506,0.02087,0.14201,0.07518
+CATMuS,"Paris, BnF, fr. 1881",French,16,G,704,,,,
+CATMuS,"Paris, BnF, fr. 1881",French,16,L,696,,,,
+CATMuS,"Paris, BnF, fr. 19152",French,13,G,2638,0.20784,0.05079,0.44328,-0.14706
+CATMuS,"Paris, BnF, fr. 19152",French,13,L,2510,0.14932,0.04150,0.42866,-0.13968
+CATMuS,"Paris, BnF, fr. 1984",French,15,G,4248,0.07884,0.02457,0.12708,0.10274
+CATMuS,"Paris, BnF, fr. 1984",French,15,L,4215,0.07935,0.02533,0.13141,0.10408
+CATMuS,"Paris, BnF, fr. 20050",French,13,G,882,,,,
+CATMuS,"Paris, BnF, fr. 20050",French,13,L,850,,,,
+CATMuS,"Paris, BnF, fr. 2168",French,13,G,1899,,,0.33768,-0.13048
+CATMuS,"Paris, BnF, fr. 2168",French,13,L,1805,,,0.32745,-0.12622
+CATMuS,"Paris, BnF, fr. 2173",French,13,G,1161,,,,
+CATMuS,"Paris, BnF, fr. 2173",French,13,L,1107,,,,
+CATMuS,"Paris, BnF, fr. 22549",French,14,G,10817,0.05455,0.01709,0.07381,0.06764
+CATMuS,"Paris, BnF, fr. 22549",French,14,L,10568,0.05401,0.01749,0.09198,0.07548
+CATMuS,"Paris, BnF, fr. 23117",French,13,G,4265,0.09331,0.02622,0.14653,0.09186
+CATMuS,"Paris, BnF, fr. 23117",French,13,L,4012,0.07067,0.02153,0.15056,0.08306
+CATMuS,"Paris, BnF, fr. 24428",French,13,G,6407,0.19015,0.05030,0.37582,-0.15818
+CATMuS,"Paris, BnF, fr. 24428",French,13,L,6058,0.16356,0.04673,0.37719,-0.14048
+CATMuS,"Paris, BnF, fr. 25545",French,14,G,1560,,,0.47140,-0.07610
+CATMuS,"Paris, BnF, fr. 25545",French,14,L,1478,,,0.45955,-0.06795
+CATMuS,"Paris, BnF, fr. 2701",French,15,G,2250,0.07903,0.02430,,
+CATMuS,"Paris, BnF, fr. 2701",French,15,L,2244,0.08035,0.02538,,
+CATMuS,"Paris, BnF, fr. 411",French,14,G,828,,,,
+CATMuS,"Paris, BnF, fr. 411",French,14,L,816,,,,
+CATMuS,"Paris, BnF, fr. 412",French,13,G,32986,0.07645,0.02451,0.09755,0.08405
+CATMuS,"Paris, BnF, fr. 412",French,13,L,32908,0.06127,0.01962,0.09576,0.07193
+CATMuS,"Paris, BnF, fr. 413",French,15,G,4375,0.03559,0.01103,0.15927,0.08110
+CATMuS,"Paris, BnF, fr. 413",French,15,L,4297,0.02993,0.00951,0.14472,0.07755
+CATMuS,"Paris, BnF, fr. 5024",French,15,G,1912,,,,
+CATMuS,"Paris, BnF, fr. 5024",French,15,L,1794,,,,
+CATMuS,"Paris, BnF, fr. 574",French,14,G,420,,,,
+CATMuS,"Paris, BnF, fr. 574",French,14,L,392,,,,
+CATMuS,"Paris, BnF, fr. 604",French,15,G,1671,,,0.40440,-0.07960
+CATMuS,"Paris, BnF, fr. 604",French,15,L,1638,,,0.40039,-0.08461
+CATMuS,"Paris, BnF, fr. 619",French,14,G,2357,0.09802,0.03103,0.14283,0.06666
+CATMuS,"Paris, BnF, fr. 619",French,14,L,2321,0.08896,0.02879,0.13634,0.06534
+CATMuS,"Paris, BnF, fr. 6447",French,13,G,3047,0.13017,0.03903,0.10157,0.16073
+CATMuS,"Paris, BnF, fr. 6447",French,13,L,2822,0.05213,0.01735,0.10012,0.16046
+CATMuS,"Paris, BnF, fr. 747",French,13,G,996,,,,
+CATMuS,"Paris, BnF, fr. 747",French,13,L,946,,,,
+CATMuS,"Paris, BnF, fr. 777",French,15,G,2457,0.07194,0.02200,,
+CATMuS,"Paris, BnF, fr. 777",French,15,L,2357,0.04348,0.01391,,
+CATMuS,"Paris, BnF, fr. 837",French,13,G,2411,0.08421,0.02296,0.37016,-0.06317
+CATMuS,"Paris, BnF, fr. 837",French,13,L,2271,0.05376,0.01622,0.36010,-0.05240
+CATMuS,"Paris, BnF, fr. 840",French,14,G,1105,,,,
+CATMuS,"Paris, BnF, fr. 840",French,14,L,1075,,,,
+CATMuS,"Paris, BnF, fr. 844",French,13,G,4500,0.04162,0.01322,0.13795,0.06295
+CATMuS,"Paris, BnF, fr. 844",French,13,L,4483,0.04032,0.01290,0.14247,0.06613
+CATMuS,"Paris, BnF, ita. 1019",Italian,15,G,1499,,,,
+CATMuS,"Paris, BnF, ita. 1019",Italian,15,L,1488,,,,
+CATMuS,"Paris, BnF, ita. 1534",Italian,16,G,781,,,,
+CATMuS,"Paris, BnF, ita. 1534",Italian,16,L,780,,,,
+CATMuS,"Paris, BnF, ita. 1729",Italian,16,G,4543,0.07549,0.02556,0.09131,0.13814
+CATMuS,"Paris, BnF, ita. 1729",Italian,16,L,4543,0.05852,0.02156,0.08633,0.12983
+CATMuS,"Paris, BnF, ita. 434",Italian,14,G,1342,,,,
+CATMuS,"Paris, BnF, ita. 434",Italian,14,L,1311,,,,
+CATMuS,"Paris, BnF, ita. 481",Italian,14,G,2815,0.06981,0.02547,0.17614,0.09164
+CATMuS,"Paris, BnF, ita. 481",Italian,14,L,2672,0.05046,0.02074,0.18783,0.09183
+CATMuS,"Paris, BnF, ita. 583",Italian,15,G,1729,,,0.40318,-0.09065
+CATMuS,"Paris, BnF, ita. 583",Italian,15,L,1655,,,0.38913,-0.09554
+CATMuS,"Paris, BnF, ita. 590",Italian,14,G,1464,,,0.09460,0.09477
+CATMuS,"Paris, BnF, ita. 590",Italian,14,L,1352,,,0.10868,0.08352
+CATMuS,"Paris, BnF, ita. 594",Italian,15,G,966,,,,
+CATMuS,"Paris, BnF, ita. 594",Italian,15,L,889,,,,
+CATMuS,"Paris, BnF, ita. 70",Italian,15,G,1331,,,,
+CATMuS,"Paris, BnF, ita. 70",Italian,15,L,1326,,,,
+CATMuS,"Paris, BnF, ita. 783",Venitian,14,G,753,,,,
+CATMuS,"Paris, BnF, ita. 783",Venitian,14,L,743,,,,
+CATMuS,"Paris, BnF, ita. 79",Italian,14,G,1988,,,0.40731,-0.01902
+CATMuS,"Paris, BnF, ita. 79",Italian,14,L,1953,,,0.40365,-0.02235
+CATMuS,"Paris, BnF, ita. 820",Italian,16,G,700,,,,
+CATMuS,"Paris, BnF, ita. 820",Italian,16,L,698,,,,
+CATMuS,"Paris, BnF, ita. 912",Venitian,14,G,319,,,,
+CATMuS,"Paris, BnF, ita. 912",Venitian,14,L,313,,,,
+CATMuS,"Paris, BnF, lat. 10996",Latin,13,G,769,,,,
+CATMuS,"Paris, BnF, lat. 10996",Latin,13,L,739,,,,
+CATMuS,"Paris, BnF, lat. 14137",Latin,14,G,655,,,,
+CATMuS,"Paris, BnF, lat. 14137",Latin,14,L,641,,,,
+CATMuS,"Paris, BnF, lat. 14354",Latin,14,G,3370,0.02412,0.00555,0.12840,0.03790
+CATMuS,"Paris, BnF, lat. 14354",Latin,14,L,3286,0.02529,0.00715,0.11998,0.03532
+CATMuS,"Paris, BnF, lat. 14650",Latin,15,G,1446,,,,
+CATMuS,"Paris, BnF, lat. 14650",Latin,15,L,1441,,,,
+CATMuS,"Paris, BnF, lat. 15168",Latin,14,G,5293,0.06975,0.01535,0.14062,0.12496
+CATMuS,"Paris, BnF, lat. 15168",Latin,14,L,4890,0.02553,0.00722,0.13078,0.12178
+CATMuS,"Paris, BnF, lat. 16085",Latin,13,G,1562,,,0.20497,0.20581
+CATMuS,"Paris, BnF, lat. 16085",Latin,13,L,1511,,,0.19899,0.19983
+CATMuS,"Paris, BnF, lat. 16195",Latin,13,G,3557,0.18829,0.03885,0.15802,0.08686
+CATMuS,"Paris, BnF, lat. 16195",Latin,13,L,3123,0.04914,0.01317,0.13682,0.07848
+CATMuS,"Paris, BnF, lat. 16204",Latin,13,G,2814,0.29464,0.06850,0.18100,0.17300
+CATMuS,"Paris, BnF, lat. 16204",Latin,13,L,2676,0.14798,0.04166,0.17974,0.17391
+CATMuS,"Paris, BnF, lat. 16657",Latin,13,G,1325,,,,
+CATMuS,"Paris, BnF, lat. 16657",Latin,13,L,1239,,,,
+CATMuS,"Paris, BnF, lat. 17903",Latin,13,G,2217,0.19270,0.04640,0.03450,-0.10416
+CATMuS,"Paris, BnF, lat. 17903",Latin,13,L,2157,0.15917,0.04514,0.01395,-0.11605
+CATMuS,"Paris, BnF, lat. 5657",Latin,13,G,1343,,,,
+CATMuS,"Paris, BnF, lat. 5657",Latin,13,L,1243,,,,
+CATMuS,"Paris, BnF, lat. 6337",Latin,16,G,889,,,,
+CATMuS,"Paris, BnF, lat. 6337",Latin,16,L,868,,,,
+CATMuS,"Paris, BnF, lat. 6395",Latin,14,G,2540,0.07183,0.01682,0.01173,0.00923
+CATMuS,"Paris, BnF, lat. 6395",Latin,14,L,2461,0.02163,0.00629,0.00200,0.00816
+CATMuS,"Paris, BnF, lat. 7720",Latin,14,G,2180,0.04790,0.01049,0.11866,0.14399
+CATMuS,"Paris, BnF, lat. 7720",Latin,14,L,2096,0.02751,0.00791,0.11104,0.12820
+CATMuS,"Paris, BnF, lat. 8001",Latin,13,G,2616,0.18780,0.04069,0.13879,-0.02055
+CATMuS,"Paris, BnF, lat. 8001",Latin,13,L,2482,0.13564,0.03715,0.10940,-0.02793
+CATMuS,"Paris, BnF, lat. 8236",Latin,15,G,1196,,,,
+CATMuS,"Paris, BnF, lat. 8236",Latin,15,L,1168,,,,
+CATMuS,"Paris, Mazarine, 1553",French,13,G,1386,,,0.39621,-0.13046
+CATMuS,"Paris, Mazarine, 1553",French,13,L,1319,,,0.38759,-0.11241
+CATMuS,"Paris, Mazarine, 920",Middle Dutch,14,G,9156,0.04651,0.01356,0.11185,0.08535
+CATMuS,"Paris, Mazarine, 920",Middle Dutch,14,L,9156,0.02276,0.00789,0.11640,0.08540
+CATMuS,"Paris, Mazarine, ms. 915",Latin,14,G,3982,0.10230,0.02052,0.06921,0.08338
+CATMuS,"Paris, Mazarine, ms. 915",Latin,14,L,3587,0.02052,0.00542,0.08487,0.08470
+CATMuS,"Philadelphia, College of Physicians, 10a 135",Latin,14,G,1329,,,,
+CATMuS,"Philadelphia, College of Physicians, 10a 135",Latin,14,L,1212,,,,
+CATMuS,"Philadelphia, Rosenbach Foundation, ms. 482/2",Castilian,15,G,1868,,,,
+CATMuS,"Philadelphia, Rosenbach Foundation, ms. 482/2",Castilian,15,L,1739,,,,
+CATMuS,"Philadelphia, University of Pennsylvania, Codex 660",French,14,G,2414,0.08750,0.02513,0.11184,0.09850
+CATMuS,"Philadelphia, University of Pennsylvania, Codex 660",French,14,L,2399,0.06628,0.02033,0.11002,0.09736
+CATMuS,"Philadelphia, University of Pennsylvania, Codex 909",French,15,G,14321,0.04691,0.01346,0.36634,-0.04566
+CATMuS,"Philadelphia, University of Pennsylvania, Codex 909",French,15,L,13851,0.03735,0.01153,0.35936,-0.05364
+CATMuS,"Rouen, Bibliothèque Municipale, Ms. Leber 1158",Italian,15,G,2442,0.08437,0.02843,,
+CATMuS,"Rouen, Bibliothèque Municipale, Ms. Leber 1158",Italian,15,L,2298,0.05819,0.02168,,
+CATMuS,"Saint Petersburg, BAN, O 256",Middle Dutch,14,G,4380,0.07754,0.02156,0.17125,0.07942
+CATMuS,"Saint Petersburg, BAN, O 256",Middle Dutch,14,L,4380,0.04526,0.01577,0.16775,0.07809
+CATMuS,"Saint-Omer, BM 716, Tome 7",Latin,13,G,2555,0.04495,0.01016,0.11073,0.12823
+CATMuS,"Saint-Omer, BM 716, Tome 7",Latin,13,L,2433,0.02913,0.00819,0.09464,0.10331
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2011",Castilian,14,G,339,,,,
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2011",Castilian,14,L,314,,,,
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2097",Castilian,15,G,1565,,,0.17641,0.11975
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2097",Castilian,15,L,1487,,,0.16303,0.11203
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2654",Castilian,15,G,430,,,,
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2654",Castilian,15,L,430,,,,
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2709",Castilian,15,G,19054,0.10130,0.02897,0.09301,0.05885
+CATMuS,"Salamanca, Biblioteca Histórica USAL, 2709",Castilian,15,L,17924,0.06907,0.02229,0.07763,0.06180
+CATMuS,"San Lorenzo de El Escorial, RBME, K.I.5",Castilian,15,G,2045,0.19064,0.04987,,
+CATMuS,"San Lorenzo de El Escorial, RBME, K.I.5",Castilian,15,L,1914,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, T-III-5",Castilian,15,G,252,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, T-III-5",Castilian,15,L,244,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, Z-I-12",Castilian,14,G,520,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, Z-I-12",Castilian,14,L,511,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, Z-III-9",Castilian,14,G,193,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, Z-III-9",Castilian,14,L,187,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, a-II-17",Castilian,15,G,520,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, a-II-17",Castilian,15,L,497,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, b-II-11",Castilian,15,G,280,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, b-II-11",Castilian,15,L,276,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, b-IV-15",Castilian,15,G,343,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, b-IV-15",Castilian,15,L,321,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, b-IV-21",Castilian,15,G,134,,,,
+CATMuS,"San Lorenzo de El Escorial, RBME, b-IV-21",Castilian,15,L,134,,,,
+CATMuS,"Sevilla, Biblioteca Universitaria, ms. 332/131",Castilian,15,G,1637,,,0.12682,0.16016
+CATMuS,"Sevilla, Biblioteca Universitaria, ms. 332/131",Castilian,15,L,1576,,,0.12162,0.15179
+CATMuS,"Strasbourg, Bibliothèque nationale et universitaire, Ms.1.808",Italian,15,G,599,,,,
+CATMuS,"Strasbourg, Bibliothèque nationale et universitaire, Ms.1.808",Italian,15,L,594,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01053",Latin,14,G,1439,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01053",Latin,14,L,1345,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01114",Latin,15,G,431,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01114",Latin,15,L,427,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01125",Latin,13,G,338,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01125",Latin,13,L,330,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01237",Latin,15,G,827,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 01237",Latin,15,L,784,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 03043",Latin,15,G,221,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 03043",Latin,15,L,219,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 05288",Latin,15,G,735,,,,
+CATMuS,"Toronto, Thomas Fisher Rare Book Library, MSS 05288",Latin,15,L,727,,,,
+CATMuS,"Valladolid, Biblioteca de Santa Cruz, ms. 251",Castilian,14,G,54936,0.13352,0.03676,0.05801,0.04751
+CATMuS,"Valladolid, Biblioteca de Santa Cruz, ms. 251",Castilian,14,L,52505,0.09234,0.02899,0.05505,0.05889
+CATMuS,"Vatican, Biblioteca Apostolica Vaticana, Ott. lat. 2373",Italian,14,G,2254,0.09882,0.03268,0.44392,-0.03174
+CATMuS,"Vatican, Biblioteca Apostolica Vaticana, Ott. lat. 2373",Italian,14,L,2162,0.05785,0.02107,0.43351,-0.00466
+CATMuS,"Vatican, Biblioteca Apostolica Vaticana, Pal. lat. 373",Latin,15,G,1753,,,0.15013,0.06680
+CATMuS,"Vatican, Biblioteca Apostolica Vaticana, Pal. lat. 373",Latin,15,L,1628,,,0.13659,0.07475
+CATMuS,"Vatican, Biblioteca Apostolica Vaticana, Reg.lat. 1616",French,14,G,11062,0.16107,0.04021,0.29685,-0.12648
+CATMuS,"Vatican, Biblioteca Apostolica Vaticana, Reg.lat. 1616",French,14,L,10560,0.11325,0.03157,0.29066,-0.11167
+CATMuS,"Venise. Biblioteca nazionale Marciana, MS it. Z. 50",Italian,14,G,950,,,,
+CATMuS,"Venise. Biblioteca nazionale Marciana, MS it. Z. 50",Italian,14,L,889,,,,
+CATMuS,"Vienna, ÖNB, 12.857",Middle Dutch,14,G,132,,,,
+CATMuS,"Vienna, ÖNB, 12.857",Middle Dutch,14,L,132,,,,
+CATMuS,"Vienna, ÖNB, 12.905",Middle Dutch,14,G,6232,0.05717,0.01567,0.11450,0.05217
+CATMuS,"Vienna, ÖNB, 12.905",Middle Dutch,14,L,6231,0.03169,0.01035,0.11649,0.05099
+CATMuS,"Vienna, ÖNB, 13.708",Middle Dutch,14,G,17534,0.04783,0.01223,0.15346,-0.00537
+CATMuS,"Vienna, ÖNB, 13.708",Middle Dutch,14,L,17533,0.01981,0.00649,0.16501,-0.00099
+CATMuS,"Vienna, ÖNB, 65",Middle Dutch,14,G,1351,,,,
+CATMuS,"Vienna, ÖNB, 65",Middle Dutch,14,L,1351,,,,
+CATMuS,"York, University of York, York Registers Abp Reg 2",Latin,13,G,926,,,,
+CATMuS,"York, University of York, York Registers Abp Reg 2",Latin,13,L,862,,,,
