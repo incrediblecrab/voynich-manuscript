@@ -1,0 +1,7 @@
+currier,text,comparison,gap_tokens,index_I,boot_lo95,boot_hi95
+B,MS 408,pre-gap vs line-final,165,0.8365,0.541,0.9332
+B,MS 408,post-gap vs line-initial,166,0.4266,0.1857,0.5939
+A,MS 408,pre-gap vs line-final,385,0.9157,0.6593,0.9374
+A,MS 408,post-gap vs line-initial,386,0.445,0.3066,0.5731
+A+B,MS 408,pre-gap vs line-final,550,0.7908,0.6165,0.8465
+A+B,MS 408,post-gap vs line-initial,552,0.5224,0.3958,0.6017

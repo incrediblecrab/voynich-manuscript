@@ -13,3 +13,22 @@ Registered December 1, 2026, 12:50 a.m., before the statistic was computed on re
 **Decision.** For each comparison, in both Currier languages pooled (primary) and separately: "line-like" if the interval's lower bound exceeds 0.5; "mid-line-like" if its upper bound is below 0.5; otherwise intermediate.
 
 **Limits.** Line-edge features include position-in-line effects that drawings may share for other reasons, for example short spaces forcing short words. A line-like result says the scribe responded to the available space, not why.
+
+## Result
+
+Run December 1, 2026, 12:55 a.m. with [scripts/drawing_gap.py](scripts/drawing_gap.py). [Values](data/index/drawing-gap.csv).
+
+| Comparison | Currier | Gap tokens | Index I | 95% interval | Decision |
+|---|---|---:|---:|---|---|
+| Before a drawing vs line-final | A+B | 550 | 0.79 | 0.62–0.85 | **line-like** |
+| | A | 385 | 0.92 | 0.66–0.94 | line-like |
+| | B | 165 | 0.84 | 0.54–0.93 | line-like |
+| After a drawing vs line-initial | A+B | 552 | 0.52 | 0.40–0.60 | intermediate |
+| | A | 386 | 0.45 | 0.31–0.57 | intermediate |
+| | B | 166 | 0.43 | 0.19–0.59 | intermediate |
+
+**The word before a drawing looks like the last word of a line; the word after it is only halfway toward a line opening.** The scribe ended the stretch of text before an obstacle the way he ended a line, in both Currier languages. He did not open the stretch after it the way he opened a new line.
+
+**Prior work, found after registration.** The literature check for this test returned after the protocol was committed, a lapse in this run's own procedure. It found the same asymmetry already reported twice. MarcoP ([voynich.ninja thread 2945](https://www.voynich.ninja/thread-2945.html), 2019) found words before drawings short and enriched in endings such as `-d` and `-s`, while words after them lacked the gallows of line openings. [Steckley and Steckley (2024)](https://arxiv.org/abs/2404.13069) found, in Scribe 1's herbal pages, pre-drawing words matching line-final words in length and post-drawing words matching mid-line words. This run replicates their pattern on the whole manuscript, in both Currier languages, with a single calibrated index.
+
+**Reading.** Together with the `-y` | `q-` junction resetting at line ends, this fits a scribe who treated the end of any writing space as a line end: he finished words differently when space ran out. The opening after an obstacle carries over less of the line-start style, perhaps because line openings are partly paragraph and layout conventions, such as gallows, that a mid-line restart does not trigger. A copyist filling space can shorten or abbreviate before an obstacle, so this does not decide between copying and composing.
