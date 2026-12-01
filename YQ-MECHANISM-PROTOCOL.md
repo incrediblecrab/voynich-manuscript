@@ -26,3 +26,26 @@ Registered December 1, 2026, 12:35 a.m., before any of the counts below were mad
 - H3 is supported if the pooled (`qoX` + `oX`) share after `-y` is within ±20% (relative) of its share after other endings, while the `qo` share within the pair is much higher after `-y` (ratio ≥ 2). H3 is rejected if the combined share after `-y` is more than 1.5 times its share elsewhere.
 
 **Limits.** These are distributional tests on one transliteration. A positive H2 or H3 says how the rule behaves, not what the signs mean. Junction types 3–5 may be small; their sizes are reported.
+
+## Result
+
+Run December 1, 2026, 12:33 a.m. with [scripts/yq_mechanism.py](scripts/yq_mechanism.py). R is the enrichment of `q`-initial next words after `-y` relative to after any other ending; intervals come from 1,000 page bootstraps.
+
+| Currier B junction | Pairs | `y`→`q` | R | 95% interval |
+|---|---:|---:|---:|---|
+| Same line, certain space | 15,001 | 2,491 | 4.07 | 3.59–4.63 |
+| Same line, uncertain space | 1,317 | 30 | 8.84 | 5.34–17.99 |
+| Across a drawing interruption | 165 | 7 | 1.13 | 0.29–2.32 |
+| Across a line break | 1,591 | 116 | 1.18 | 0.97–1.42 |
+| Across a paragraph break | 314 | 5 | 1.37 | 0.29–6.47 |
+
+In Currier A, R is 2.00 (1.68–2.39) at certain spaces and 0.87 (0.58–1.30) across line breaks; the other junction types are too small to read. [All counts](data/index/yq-junctions.csv).
+
+**Decisions, as registered.**
+- **H1 (word division) is supported.** R at uncertain spaces exceeds R at certain spaces with non-overlapping intervals, and R across drawing interruptions and line breaks is compatible with 1. The rejection rule (certain at least 80% of uncertain) is not met: 46%.
+- **H2 (a rule between neighboring words) is not supported.** R across a drawing interruption is 1.13 with an interval that includes 1. That sample is small: 165 junctions, 7 of them `y`→`q`. The test could miss an effect smaller than about 2.3×.
+- **H3 (`q` as a conditioned variant of `o`-words) is rejected.** Over the 21 stems with at least 20 tokens of both forms, the share of next words that are `qoX` or `oX` is 30.1% after `-y` against 17.0% after other endings, a ratio of 1.77 (rejection threshold 1.5). The `o`-forms are depleted after `-y` (8.7% against 12.5%), but far less than the `qo`-forms are enriched (21.4% against 4.5%). [Stem table](data/index/yq-complement.csv).
+
+**Reading.** The `-y` | `q-` association exists only between neighbors written on the same line with nothing drawn between them, and it is strongest where the transcriber was unsure a space was there at all. It does not continue from the end of one line to the start of the next, in either Currier language. That is unlike word-to-word dependencies in natural-language texts, which [Zhang and Sheng (2026)](https://arxiv.org/abs/2610.34499) find carry across line breaks at 0.68–1.30 times their in-line strength. The evidence favors something tied to the act of writing a line, such as where the scribe put spaces, over a grammatical rule between words. It does not decide between a scribe splitting longer units at `y|q` and a scribe's habit within a line. A 4-fold enrichment at confident spaces remains, so word-division error alone would have to be very common to explain it.
+
+**What would settle it.** Measure the physical gap at `y.q` junctions against other certain spaces in the image, using the [word boxes](data/atlas/words.csv.gz) or Ryan Allen's glyph map. H1 predicts narrower gaps at `y.q`.
