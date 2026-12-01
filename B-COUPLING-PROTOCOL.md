@@ -13,3 +13,25 @@ Registered December 1, 2026, 12:30 a.m., before any section-level coupling was c
 **Decomposition (descriptive).** For all Currier B pairs and for each stratum: the pointwise contributions p(a,b)·log₂[p(a,b)/(p(a)p(b))] of every (last letter, first letter) pair, the ten largest with counts, and the share of the raw mutual information carried by the top one and top five pairs. The same decomposition for Currier A and for the two CATMuS manuscripts that reach Currier B's value (Paris, BnF, lat. 16204 and esp. 480) in their graphemic version.
 
 **Limits.** Sections are confounded with hand, layout and line length. A genre match would make the coupling less surprising; it would not identify what the text says.
+
+## Result
+
+Run December 1, 2026, 12:29 a.m. with [scripts/b_coupling.py](scripts/b_coupling.py).
+
+| Stratum | Pages | Edge pairs | Coupling, bits | 95% page-bootstrap interval |
+|---|---:|---:|---:|---|
+| Currier B, quire 13 (bathing) | 20 | 6,003 | 0.270 | 0.237–0.326 |
+| Currier B, quire 20 (starred) | 20 | 8,381 | 0.254 | 0.224–0.298 |
+| Currier B, other quires | 21 | 2,140 | 0.217 | not estimable (too few pairs per resample) |
+| Currier B, hand 2 | 32 | 7,233 | 0.266 | 0.229–0.323 |
+| Currier B, hand 3 | 25 | 8,437 | 0.245 | 0.218–0.287 |
+| Currier B, all | 61 | 16,524 | 0.247 | 0.215–0.293 |
+| Currier A, all | 80 | 5,841 | 0.113 | 0.097–0.162 |
+
+**The registered prediction fails.** Quire 20, the list-like starred section, does not exceed quire 13; the point estimates run the other way and the intervals overlap. Both Davis hands in Currier B are high. Between these sections, a list-like genre does not explain Currier B's coupling.
+
+**One letter pair carries about half of it.** In Currier B, a word ending in `y` followed by a word beginning with `q` (2,528 of 16,524 pairs) contributes 0.123 of the 0.260 bits of raw mutual information, **47%**. It is the largest term in both sections (52% in quire 13, 41% in quire 20). In Currier A the largest term (`y` then `k`) carries 18%. In the two CATMuS manuscripts that reach Currier B's level, the largest term carries 5% (lat. 16204, `ꝰ` then `t`) and 6% (esp. 480, `e` then `t`). Their coupling is spread over many pairs; Currier B's is concentrated in one. [Top ten pairs per text](data/index/b-coupling-pairs.csv) · [Strata](data/index/b-coupling-strata.csv).
+
+**Without that pair (exploratory, after the result).** Dropping every `q`-initial word, 19% of Currier B tokens, lowers Currier B's coupling from 0.244 to 0.168. Stripping only the leading `q` leaves 0.188. Either way, what remains is reached by 12% (0.168) or 9% (0.188) of the 109 graphemic manuscripts, against under 2% before. It is still above Currier A, which falls from 0.117 to 0.104 with its own `q`-words dropped. So the `-y` | `q-` junction accounts for most of what makes Currier B exceptional, and the rest is high but inside the upper tail of scribal practice.
+
+**Reading.** A rule that a word after `-y` tends to start with `q` is the kind of thing a scribe's habit, a clitic or prefix, or a cipher's spacing convention could produce. This test cannot tell which. It does narrow the question from "why is Currier B coupled?" to "why does `qo-` follow `-y`?", which can be tested on its own (position in the line, distance, what the `q`-word is).
