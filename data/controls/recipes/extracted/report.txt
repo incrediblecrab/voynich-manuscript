@@ -1,0 +1,152 @@
+Tokens count whitespace-separated fields in the saved reading text.
+Sample: lowest 30 SHA-256 digests of the ASCII decimal, zero-based output line index; displayed in output order with one-based line numbers.
+
+harley279 (twofifteenthcent00austuoft.txt)
+Start (exclude), source line 1306: 'POTAGE  DYVERS.
+End (exclude), source line 3705: Amen.
+Lines: 1822
+Tokens: 24574
+Sample (output line<TAB>text):
+52	poynaunt y-now, & seme forth.
+56	þer-to, fan strayne it þorw a straynour, an put it in a potte an sethe it a
+179	Maces, Yynegre, and a lytyl Red wyne caste þere-to ; an fanne latte it boyle
+246	Capoun, an þenne take clene Preysshe Brawn, an sethe it, but not y-now; An
+287	hakke it to gobettys, an sethe it ; an take fat brothe, an temper vp fine
+328	it vppe and pulle a- way þe Swerde, an pyke owt þe bonys, an hakke it and
+343	an caste þer-to powder Pepyr, Canel, Gyngere, Clowys powf er, & datys
+345	water, an let it boyle ; fan wete fin handys in Raw eyroun, fan take it an
+357	pouder þer-on.
+375	Ale ; fan take & draw þe croddys þorw a straynoure wyth whyte Swete
+611	noure, an caste þer-to, & put alle on on potte, & caste þer-to Clowys, a gode
+637	^olkys of eyron, an coloure it with Safrouw an Mylke, an seme forth.
+672	of Rys, Safroun, Gyngere, Caneile, Maces, Quybibe} ; giynd hem smal on a
+720	potte & serue forth.
+861	stronge pouder of Canelle & of Galyngale, & a-lye it with a grete porcyoun
+887	Take Wyne, & drawe a gode fikke Milke of
+1040	brof e of Bef, Yele, Moton), ofer Capown, & a-lye it with floure of Rys & with
+1048	fen take it out of þe potte, an putte it in a lynen clof e & presse it, but lat it
+1056	caste it in a fayre cold basyn, & lette it stonde þer-in tyl it be cold ; & þen
+1065	Take a quart of hony, & sethe it, & skeme it clene;
+1173	y-straynid ; caste þer-to Maces, Clowes, pouder Pepir, & Pouder Canelle ;
+1182	fen dore hem with sum grene þing, pmjely or jolkys of Eyroun, to-geder,
+1235	vppe fin Pecher, & breke it, an saf fin farsure ; & haue a fayre broche,
+1329	fyre, "Whan fey ben clene, with a lytil Watere, late hem sefe til fey ben
+1392	Gyngere, Salt, & caste þer-to ; fen take merow, & putte it on a straynourys
+1393	ende, & lat hange in-to a boyling potte ; & parboyle it, & take it vppe, &
+1468	in-to fin veselle, & take with Sugre & pouder Gynger, & meng it with
+1588	cake, & fen grece, & fan aboue, a cyuey. Nym þe .vj. cours, & lay as brode
+1632	Datys, & kytte hem, & cast þer-to ; fan take pouder Gyngere, & a lytel
+1749	kydes Fleyssche & png porke, & hew it ; take Percely, ysope, & Sanerey
+
+harley4016 (twofifteenthcent00austuoft.txt)
+Start (exclude), source line 5110: Here  Begiimeth0  A  Boke  of  Kokery.
+End (exclude), source line 6953: ASHMOLE  MS.  1439.    SAUCES.
+Lines: 1329
+Tokens: 17999
+Sample (output line<TAB>text):
+52	right ynowe, &]?en serue it forth.
+56	hit with ale, and do al into a potte, and lete boile, and aley hit with yolkes
+153	into a ffrying pan, and fry hem in faire grece or by
+179	Saffron, salt, and lete hem boyle togidre, and a goode dele of wyne with aft,
+246	late hit bake ynogh ; but be ware, or thou close hit, that there? come no saffrons,
+287	Take faire browne brede, and tost hit, and stepe hit in
+328	wel togidre ; And whan the partricB. ben ynogft, take the potte from the þuyre,
+343	his legjf/es as a crane ; lete his necke and his hede be on ; take awey the
+345	him as a Crane, and no sauuce but salte.
+352	by the body, and put him on a spitte, And bynde his legges as a heron ; roste
+357	Take a Pecok, breke his necke, and kutte his throte, And
+375	elles breke his bakke, And lete the sculle be hole ; drawe him, And kutte of
+395	ouer the fire, and then choppe the Conyng or the hen, and take of the Skyn,
+440	salt, and pouder hit faire til hit be rosted ynogli.
+562	in good fressh broth, and smyte hem in peces, and pike hem clene ; And drawe
+611	Take Calues fete, and scalde hem faire, and ley hem in faire water,
+637	on a colde place, and powre þe gely f 0ron ; And then take faire blanched
+672	maner of Eyse. And if hit be in lenton tyme, leve the yolkes of eyren, And
+720	a-wey J?e skyn, and caste thereto, And lete boyle. And whan the eles ben
+767	Take wyn, and put hit in a potte, and clarefied honey,
+861	fry hem in oyle, and serue hem fortn.
+887	y-sodde in, And stepe therein faire brede, and drawe hit thorgh a streynowr ;
+1040	of fe coffyn ; And lete bake ynowe, And seme it forthe colde. And whan
+1048	wassh" him clene, and put him and sette the vessel! with J?e
+1056	of þe lamprey, and cast thereto
+1065	and lete hem seth" togidr<9, and skein it ; And fen take vp the lamprey
+1173	And whan hit biginnetli to boile, skeme it, and caste hem thereto ; And late
+1182	seme him forth hote ; the sauce is vergyussauce or sauce ginger.
+1235	Take a Millet, and scale him, and drawe him in þe bely,
+1329	chard warden.
+
+libercure (libercurecocorum00morr.txt)
+Start (include), source line 103: Now  speke  I  wele  a  lytul  more
+End (exclude), source line 132: Incipit  tabula  cure,  primo,  de  potagiis : —
+Start (include), source line 408: Now  slyjtcs  of  cure  wylle  I  pveche ,
+End (exclude), source line 3232: Explicit  Liber  cure  Cocorum.
+Lines: 1451
+Tokens: 10599
+Sample (output line<TAB>text):
+52	Goode wyne schalle turne to venegur be dene.
+56	Put in po venegur, I undurtake ,
+153	Tese hit smalle , as I pe lere ;
+179	And set hit downe to serve in sale.
+246	penne may hit be served, betbi'e gode men.
+287	Boyle hom with wyn rede to sup;
+328	Fors hit with fryude ahnondes gode,
+343	In rede wyne, and boyle a lytul with hete;
+345	A lytel, and take hom fayre and clene
+352	Boyle alle to getl(M-, aiul serve hit peiiiie,
+357	Tylle hit wax thykke, as I pe kenne;
+375	And bray in a morter pou schalle;
+611	To a pot of oyle of on galon.
+637	Take whyte bred myude by kynde,
+672	Take garlek and gryiule hit wele forJ)y,
+720	Take mustarde and let hit drye
+767	Boyle alle togeder er pou fyr go,
+861	And honestly rostyd with outene pryde,
+887	Festencd in pe cheke so mot pou pe;
+1040	Here endes oure cure, pat I of spake,
+1048	For hit is nede to gode, to ken men gode
+1056	Town cresses, and cresses pat growene in flode,
+1065	pen poroughe pe wyntur his curse schal holde,
+1173	But po white with powder of peper po
+1182	Take a fresshe pece oute of po pot,
+1235	And make a puddyng per of anon
+1329	Sethyne, with clovyn dates ryjt,
+1354	Coloure hit with safroune, and cast per in
+1392	Take ote, strey and draghe hit clene,
+1393	Couch hit in a panne with water by dene;
+
+pricke (prickeofconscien00roll.txt)
+Start (include), source line 3499: pe  myght  of  pe  Fader  almyghty,
+End (exclude), source line 22791: Explicit  tractus  qui  dicitur,  Stimulus  Consciencie.
+Lines: 9602
+Tokens: 67986
+Sample (output line<TAB>text):
+287	He says "he has no wille to fele,
+672	Of whilk pe rotes pat of it springes,
+887	And parfor haf I mykel wondere
+1040	An es pis dale, whar we er wonnand,
+1065	About goddes of heven, par al gude es,
+1468	pe whilk er takens of pe unstabelnes
+2519	He es noght certayne yhit in thoght,
+2567	For swa wyse and witty man es nane,
+2651	pat es on Inglis pos to say;
+2985	Som, for envy, sal haf in pair lyms,
+3526	Love he him pan of alle his sande,
+3628	pat lym may noght til pe others availe.
+3634	And charite in his hert has noght,
+4077	And mast of alle kynges of pouste;
+4092	pan sal anticrist pat tyme bygyn,
+5849	For God til ilk man commandes right
+6003	pat sal be denied aftir pai haf wroght.
+6057	Ilk man sal haf as he es worthy.
+6151	And to herber pe vouched save;
+6168	et angelis eius.
+6727	A part sal be par of pair drynk,"
+6760	Ne nouther gyf pam mete ne drynk,
+6891	parfor God says pus thurgh pe prophete:
+7059	pan salle pam thynk when alle es oway,
+7199	parfor pai salle be bonden pare
+7825	And yheldyng of mede for ilk gud dede;
+8537	Ffor pai salle be pare syker and certayne
+8555	Bot pe dampned men pare ogayne,
+9005	Alle pe delyces pat had Salomon pe kyng
+9488	Ne for syn suld never punyst be.
