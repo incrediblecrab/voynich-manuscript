@@ -1,0 +1,7 @@
+currier,statistic,n_uncertain,n_certain,value_gap_over_height,boot_lo95,boot_hi95,cells
+B,"control: uncertain minus certain, mean",776,8854,-0.2763,-0.2877,-0.2661,
+B,"interaction (certain spaces), mean",,8854,-0.0346,-0.0553,-0.0142,y->q: n=1355 0.3576; y->other: n=2572 0.4215; other->q: n=458 0.3598; other->other: n=4469 0.3891
+B,"interaction (certain spaces), median",,8854,-0.0329,-0.0599,-0.0116,y->q: n=1355 0.3523; y->other: n=2572 0.4167; other->q: n=458 0.3478; other->other: n=4469 0.3793
+A,"control: uncertain minus certain, mean",158,2285,-0.2521,-0.2769,-0.2308,
+A,"interaction (certain spaces), mean",,2285,-0.0093,-0.0614,0.0312,y->q: n=112 0.3303; y->other: n=602 0.3753; other->q: n=112 0.3582; other->other: n=1459 0.3939
+A,"interaction (certain spaces), median",,2285,-0.0237,-0.0670,0.0287,y->q: n=112 0.3155; y->other: n=602 0.3666; other->q: n=112 0.3517; other->other: n=1459 0.3791

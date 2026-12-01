@@ -14,4 +14,23 @@ Registered December 1, 2026, 12:36 a.m., before any gap was measured. Part of th
 
 **Decision.** Word division is supported if the Currier B interaction is negative with an interval excluding 0. It is contradicted if the interval excludes 0 on the positive side. Otherwise inconclusive at this resolution.
 
+**Implementation change before any gap was seen (12:40 a.m.).** The glyph map splits words only at certain spaces and drawings and keeps uncertain ones inside its words, so word-level ink boxes cannot measure uncertain spaces or the positive control. The first run stopped with an error before printing any gap. All gaps are therefore measured between **letter** ink boxes: the first traced letter of the right word minus the last traced letter of the left word, over the same height. A locus is used when the glyph map's words equal the ZL tokens rejoined at uncertain spaces.
+
 **Limits.** Most glyph-map placements are unchecked machine work. Ink boxes include tails and flourishes, so gaps can be negative. A narrower gap fits word division but also any habit of writing `q` close after `y`.
+
+## Result
+
+Run December 1, 2026, 12:41 a.m. with [scripts/yq_gap.py](scripts/yq_gap.py). 1,651 of 3,020 non-lockbox paragraph loci matched the glyph map exactly; they give 12,073 clean junctions. Gaps are in units of word height.
+
+**Positive control passes.** Uncertain spaces are narrower than certain ones by 0.276 (95% interval 0.266–0.288) in Currier B (776 uncertain, 8,854 certain) and 0.252 (0.231–0.277) in Currier A. The letter ink boxes resolve spacing well.
+
+| Currier B, certain spaces | Junctions | Mean gap |
+|---|---:|---:|
+| `y` → `q` | 1,355 | 0.358 |
+| `y` → other | 2,572 | 0.422 |
+| other → `q` | 458 | 0.360 |
+| other → other | 4,469 | 0.389 |
+
+**Interaction:** −0.035 (95% interval −0.055 to −0.014); with medians −0.033 (−0.060 to −0.012). Under the registered rule, **word division is supported in Currier B**: the space at `y.q` is narrower than the shapes of `y` and `q` predict. In Currier A the interaction is −0.009 (−0.061 to 0.031), inconclusive with 112 `y.q` junctions. [Values](data/index/yq-gap.csv).
+
+**How much it can explain.** The narrowing is about one eighth of the difference between uncertain and certain spaces (0.035 against 0.276). Even if it came entirely from a minority of `y.q` junctions that are really joins inside a word, written with uncertain-sized gaps, that minority would be roughly 13% of them. Removing 13% of Currier B's certain-space `y.q` pairs would lower R from 4.07 to about 3.7. Word division therefore explains part of the `-y` | `q-` association: the part that ZL already marks as uncertain and a small slice of the confident spaces. It does not explain the bulk, which sits at ordinary, full-width spaces between neighbors on the same line and stops at the line's end.
