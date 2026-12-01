@@ -28,10 +28,10 @@ data/controls/naibbe/*
 !data/controls/naibbe/inputs.csv
 !data/controls/catmus/
 !data/controls/rozanova/
+!data/controls/forme-of-cury/
 
 # Large intermediate outputs written by experiments; keep summaries, not raw dumps
 scratch/
 
 # Cached downloads used by November 30 experiments (not redistributed)
 experiments/*/cache/
-!data/controls/forme-of-cury/
