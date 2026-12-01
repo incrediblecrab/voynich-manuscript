@@ -1,0 +1,32 @@
+question,group,n_y_junctions,y_then_q,R,boot_lo95,boot_hi95,note
+left_family,-dy,3942,1568,4.587625216806484,4.06817719191111,5.175551075268817,left-family junctions=3942; reference=all non-y left words
+left_family,-ey,1887,638,3.8994851554701073,3.37594569432267,4.478044646739712,left-family junctions=1887; reference=all non-y left words
+left_family,-hy,654,182,3.2096090249626625,2.5419115486335584,3.9895440023235547,left-family junctions=654; reference=all non-y left words
+left_family,-ky,285,49,1.9829406364749083,1.4626641819305204,2.5706653247392874,left-family junctions=285; reference=all non-y left words
+left_family,-ty,118,28,2.7367461568782026,1.9045427013930953,3.5889070146818924,left-family junctions=118; reference=all non-y left words
+right_family,qok,7066,1552,4.357175205208039,3.818179844950023,4.993664029970323,right-family junctions=1952; outcome=right word in family
+right_family,qot,7066,467,3.543467575982436,2.775070687744834,4.666930693069307,right-family junctions=615; outcome=right word in family
+right_family,qol,7066,159,5.251598374985431,3.7584930273577455,7.886288286644158,right-family junctions=193; outcome=right word in family
+right_family,qop,7066,76,3.1609900305060226,2.090333049519367,5.8676082787278245,right-family junctions=103; outcome=right word in family
+right_family,other q,7066,198,3.4742295853382394,2.677081638188229,4.520153577700473,right-family junctions=262; outcome=right word in family
+position_third,first,2589,1028,3.7641714947856313,3.227448360264053,4.509651945013162,
+position_third,middle,2442,870,3.7687574877657526,3.2447051156728572,4.417449287306375,
+position_third,last,2035,593,5.524567993989482,4.609091667804737,6.828443881258102,
+tokens_remaining,1,847,305,6.467850331486695,4.8882136485281,8.976866714044158,
+tokens_remaining,2,853,294,3.8375604037400284,2.966187329965021,5.017159450897571,
+tokens_remaining,3,853,320,3.8932891087410284,3.188131313131313,4.996959562176953,
+tokens_remaining,4+,3693,1387,3.6911755516428904,3.2504288587023433,4.305004062150909,
+distance,skip_one,5701,1206,0.9558556978307899,0.8819389110225764,1.037103427605535,
+line_initial,first_vs_any,1979,268,0.7152332808810825,0.5790758065913093,0.8465396362483393,exposed=clean first words; reference=all clean words including firsts; exposed_q=268/1979 (0.135422); reference_q=3506/18517 (0.18934)
+line_initial,previous_y_vs_non_y,806,121,1.145738558036945,0.9671878422320691,1.3759613024625708,"consecutive P lines on same page, including paragraph breaks; reference=previous non-y; exposed_q=121/806 (0.150124); reference_q=144/1099 (0.131028)"
+concentration,top_10,7066,2491,,,,top_10_count=145; top_10_share=0.05820955439582497
+top_pairs,chedy>qokain,17,0.006824568446407065,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,qokeedy>qokeedy,17,0.006824568446407065,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,shedy>qokedy,17,0.006824568446407065,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,chedy>qokeey,16,0.006423123243677238,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,qokedy>qokeedy,14,0.005620232838217583,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,shedy>qokaiin,14,0.005620232838217583,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,chedy>qokedy,13,0.005218787635487756,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,qokedy>qokedy,13,0.005218787635487756,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,chedy>qol,12,0.004817342432757929,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
+top_pairs,shedy>qokeedy,12,0.004817342432757929,,,,"columns 3 and 4: pair count, share of all y-to-q junctions"
