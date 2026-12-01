@@ -27,6 +27,7 @@ data/controls/historical-works/*
 data/controls/naibbe/*
 !data/controls/naibbe/inputs.csv
 !data/controls/catmus/
+!data/controls/rozanova/
 
 # Large intermediate outputs written by experiments; keep summaries, not raw dumps
 scratch/

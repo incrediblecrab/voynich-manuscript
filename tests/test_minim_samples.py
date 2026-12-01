@@ -357,6 +357,7 @@ def test_real_outputs_consistent():
 
 
 @pytest.mark.skipif(not REAL.exists(), reason="run scripts/minim_samples.py first")
+@pytest.mark.skipif(not (ROOT / "data/yale/ms408-facsimile.pdf").exists(), reason="needs the gitignored facsimile; run scripts/fetch_sources.py")
 def test_real_outputs_reproduce_exactly():
     result = ms.run(ROOT)
     on_disk = _read(REAL)
