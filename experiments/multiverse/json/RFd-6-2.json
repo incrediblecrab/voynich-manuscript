@@ -1,0 +1,32 @@
+{
+  "edition": "RFd",
+  "experiment": 6,
+  "seed_index": 2,
+  "values": {
+    "B quire 13": {
+      "pages": 20,
+      "edge_pairs": 5748,
+      "coupling_bits": 0.25735130012005913,
+      "boot_lo95": 0.21706561162264598,
+      "boot_hi95": 0.3010368326350437
+    },
+    "B quire 20": {
+      "pages": 20,
+      "edge_pairs": 7987,
+      "coupling_bits": 0.23139538408090282,
+      "boot_lo95": 0.2022282597908214,
+      "boot_hi95": 0.28166820059873215
+    },
+    "B all": {
+      "pages": 61,
+      "edge_pairs": 15776,
+      "coupling_bits": 0.22821141713736828,
+      "boot_lo95": 0.19795305056279616,
+      "boot_hi95": 0.26907211885581434
+    },
+    "yq_share_raw_mi": 0.499233629569465
+  },
+  "decisions": {
+    "q20_gt_q13": false
+  }
+}

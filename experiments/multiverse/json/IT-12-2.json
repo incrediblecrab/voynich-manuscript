@@ -1,0 +1,23 @@
+{
+  "edition": "IT",
+  "experiment": 12,
+  "seed_index": 2,
+  "values": {
+    "end": {
+      "gap_tokens": 550,
+      "index_I": 0.819411141634061,
+      "boot_lo95": 0.6359857336301107,
+      "boot_hi95": 0.8796524144409272
+    },
+    "start": {
+      "gap_tokens": 550,
+      "index_I": 0.4838017934850353,
+      "boot_lo95": 0.35662608942297214,
+      "boot_hi95": 0.5568246425338579
+    }
+  },
+  "decisions": {
+    "end": "line-like",
+    "start": "intermediate"
+  }
+}

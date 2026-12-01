@@ -1,0 +1,23 @@
+{
+  "edition": "ZL",
+  "experiment": 12,
+  "seed_index": 1,
+  "values": {
+    "end": {
+      "gap_tokens": 550,
+      "index_I": 0.7907861219787328,
+      "boot_lo95": 0.6096791599203111,
+      "boot_hi95": 0.8416107114417759
+    },
+    "start": {
+      "gap_tokens": 552,
+      "index_I": 0.5223704166182626,
+      "boot_lo95": 0.40248902976760326,
+      "boot_hi95": 0.5989841756292912
+    }
+  },
+  "decisions": {
+    "end": "line-like",
+    "start": "intermediate"
+  }
+}

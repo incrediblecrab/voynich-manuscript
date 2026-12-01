@@ -1,0 +1,32 @@
+{
+  "edition": "ZL",
+  "experiment": 6,
+  "seed_index": 0,
+  "values": {
+    "B quire 13": {
+      "pages": 20,
+      "edge_pairs": 6003,
+      "coupling_bits": 0.2701101260283328,
+      "boot_lo95": 0.2366416987296745,
+      "boot_hi95": 0.32563150714807976
+    },
+    "B quire 20": {
+      "pages": 20,
+      "edge_pairs": 8381,
+      "coupling_bits": 0.25413984498954223,
+      "boot_lo95": 0.2241185631095949,
+      "boot_hi95": 0.2982488883627012
+    },
+    "B all": {
+      "pages": 61,
+      "edge_pairs": 16524,
+      "coupling_bits": 0.2466989355130101,
+      "boot_lo95": 0.21457734119670252,
+      "boot_hi95": 0.2927442559030374
+    },
+    "yq_share_raw_mi": 0.47213421975532394
+  },
+  "decisions": {
+    "q20_gt_q13": false
+  }
+}

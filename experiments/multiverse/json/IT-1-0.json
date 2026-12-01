@@ -1,0 +1,23 @@
+{
+  "edition": "IT",
+  "experiment": 1,
+  "seed_index": 0,
+  "values": {
+    "S1": {
+      "same_pairs": 13,
+      "pairs": 43,
+      "null_mean": 11.7357,
+      "p": 0.37576242375762425
+    },
+    "S2": {
+      "same_pairs": 7,
+      "pairs": 43,
+      "null_mean": 11.1873,
+      "p": 0.9677032296770323
+    }
+  },
+  "decisions": {
+    "sig_S1": false,
+    "sig_S2": false
+  }
+}

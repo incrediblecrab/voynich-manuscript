@@ -1,0 +1,23 @@
+{
+  "edition": "ZL",
+  "experiment": 1,
+  "seed_index": 3,
+  "values": {
+    "S1": {
+      "same_pairs": 11,
+      "pairs": 36,
+      "null_mean": 10.5612,
+      "p": 0.49965003499650035
+    },
+    "S2": {
+      "same_pairs": 6,
+      "pairs": 36,
+      "null_mean": 8.7404,
+      "p": 0.9253074692530747
+    }
+  },
+  "decisions": {
+    "sig_S1": false,
+    "sig_S2": false
+  }
+}

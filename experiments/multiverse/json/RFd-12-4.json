@@ -1,0 +1,23 @@
+{
+  "edition": "RFd",
+  "experiment": 12,
+  "seed_index": 4,
+  "values": {
+    "end": {
+      "gap_tokens": 536,
+      "index_I": 0.7586337048731588,
+      "boot_lo95": 0.5787072809553383,
+      "boot_hi95": 0.8216896251391791
+    },
+    "start": {
+      "gap_tokens": 536,
+      "index_I": 0.4340369419878842,
+      "boot_lo95": 0.3378276905188375,
+      "boot_hi95": 0.5033847582525502
+    }
+  },
+  "decisions": {
+    "end": "line-like",
+    "start": "intermediate"
+  }
+}

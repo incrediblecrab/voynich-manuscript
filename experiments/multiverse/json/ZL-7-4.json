@@ -1,0 +1,76 @@
+{
+  "edition": "ZL",
+  "experiment": 7,
+  "seed_index": 4,
+  "values": {
+    "s1": {
+      "certain": {
+        "pairs": 15001,
+        "y_then_q": 2491,
+        "y_then_other": 4575,
+        "other_then_q": 688,
+        "other_then_other": 7247,
+        "R": 4.065917734121473,
+        "boot_lo95": 3.6059388197298,
+        "boot_hi95": 4.5891733633880065
+      },
+      "uncertain": {
+        "pairs": 1317,
+        "y_then_q": 30,
+        "y_then_other": 213,
+        "other_then_q": 15,
+        "other_then_other": 1059,
+        "R": 8.839506172839506,
+        "boot_lo95": 5.07275641025641,
+        "boot_hi95": 16.651886792452828
+      },
+      "drawing": {
+        "pairs": 165,
+        "y_then_q": 7,
+        "y_then_other": 77,
+        "other_then_q": 6,
+        "other_then_other": 75,
+        "R": 1.125,
+        "boot_lo95": 0.36363636363636365,
+        "boot_hi95": 2.3571428571428568
+      },
+      "line break": {
+        "pairs": 1591,
+        "y_then_q": 116,
+        "y_then_other": 540,
+        "other_then_q": 140,
+        "other_then_other": 795,
+        "R": 1.180966898954704,
+        "boot_lo95": 0.9804114203223997,
+        "boot_hi95": 1.4092409240924093
+      },
+      "paragraph break": {
+        "pairs": 314,
+        "y_then_q": 5,
+        "y_then_other": 145,
+        "other_then_q": 4,
+        "other_then_other": 160,
+        "R": 1.3666666666666667,
+        "boot_lo95": 0.2802816901408451,
+        "boot_hi95": 6.846715328467154
+      }
+    },
+    "s2": {
+      "forms": "pooled",
+      "after_y_next_words": 7309,
+      "after_y_qo": 1563,
+      "after_y_o": 637,
+      "after_other_next_words": 9009,
+      "after_other_qo": 403,
+      "after_other_o": 1126
+    },
+    "combined_share_ratio": 1.7735107303403412,
+    "uncertain_share_yq": 0.01190003966679889,
+    "uncertain_share_all": 0.08070842014952813
+  },
+  "decisions": {
+    "H1": true,
+    "H2": false,
+    "H3_rejected": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "RFd",
+  "experiment": 1,
+  "seed_index": 2,
+  "values": {
+    "S1": {
+      "same_pairs": 9,
+      "pairs": 34,
+      "null_mean": 9.8095,
+      "p": 0.6983301669833016
+    },
+    "S2": {
+      "same_pairs": 6,
+      "pairs": 34,
+      "null_mean": 8.2852,
+      "p": 0.8858114188581142
+    }
+  },
+  "decisions": {
+    "sig_S1": false,
+    "sig_S2": false
+  }
+}

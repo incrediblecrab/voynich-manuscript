@@ -17,3 +17,29 @@ Registered December 1, 2026, 9:30 a.m., before any experiment below was run on I
 **Decision.** A decision is **edition-robust** if it is the same in ZL, IT and RFd. Otherwise it is reported as edition-dependent, with the values.
 
 **Compute.** A GitHub Actions matrix (edition × experiment × seed), artifacts only, as for the coupling grid. One ZL cell per experiment is rerun locally and must reproduce the committed ZL result before any other cell is read.
+
+## Result
+
+Run on GitHub Actions, December 1, 2026, 9:35 a.m. ([run 46669122840](https://github.com/incrediblecrab/voynich-manuscript/actions/runs/46669122840), 61 jobs, all succeeded). All four ZL seed-0 cells reproduced the committed results locally and again inside the workflow. [Decisions by edition and seed](experiments/multiverse/multiverse.csv) · [cell outputs](experiments/multiverse/json/).
+
+| Experiment | Decision | ZL | IT | RFd | Verdict |
+|---|---|---|---|---|---|
+| 1 Herbal leaf adjacency | S1 significant | no (5/5) | no | no | **edition-robust** |
+| | S2 significant | no | no | no | **edition-robust** |
+| 6 Currier B by section | quire 20 above quire 13 | no | no | no | **edition-robust** |
+| 7 `-y` / `qo-` | H1 word division | yes (5/5) | not computable | not computable | edition-dependent |
+| | H2 neighbor rule | no | no | no | **edition-robust** |
+| | H3 rejected | yes | yes | yes | **edition-robust** |
+| 12 Drawing gaps | before a drawing | line-like | line-like | line-like | **edition-robust** |
+| | after a drawing | intermediate | intermediate | intermediate | **edition-robust** |
+
+**H1 is not computable outside ZL, and that matters for its reading.** IT marks no uncertain spaces at all. RFd has 312 uncertain junctions in Currier B and not one `y`→`q` among them, so R is undefined. There, `y.q` pairs are 0.2% of uncertain junctions against 2.1% of all junctions, the same under-representation that [undercuts word division in ZL](YQ-MECHANISM-PROTOCOL.md#result).
+
+**Values, seed 0.**
+- **`y`→`q` share of Currier B's raw mutual information:** 0.472 (ZL), 0.505 (IT), 0.499 (RFd).
+- **R at certain spaces:** 4.07, 4.37, 4.34.
+- **R across line breaks:** 1.18, 1.21, 1.20, each interval touching 1.
+- **Drawing-gap index before a drawing:** 0.79, 0.82, 0.76. After a drawing: 0.52, 0.48, 0.43.
+- **Herbal same-leaf first-sign matches:** 11/36, 13/43, 9/34.
+
+Every registered decision that the three editions can all compute comes out the same in each of them and in every seed.
