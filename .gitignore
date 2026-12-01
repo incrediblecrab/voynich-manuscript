@@ -29,6 +29,7 @@ data/controls/naibbe/*
 !data/controls/catmus/
 !data/controls/rozanova/
 !data/controls/forme-of-cury/
+!data/controls/recipes/
 
 # Large intermediate outputs written by experiments; keep summaries, not raw dumps
 scratch/
