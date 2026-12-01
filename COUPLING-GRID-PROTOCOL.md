@@ -28,3 +28,18 @@ Three local cells were run to check the runner (break spacing, N = 2,000): ZL ga
 - **rf152d:** RF with `@152;` read as `d`, then strict splitting.
 
 Locally, strict ZL gave B 0.251 and strict RF 0.258; rf152d RF gave 0.247. The registered decisions are judged on the registered variant only; the variants are reported beside them.
+
+## Result
+
+Run on GitHub Actions, December 1, 2026, 9:22 a.m. ([run 46666506410](https://github.com/incrediblecrab/voynich-manuscript/actions/runs/46666506410), 58 jobs, all succeeded). The Actions cell ZL/break/2000 reproduced the local run to every digit (Currier B 0.24538). [Registered grid](experiments/coupling-grid/coupling-grid.csv) · [strict variant](experiments/coupling-grid/coupling-grid-strict.csv) · [RFd variant](experiments/coupling-grid/coupling-grid-rf152d.csv) · [all cell outputs](experiments/coupling-grid/json/).
+
+**Currier A within scribal range: robust.** In all 18 EVA cells, 21–54% of eligible graphemic manuscripts reach Currier A's coupling.
+
+**Currier B above all medieval manuscripts as written: robust only on the normalized measure.**
+- **Normalized:** in all 24 cells, all four editions included, Currier B (0.084–0.110) exceeds every eligible graphemic manuscript (maximum 0.060–0.072).
+- **Raw bits against the 14th- and 15th-century maximum:** the claim fails in 13 of the 18 EVA cells, for three separate reasons.
+  - **Draw size.** At 1,000 pairs, 127 fourteenth- and fifteenth-century manuscripts are eligible instead of 71. Two short ones, Paris, BnF, esp. 285 (0.287, 1,138 pairs) and a Laurenziana Latin manuscript (0.272, 1,065 pairs), exceed Currier B in every edition.
+  - **Spacing rule.** Joining ZL's uncertain spaces lowers Currier B from about 0.25 to 0.21, below the 2,000- and 4,000-pair maxima (0.228 and 0.218).
+  - **Edition.** IT's Currier B (0.226 at 2,000 pairs, breaking spaces) falls just short of 0.228. RF falls short in every cell, because RF codes a common `d`-form as `@152;`; in the strict and RFd variants RF matches ZL (0.247–0.259 at 2,000 and 4,000 pairs).
+
+**What changes.** The earlier wording, that Currier B's coupling "exceeds every 14th- and 15th-century book tested", holds for ZL with uncertain spaces counted as breaks and draws of 2,000 or more. It does not survive other reasonable choices. The finding that survives every choice tested is the normalized one: per bit of available edge uncertainty, Currier B's edge glyphs are more tightly coupled than in any of the 109–181 eligible CATMuS manuscripts. The raw difference sits close to the upper end of what real scribes produced. GC, whose alphabet is finer, gives raw values of 0.22–0.30 and the same normalized ordering.

@@ -1,0 +1,18 @@
+{
+  "edition": "ZL",
+  "uncertain": "break",
+  "pairs": 1000,
+  "variant": "strict",
+  "results": {
+    "A": {
+      "edge_pairs": 5799,
+      "bits": 0.11861437191915954,
+      "normalized": 0.04390166447155506
+    },
+    "B": {
+      "edge_pairs": 16483,
+      "bits": 0.2461063450023004,
+      "normalized": 0.10997773441391734
+    }
+  }
+}

@@ -1,0 +1,4430 @@
+[
+  {
+    "ms": "Aarau, Aargauer Kantonsbibliothek, MsWettF 15",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3093,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Aarau, Aargauer Kantonsbibliothek, MsWettF 15",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2716,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Arras, Médiathèque de l'Abbaye Saint-Vaast - 315 (CGM 861)",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2047,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Arras, Médiathèque de l'Abbaye Saint-Vaast - 315 (CGM 861)",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1969,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Auxerre, Archives départementales de l'Yonne - H 2404",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 165,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Auxerre, Archives départementales de l'Yonne - H 2404",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 157,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Berlin, Staatsbibliothek, Germ. Oct. 511",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 114,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Berlin, Staatsbibliothek, Germ. Oct. 511",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 114,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Berlin, Staatsbibliothek, Hdschr. 25",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 705,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Berlin, Staatsbibliothek, Hdschr. 25",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 696,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Bern, Burgerbibliothek, 354",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1073,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Bern, Burgerbibliothek, 354",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1009,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 1805",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 8185,
+    "bits": 0.0953865007697258,
+    "normalized": 0.024747371065866726
+  },
+  {
+    "ms": "Brussels, KBR, 1805",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 8185,
+    "bits": 0.05040362499346322,
+    "normalized": 0.01704725143689089
+  },
+  {
+    "ms": "Brussels, KBR, 2485",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 16699,
+    "bits": 0.09257216478702512,
+    "normalized": 0.02767080391708509
+  },
+  {
+    "ms": "Brussels, KBR, 2485",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 16691,
+    "bits": 0.06781308130684832,
+    "normalized": 0.025771841099860145
+  },
+  {
+    "ms": "Brussels, KBR, 2849-51",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 17175,
+    "bits": 0.09544361546959032,
+    "normalized": 0.024434121927507494
+  },
+  {
+    "ms": "Brussels, KBR, 2849-51",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 17175,
+    "bits": 0.04250569078491682,
+    "normalized": 0.014029399056974876
+  },
+  {
+    "ms": "Brussels, KBR, 2905",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2362,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 2905",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2362,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 2979",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 183,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 2979",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 183,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 3091",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1883,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 3091",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1883,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 3093-95",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 30438,
+    "bits": 0.07072159300383071,
+    "normalized": 0.01824179719736866
+  },
+  {
+    "ms": "Brussels, KBR, 3093-95",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 30426,
+    "bits": 0.027764022327704353,
+    "normalized": 0.009256884905035343
+  },
+  {
+    "ms": "Brussels, KBR, 394-98",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3326,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Brussels, KBR, 394-98",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3326,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Bruxelles, KBR, 9232",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 7339,
+    "bits": 0.048820971590278935,
+    "normalized": 0.015716960320660514
+  },
+  {
+    "ms": "Bruxelles, KBR, 9232",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 7335,
+    "bits": 0.05156180841557464,
+    "normalized": 0.016594078988518546
+  },
+  {
+    "ms": "Cambridge, Corpus Christi College, MS 165",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 1248,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, Corpus Christi College, MS 165",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 1241,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, Corpus Christi College, MS 236",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 973,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, Corpus Christi College, MS 236",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 957,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, Corpus Christi College, MS 29",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 7057,
+    "bits": 0.06506568813486244,
+    "normalized": 0.012918295667417404
+  },
+  {
+    "ms": "Cambridge, Corpus Christi College, MS 29",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 6448,
+    "bits": 0.01689223449834228,
+    "normalized": 0.004506068460044417
+  },
+  {
+    "ms": "Cambridge, University Library, MS Ff.1.28",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 614,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, University Library, MS Ff.1.28",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 589,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, University Library, ms. Add. 3020",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1172,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge, University Library, ms. Add. 3020",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1130,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge. Harvard University Library, MS Typ 316",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1154,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cambridge. Harvard University Library, MS Typ 316",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1151,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cologne, Bodmer, 168",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 12625,
+    "bits": 0.15518653616052822,
+    "normalized": 0.04196247179812504
+  },
+  {
+    "ms": "Cologne, Bodmer, 168",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 12622,
+    "bits": 0.13450897308772825,
+    "normalized": 0.03771469989845871
+  },
+  {
+    "ms": "Cologny-Geneve, Fondation Martin Bodmer, Cod. Bodmer 55",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 702,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Cologny-Geneve, Fondation Martin Bodmer, Cod. Bodmer 55",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 679,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Dublin, Library of Trinity College Dublin, ms. 524",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1420,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Dublin, Library of Trinity College Dublin, ms. 524",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1249,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Edimburgh, National Library of Scotland, Adv. ms. 34.5.3",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1929,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Edimburgh, National Library of Scotland, Adv. ms. 34.5.3",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1691,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, BNCF, Conventi Soppressi C.III.1262",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3557,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, BNCF, Conventi Soppressi C.III.1262",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3348,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, BNCF, Palatino 343",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2150,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, BNCF, Palatino 343",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2024,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 33.31",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1065,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 33.31",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1046,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 39.34",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 636,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 39.34",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 633,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 40.25",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2283,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 40.25",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2247,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.08",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2725,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.08",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2609,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.09",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1141,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Florence, Biblioteca Medicea Laurenziana, Laur. Plut. 53.09",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1113,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Ghent, UL, 941",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 11396,
+    "bits": 0.03873659039060745,
+    "normalized": 0.01122960121039036
+  },
+  {
+    "ms": "Ghent, UL, 941",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 11396,
+    "bits": 0.026768359649526386,
+    "normalized": 0.009289973717882495
+  },
+  {
+    "ms": "Ghent, UL, HS.0011",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 4554,
+    "bits": 0.042156949230698994,
+    "normalized": 0.010831371590723296
+  },
+  {
+    "ms": "Ghent, UL, HS.0011",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 4478,
+    "bits": 0.03385957684212579,
+    "normalized": 0.009525287234329358
+  },
+  {
+    "ms": "Graz, Universitätsbibliothek, Ms. 1265",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 6565,
+    "bits": 0.10955692849886536,
+    "normalized": 0.022944918076391534
+  },
+  {
+    "ms": "Graz, Universitätsbibliothek, Ms. 1265",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 5981,
+    "bits": 0.023324284069386473,
+    "normalized": 0.006532352166852879
+  },
+  {
+    "ms": "Leipzig, Universitäts Bibliothek Leipzig, Ms 758",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3857,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Leipzig, Universitäts Bibliothek Leipzig, Ms 758",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3647,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "London, British Library, Harley MS 3041",
+    "language": "Occitan",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 387,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "London, British Library, Harley MS 3041",
+    "language": "Occitan",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 386,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "London, British Library, Harley MS 7403 ",
+    "language": "Occitan",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 772,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "London, British Library, Harley MS 7403 ",
+    "language": "Occitan",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 769,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "London, British Library, Nero E VI",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 10354,
+    "bits": 0.2177370273368937,
+    "normalized": 0.0490899813144615
+  },
+  {
+    "ms": "London, British Library, Nero E VI",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 9225,
+    "bits": 0.09463972949367665,
+    "normalized": 0.025588295512304286
+  },
+  {
+    "ms": "Madrid, BNE, Inc. 901",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 32351,
+    "bits": 0.07242549844246349,
+    "normalized": 0.022164835332659734
+  },
+  {
+    "ms": "Madrid, BNE, Inc. 901",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 31266,
+    "bits": 0.05442988460992717,
+    "normalized": 0.018103015578932468
+  },
+  {
+    "ms": "Madrid, BNE, MSS. 12732",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 494,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, MSS. 12732",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 470,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, MSS. 3995",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1058,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, MSS. 3995",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 983,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, MSS. 6406",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 297,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, MSS. 6406",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 269,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, ms. 4183",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 427,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, BNE, ms. 4183",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 412,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, Biblioteca Real, ms. II/215",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1606,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, Biblioteca Real, ms. II/215",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1542,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, Fundación Lázaro Galdiano, mss 289",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 32490,
+    "bits": 0.07345200223390992,
+    "normalized": 0.02261188710718879
+  },
+  {
+    "ms": "Madrid, Fundación Lázaro Galdiano, mss 289",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 30938,
+    "bits": 0.05399328819772577,
+    "normalized": 0.017519953446684906
+  },
+  {
+    "ms": "Madrid, Instituto Valencia de don Juan, 2.6.I.5",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1860,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Madrid, Instituto Valencia de don Juan, 2.6.I.5",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1772,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Milano, BT, Triv. 1080",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2282,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Milano, BT, Triv. 1080",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2156,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Munich, Bayerische Staatsbibliothek, CLM 13027",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 5830,
+    "bits": 0.12147026821965576,
+    "normalized": 0.02412429071216227
+  },
+  {
+    "ms": "Munich, Bayerische Staatsbibliothek, CLM 13027",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 5182,
+    "bits": 0.02197498486455086,
+    "normalized": 0.005971076380843304
+  },
+  {
+    "ms": "Mâcon, Archives de Saône et Loire, G 443",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1080,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Mâcon, Archives de Saône et Loire, G 443",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1019,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Nice, AM, AA 1/04",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 133,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Nice, AM, AA 1/04",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 121,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Canon. Ital. 160",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 877,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Canon. Ital. 160",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 856,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Canon. Ital. 260",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2727,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Canon. Ital. 260",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2721,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Canon. Ital. 49",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1054,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Canon. Ital. 49",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1023,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Digby 94",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1906,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Digby 94",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1793,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Rawl. B. 499",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 737,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Rawl. B. 499",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 721,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Span. d. 1",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 112,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Span. d. 1",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 110,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Span. d. 2/1",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 245,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Span. d. 2/1",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 233,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Top. Glouc. d. 2",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 1396,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Bodleian Library, MS. Top. Glouc. d. 2",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 1350,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Christ Church Archives, D&C VI.1",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1594,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Oxford, Christ Church Archives, D&C VI.1",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1442,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 106B",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 548,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 106B",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 527,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 108A",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2166,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 108A",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2012,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 108B",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1771,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 108B",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1688,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 110",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1381,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 110",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1296,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 125",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2031,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Archives nationales, LL 125",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1917,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BIU Santé, Médecine, 5119",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1554,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BIU Santé, Médecine, 5119",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1523,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Bibliothèque inter-universitaire de la Sorbonne, 193",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 6089,
+    "bits": 0.1050651088895495,
+    "normalized": 0.020825720048130592
+  },
+  {
+    "ms": "Paris, Bibliothèque inter-universitaire de la Sorbonne, 193",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 5397,
+    "bits": 0.02757867754596365,
+    "normalized": 0.007287244457151886
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 1046",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2070,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 1046",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1995,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3346",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1465,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3346",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1456,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3350",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1593,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3350",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1591,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3516",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 8957,
+    "bits": 0.08945064133961558,
+    "normalized": 0.023872100582568386
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3516",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 8409,
+    "bits": 0.058184331578775894,
+    "normalized": 0.017836043512825587
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3525",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 957,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 3525",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 928,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 5070",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1143,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 5070",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1138,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 5103",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 3392,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Arsenal, 5103",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 3390,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAF 10039",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 653,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAF 10039",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 628,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAF 23686",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3917,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAF 23686",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 3650,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAF 6213",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2194,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAF 6213",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2191,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 1909",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 996,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 1909",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 995,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 632",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1236,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 632",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1183,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 730",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2090,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 730",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2040,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 775",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2524,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, NAL 775",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2321,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-364",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1244,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-364",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1244,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-674",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 8727,
+    "bits": 0.05835574088012948,
+    "normalized": 0.01694721125209971
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-674",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 8463,
+    "bits": 0.050610918685896164,
+    "normalized": 0.01543602171759573
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-733",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 3654,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-733",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 3500,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-82",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1935,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-82",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1935,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-930",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 6322,
+    "bits": 0.11615762866493509,
+    "normalized": 0.032861908376583523
+  },
+  {
+    "ms": "Paris, BnF, Rés. Y2-930",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 6246,
+    "bits": 0.1068067180521047,
+    "normalized": 0.03145459847957789
+  },
+  {
+    "ms": "Paris, BnF, Rés. YE-1325",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 1924,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. YE-1325",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 1917,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. YE-1395",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 1807,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. YE-1395",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 1794,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. YE-281",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1471,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. YE-281",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1465,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Rés. Z-2442",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 4257,
+    "bits": 0.06289118470859327,
+    "normalized": 0.018798385105092418
+  },
+  {
+    "ms": "Paris, BnF, Rés. Z-2442",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 4184,
+    "bits": 0.05851022211858281,
+    "normalized": 0.018062116315828904
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 11",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1124,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 11",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1111,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 12",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 636,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 12",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 613,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 16",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 688,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 16",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 687,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 35",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 826,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Smith-Lesouëf 35",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 819,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 1103",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 8242,
+    "bits": 0.10975742603325914,
+    "normalized": 0.0302075855016814
+  },
+  {
+    "ms": "Paris, BnF, Velins 1103",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 7850,
+    "bits": 0.08876862375516421,
+    "normalized": 0.026536298479166408
+  },
+  {
+    "ms": "Paris, BnF, Velins 1159",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2488,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 1159",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2435,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 360",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 3037,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 360",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2906,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 488",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 4559,
+    "bits": 0.09086882184382589,
+    "normalized": 0.028116651372490125
+  },
+  {
+    "ms": "Paris, BnF, Velins 488",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 4510,
+    "bits": 0.08281898754208206,
+    "normalized": 0.026501943333153415
+  },
+  {
+    "ms": "Paris, BnF, Velins 611",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2441,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 611",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2368,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 690",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 6669,
+    "bits": 0.09596025903091862,
+    "normalized": 0.02828092234344205
+  },
+  {
+    "ms": "Paris, BnF, Velins 690",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 6516,
+    "bits": 0.08186278036393063,
+    "normalized": 0.02509298822584472
+  },
+  {
+    "ms": "Paris, BnF, Velins 906",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 3559,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, Velins 906",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 3504,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 110",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2634,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 110",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2613,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 12",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1091,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 12",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1056,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 161",
+    "language": "Castilian",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 3861,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 161",
+    "language": "Castilian",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 3860,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 218",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 326,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 218",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 319,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 225",
+    "language": "Catalan",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 986,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 225",
+    "language": "Catalan",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 986,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 229",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 880,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 229",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 880,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 256",
+    "language": "Castilian",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2207,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 256",
+    "language": "Castilian",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2148,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 285",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1138,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 285",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1028,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 286",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1610,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 286",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1526,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 305",
+    "language": "Catalan",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1941,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 305",
+    "language": "Catalan",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1911,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 325",
+    "language": "Castilian",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 2974,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 325",
+    "language": "Castilian",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 2968,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 33",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3029,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 33",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2897,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 36",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3177,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 36",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3019,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 368",
+    "language": "Castilian",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 1488,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 368",
+    "language": "Castilian",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 1488,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 37",
+    "language": "Gallician",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 1643,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 37",
+    "language": "Gallician",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 1584,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 43",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 4134,
+    "bits": 0.14521329548534623,
+    "normalized": 0.04032637227783851
+  },
+  {
+    "ms": "Paris, BnF, esp. 43",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3956,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 44",
+    "language": "Catalan",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2016,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 44",
+    "language": "Catalan",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1988,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 440",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1540,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 440",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1467,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 458",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 4764,
+    "bits": 0.19633117132257094,
+    "normalized": 0.05973768584022415
+  },
+  {
+    "ms": "Paris, BnF, esp. 458",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 4433,
+    "bits": 0.13560529157105655,
+    "normalized": 0.0457196858736892
+  },
+  {
+    "ms": "Paris, BnF, esp. 480",
+    "language": "Castilian",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2393,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 480",
+    "language": "Castilian",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2220,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 533",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1539,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 533",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1538,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 548",
+    "language": "Catalan",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 977,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 548",
+    "language": "Catalan",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 969,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 563",
+    "language": "Catalan",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2258,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 563",
+    "language": "Catalan",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2231,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 65",
+    "language": "Navarrese",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3129,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 65",
+    "language": "Navarrese",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3026,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 98",
+    "language": "Catalan",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2346,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, esp. 98",
+    "language": "Catalan",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2308,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 104",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3522,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 104",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 3373,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 11610",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 966,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 11610",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 964,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12551",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 972,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12551",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 967,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12554",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1462,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12554",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1446,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12558",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3217,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12558",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 3017,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12563",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1901,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12563",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1862,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12575",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1188,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12575",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1188,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12581",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2026,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12581",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1947,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12603",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3062,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12603",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2921,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12615",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 701,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12615",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 701,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12779",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1409,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 12779",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1396,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 13496",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 734,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 13496",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 704,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 13509",
+    "language": "Occitan",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1379,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 13509",
+    "language": "Occitan",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1378,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 13568",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 705,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 13568",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 705,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1357",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2130,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1357",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2102,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1376",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3191,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1376",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3071,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1419",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1556,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1419",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1474,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1443",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2159,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1443",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2018,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1450",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3096,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1450",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2840,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 146",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1780,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 146",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1723,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1553",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2342,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1553",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2242,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1593",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1625,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1593",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1571,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1635",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1090,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1635",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1055,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1669",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2296,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1669",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2282,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 17229",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3169,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 17229",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 3109,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1728",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2708,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1728",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2644,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 185",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 7500,
+    "bits": 0.08637257685400454,
+    "normalized": 0.02677493494982362
+  },
+  {
+    "ms": "Paris, BnF, fr. 185",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 7358,
+    "bits": 0.06872591988585167,
+    "normalized": 0.021975635033564953
+  },
+  {
+    "ms": "Paris, BnF, fr. 1881",
+    "language": "French",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 704,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1881",
+    "language": "French",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 696,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 19152",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2638,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 19152",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2510,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 1984",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 4248,
+    "bits": 0.08214049558773164,
+    "normalized": 0.025570191656862314
+  },
+  {
+    "ms": "Paris, BnF, fr. 1984",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 4215,
+    "bits": 0.0788445652870641,
+    "normalized": 0.025118992628427546
+  },
+  {
+    "ms": "Paris, BnF, fr. 20050",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 882,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 20050",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 850,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 2168",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1899,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 2168",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1805,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 2173",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1161,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 2173",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1107,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 22549",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 10817,
+    "bits": 0.05990433757028078,
+    "normalized": 0.018741093544969716
+  },
+  {
+    "ms": "Paris, BnF, fr. 22549",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 10568,
+    "bits": 0.053416939919003203,
+    "normalized": 0.017271833338300183
+  },
+  {
+    "ms": "Paris, BnF, fr. 23117",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 4265,
+    "bits": 0.11387139080817381,
+    "normalized": 0.031882484232325925
+  },
+  {
+    "ms": "Paris, BnF, fr. 23117",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 4012,
+    "bits": 0.07245812479516417,
+    "normalized": 0.022103850221426517
+  },
+  {
+    "ms": "Paris, BnF, fr. 24428",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 6407,
+    "bits": 0.210280948590086,
+    "normalized": 0.05555407225493756
+  },
+  {
+    "ms": "Paris, BnF, fr. 24428",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 6058,
+    "bits": 0.17456775409619996,
+    "normalized": 0.04984497353023151
+  },
+  {
+    "ms": "Paris, BnF, fr. 25545",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1560,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 25545",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1478,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 2701",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2250,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 2701",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2244,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 411",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 828,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 411",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 816,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 412",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 32986,
+    "bits": 0.07236398544419542,
+    "normalized": 0.023206022551992125
+  },
+  {
+    "ms": "Paris, BnF, fr. 412",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 32908,
+    "bits": 0.06281038709694578,
+    "normalized": 0.02012904415308369
+  },
+  {
+    "ms": "Paris, BnF, fr. 413",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 4375,
+    "bits": 0.03829492359670856,
+    "normalized": 0.011792543086888025
+  },
+  {
+    "ms": "Paris, BnF, fr. 413",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 4297,
+    "bits": 0.030774133229773216,
+    "normalized": 0.009760777402688488
+  },
+  {
+    "ms": "Paris, BnF, fr. 5024",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1912,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 5024",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1794,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 574",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 420,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 574",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 392,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 604",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1671,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 604",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1638,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 619",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2357,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 619",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2321,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 6447",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3047,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 6447",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2822,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 747",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 996,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 747",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 946,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 777",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2457,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 777",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2357,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 837",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2411,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 837",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2271,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 840",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1105,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 840",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1075,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, fr. 844",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 4500,
+    "bits": 0.04197570489803419,
+    "normalized": 0.01332171494627497
+  },
+  {
+    "ms": "Paris, BnF, fr. 844",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 4483,
+    "bits": 0.041478356965330046,
+    "normalized": 0.01326186921461848
+  },
+  {
+    "ms": "Paris, BnF, ita. 1019",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1499,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 1019",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1488,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 1534",
+    "language": "Italian",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 781,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 1534",
+    "language": "Italian",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 780,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 1729",
+    "language": "Italian",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 4543,
+    "bits": 0.08102427066498871,
+    "normalized": 0.02735819761467726
+  },
+  {
+    "ms": "Paris, BnF, ita. 1729",
+    "language": "Italian",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 4543,
+    "bits": 0.060592903984879654,
+    "normalized": 0.022312526559991414
+  },
+  {
+    "ms": "Paris, BnF, ita. 434",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1342,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 434",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1311,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 481",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2815,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 481",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2672,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 583",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1729,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 583",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1655,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 590",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1464,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 590",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1352,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 594",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 966,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 594",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 889,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 70",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1331,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 70",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1326,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 783",
+    "language": "Venitian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 753,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 783",
+    "language": "Venitian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 743,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 79",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1988,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 79",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1953,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 820",
+    "language": "Italian",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 700,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 820",
+    "language": "Italian",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 698,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 912",
+    "language": "Venitian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 319,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, ita. 912",
+    "language": "Venitian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 313,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 10996",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 769,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 10996",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 739,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 14137",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 655,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 14137",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 641,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 14354",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3370,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 14354",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3286,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 14650",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1446,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 14650",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1441,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 15168",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 5293,
+    "bits": 0.08179937715051523,
+    "normalized": 0.01792270962868792
+  },
+  {
+    "ms": "Paris, BnF, lat. 15168",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 4890,
+    "bits": 0.029984657666390236,
+    "normalized": 0.008480976800940497
+  },
+  {
+    "ms": "Paris, BnF, lat. 16085",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1562,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16085",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1511,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16195",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 3557,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16195",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 3123,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16204",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2814,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16204",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2676,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16657",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1325,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 16657",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1239,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 17903",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2217,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 17903",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2157,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 5657",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1343,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 5657",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1243,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 6337",
+    "language": "Latin",
+    "century": 16,
+    "version": "G",
+    "edge_pairs": 889,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 6337",
+    "language": "Latin",
+    "century": 16,
+    "version": "L",
+    "edge_pairs": 868,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 6395",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2540,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 6395",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2461,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 7720",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2180,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 7720",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2096,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 8001",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2616,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 8001",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2482,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 8236",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1196,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, BnF, lat. 8236",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1168,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Mazarine, 1553",
+    "language": "French",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 1386,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Mazarine, 1553",
+    "language": "French",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 1319,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Mazarine, 920",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 9156,
+    "bits": 0.04301784505155094,
+    "normalized": 0.012499290393920446
+  },
+  {
+    "ms": "Paris, Mazarine, 920",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 9156,
+    "bits": 0.023765529005049996,
+    "normalized": 0.008259672321247144
+  },
+  {
+    "ms": "Paris, Mazarine, ms. 915",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 3982,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Paris, Mazarine, ms. 915",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 3587,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, College of Physicians, 10a 135",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1329,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, College of Physicians, 10a 135",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1212,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, Rosenbach Foundation, ms. 482/2",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1868,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, Rosenbach Foundation, ms. 482/2",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1739,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, University of Pennsylvania, Codex 660",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2414,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, University of Pennsylvania, Codex 660",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2399,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Philadelphia, University of Pennsylvania, Codex 909",
+    "language": "French",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 14321,
+    "bits": 0.05254947976900186,
+    "normalized": 0.01512226689654147
+  },
+  {
+    "ms": "Philadelphia, University of Pennsylvania, Codex 909",
+    "language": "French",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 13851,
+    "bits": 0.03872782032853579,
+    "normalized": 0.011961796927293891
+  },
+  {
+    "ms": "Rouen, Bibliothèque Municipale, Ms. Leber 1158",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2442,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Rouen, Bibliothèque Municipale, Ms. Leber 1158",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 2298,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Saint Petersburg, BAN, O 256",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 4380,
+    "bits": 0.09032188365725372,
+    "normalized": 0.025036405069714013
+  },
+  {
+    "ms": "Saint Petersburg, BAN, O 256",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 4380,
+    "bits": 0.05057285014320928,
+    "normalized": 0.017575388330538178
+  },
+  {
+    "ms": "Saint-Omer, BM 716, Tome 7",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 2555,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Saint-Omer, BM 716, Tome 7",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 2433,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2011",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 339,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2011",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 314,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2097",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1565,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2097",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1487,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2654",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 430,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2654",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 430,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2709",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 19054,
+    "bits": 0.10608613048503338,
+    "normalized": 0.030278564853599893
+  },
+  {
+    "ms": "Salamanca, Biblioteca Histórica USAL, 2709",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 17924,
+    "bits": 0.07239082098444727,
+    "normalized": 0.023404353008929377
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, K.I.5",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 2045,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, K.I.5",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1914,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, T-III-5",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 252,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, T-III-5",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 244,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, Z-I-12",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 520,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, Z-I-12",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 511,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, Z-III-9",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 193,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, Z-III-9",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 187,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, a-II-17",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 520,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, a-II-17",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 497,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, b-II-11",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 280,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, b-II-11",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 276,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, b-IV-15",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 343,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, b-IV-15",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 321,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, b-IV-21",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 134,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "San Lorenzo de El Escorial, RBME, b-IV-21",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 134,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Sevilla, Biblioteca Universitaria, ms. 332/131",
+    "language": "Castilian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1637,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Sevilla, Biblioteca Universitaria, ms. 332/131",
+    "language": "Castilian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1576,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Strasbourg, Bibliothèque nationale et universitaire, Ms.1.808",
+    "language": "Italian",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 599,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Strasbourg, Bibliothèque nationale et universitaire, Ms.1.808",
+    "language": "Italian",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 594,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01053",
+    "language": "Latin",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1439,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01053",
+    "language": "Latin",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1345,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01114",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 431,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01114",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 427,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01125",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 338,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01125",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 330,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01237",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 827,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 01237",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 784,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 03043",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 221,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 03043",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 219,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 05288",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 735,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Toronto, Thomas Fisher Rare Book Library, MSS 05288",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 727,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Valladolid, Biblioteca de Santa Cruz, ms. 251",
+    "language": "Castilian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 54936,
+    "bits": 0.1426158081827314,
+    "normalized": 0.039107997760320715
+  },
+  {
+    "ms": "Valladolid, Biblioteca de Santa Cruz, ms. 251",
+    "language": "Castilian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 52505,
+    "bits": 0.09799517341755068,
+    "normalized": 0.030727394590536812
+  },
+  {
+    "ms": "Vatican, Biblioteca Apostolica Vaticana, Ott. lat. 2373",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 2254,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vatican, Biblioteca Apostolica Vaticana, Ott. lat. 2373",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 2162,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vatican, Biblioteca Apostolica Vaticana, Pal. lat. 373",
+    "language": "Latin",
+    "century": 15,
+    "version": "G",
+    "edge_pairs": 1753,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vatican, Biblioteca Apostolica Vaticana, Pal. lat. 373",
+    "language": "Latin",
+    "century": 15,
+    "version": "L",
+    "edge_pairs": 1628,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vatican, Biblioteca Apostolica Vaticana, Reg.lat. 1616",
+    "language": "French",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 11062,
+    "bits": 0.1861967839310594,
+    "normalized": 0.04643181956894538
+  },
+  {
+    "ms": "Vatican, Biblioteca Apostolica Vaticana, Reg.lat. 1616",
+    "language": "French",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 10560,
+    "bits": 0.12186913437557026,
+    "normalized": 0.033981632493694174
+  },
+  {
+    "ms": "Venise. Biblioteca nazionale Marciana, MS it. Z. 50",
+    "language": "Italian",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 950,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Venise. Biblioteca nazionale Marciana, MS it. Z. 50",
+    "language": "Italian",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 889,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vienna, ÖNB, 12.857",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 132,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vienna, ÖNB, 12.857",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 132,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vienna, ÖNB, 12.905",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 6232,
+    "bits": 0.062400260352517535,
+    "normalized": 0.017056451787355414
+  },
+  {
+    "ms": "Vienna, ÖNB, 12.905",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 6231,
+    "bits": 0.03482570363806349,
+    "normalized": 0.011382963515811402
+  },
+  {
+    "ms": "Vienna, ÖNB, 13.708",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 17534,
+    "bits": 0.05944623716299641,
+    "normalized": 0.015187193903419119
+  },
+  {
+    "ms": "Vienna, ÖNB, 13.708",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 17533,
+    "bits": 0.02101458763353207,
+    "normalized": 0.006893594535748957
+  },
+  {
+    "ms": "Vienna, ÖNB, 65",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "G",
+    "edge_pairs": 1351,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "Vienna, ÖNB, 65",
+    "language": "Middle Dutch",
+    "century": 14,
+    "version": "L",
+    "edge_pairs": 1351,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "York, University of York, York Registers Abp Reg 2",
+    "language": "Latin",
+    "century": 13,
+    "version": "G",
+    "edge_pairs": 926,
+    "bits": null,
+    "normalized": null
+  },
+  {
+    "ms": "York, University of York, York Registers Abp Reg 2",
+    "language": "Latin",
+    "century": 13,
+    "version": "L",
+    "edge_pairs": 862,
+    "bits": null,
+    "normalized": null
+  }
+]

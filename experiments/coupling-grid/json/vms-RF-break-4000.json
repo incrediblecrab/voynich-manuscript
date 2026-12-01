@@ -1,0 +1,18 @@
+{
+  "edition": "RF",
+  "uncertain": "break",
+  "pairs": 4000,
+  "variant": "registered",
+  "results": {
+    "A": {
+      "edge_pairs": 5395,
+      "bits": 0.10567265090717984,
+      "normalized": 0.03929134943479508
+    },
+    "B": {
+      "edge_pairs": 14219,
+      "bits": 0.21256495335373277,
+      "normalized": 0.09178786049527617
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "edition": "ZL",
+  "uncertain": "join",
+  "pairs": 2000,
+  "variant": "registered",
+  "results": {
+    "A": {
+      "edge_pairs": 5363,
+      "bits": 0.08310661684317414,
+      "normalized": 0.03131562121868178
+    },
+    "B": {
+      "edge_pairs": 15195,
+      "bits": 0.21093341363326465,
+      "normalized": 0.09743624038234285
+    }
+  }
+}

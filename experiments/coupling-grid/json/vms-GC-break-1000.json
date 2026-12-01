@@ -1,0 +1,18 @@
+{
+  "edition": "GC",
+  "uncertain": "break",
+  "pairs": 1000,
+  "variant": "registered",
+  "results": {
+    "A": {
+      "edge_pairs": 5788,
+      "bits": 0.1321988750822402,
+      "normalized": 0.04397301725819856
+    },
+    "B": {
+      "edge_pairs": 17602,
+      "bits": 0.27648021161290426,
+      "normalized": 0.09895281968176954
+    }
+  }
+}

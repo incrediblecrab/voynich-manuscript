@@ -1,0 +1,18 @@
+{
+  "edition": "IT",
+  "uncertain": "join",
+  "pairs": 1000,
+  "variant": "registered",
+  "results": {
+    "A": {
+      "edge_pairs": 5748,
+      "bits": 0.09630264900107607,
+      "normalized": 0.03611036282581011
+    },
+    "B": {
+      "edge_pairs": 16341,
+      "bits": 0.22446479279172124,
+      "normalized": 0.10112177405728265
+    }
+  }
+}

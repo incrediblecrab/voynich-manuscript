@@ -1,0 +1,18 @@
+{
+  "edition": "RF",
+  "uncertain": "break",
+  "pairs": 2000,
+  "variant": "rf152d",
+  "results": {
+    "A": {
+      "edge_pairs": 5361,
+      "bits": 0.10247354797836335,
+      "normalized": 0.03834463054437569
+    },
+    "B": {
+      "edge_pairs": 15290,
+      "bits": 0.2470163599260328,
+      "normalized": 0.10892662225228018
+    }
+  }
+}
