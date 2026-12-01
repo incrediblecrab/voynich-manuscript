@@ -1,0 +1,123 @@
+name: coupling-grid
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONPATH: scripts
+
+jobs:
+  vms:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [ZL, IT, RF, GC]
+        uncertain: [break, join]
+        pairs: [1000, 2000, 4000]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: >-
+          python scripts/coupling_grid.py vms
+          --edition ${{ matrix.edition }} --uncertain ${{ matrix.uncertain }}
+          --pairs ${{ matrix.pairs }}
+          --out out/vms-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vms-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}
+          path: out/vms-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}.json
+          if-no-files-found: error
+
+  vms-exploratory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [ZL, IT, RF, GC]
+        uncertain: [break, join]
+        pairs: [1000, 2000, 4000]
+        variant: [strict]
+        include:
+          - {edition: RF, uncertain: break, pairs: 1000, variant: rf152d}
+          - {edition: RF, uncertain: break, pairs: 2000, variant: rf152d}
+          - {edition: RF, uncertain: break, pairs: 4000, variant: rf152d}
+          - {edition: RF, uncertain: join, pairs: 1000, variant: rf152d}
+          - {edition: RF, uncertain: join, pairs: 2000, variant: rf152d}
+          - {edition: RF, uncertain: join, pairs: 4000, variant: rf152d}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: >-
+          python scripts/coupling_grid.py vms --variant ${{ matrix.variant }}
+          --edition ${{ matrix.edition }} --uncertain ${{ matrix.uncertain }}
+          --pairs ${{ matrix.pairs }}
+          --out out/vms-${{ matrix.variant }}-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vms-${{ matrix.variant }}-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}
+          path: out/vms-${{ matrix.variant }}-${{ matrix.edition }}-${{ matrix.uncertain }}-${{ matrix.pairs }}.json
+          if-no-files-found: error
+
+  catmus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        pairs: [1000, 2000, 4000]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: >-
+          python scripts/coupling_grid.py catmus --pairs ${{ matrix.pairs }}
+          --out out/catmus-${{ matrix.pairs }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catmus-${{ matrix.pairs }}
+          path: out/catmus-${{ matrix.pairs }}.json
+          if-no-files-found: error
+
+  summarize:
+    needs: [vms, vms-exploratory, catmus]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+      - run: |
+          python scripts/coupling_grid.py summarize --indir artifacts --out out/coupling-grid.csv
+          python scripts/coupling_grid.py summarize --variant strict --indir artifacts --out out/coupling-grid-strict.csv
+          python scripts/coupling_grid.py summarize --variant rf152d --indir artifacts --out out/coupling-grid-rf152d.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coupling-grid
+          path: |
+            out/*.csv
+            artifacts/**/*.json
+          if-no-files-found: error

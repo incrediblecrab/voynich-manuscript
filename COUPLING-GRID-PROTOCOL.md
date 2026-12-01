@@ -19,3 +19,12 @@ Registered December 1, 2026, 9:20 a.m., before any cell of the grid was computed
 - Any failing cell is listed with its values. A claim that fails in some cells is reported as dependent on those choices.
 
 **Compute.** The grid runs as a GitHub Actions matrix on this public repository ([.github/workflows/coupling-grid.yml](.github/workflows/coupling-grid.yml)). Each job uploads a JSON artifact; nothing is committed by the workflow. Results are downloaded, checked against a local rerun of at least one cell, and only then written here.
+
+## Exploratory variants added before dispatch (9:25 a.m.)
+
+Three local cells were run to check the runner (break spacing, N = 2,000): ZL gave Currier A 0.114 and B 0.245, matching the earlier result; GC gave 0.148 and 0.288; **RF gave B only 0.197**. Inspection showed why. RF writes a variant of `d` as `@152;` (2,714 times; where ZL reads `d`, as in `che@152;y` for `chedy`), so the registered token rule drops many of Currier B's commonest words. Because dropped tokens let their neighbors pair as if adjacent, the registered statistic also counts false junctions. Having seen these values, any change is exploratory, so the registered grid runs unchanged and two labeled variants run beside it:
+
+- **strict:** lines are split at every unclear token, so only words that were truly adjacent pair. All four editions.
+- **rf152d:** RF with `@152;` read as `d`, then strict splitting.
+
+Locally, strict ZL gave B 0.251 and strict RF 0.258; rf152d RF gave 0.247. The registered decisions are judged on the registered variant only; the variants are reported beside them.
