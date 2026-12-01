@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract lineated reading texts from the three OCR files in GENRE-PROTOCOL."""
+"""Extract lineated medieval reading texts from the supplied edition OCRs."""
 
 import argparse
 import hashlib
@@ -11,7 +11,9 @@ from pathlib import Path
 AUSTIN = "twofifteenthcent00austuoft.txt"
 LIBER = "libercurecocorum00morr.txt"
 PRICKE = "prickeofconscien00roll.txt"
-SOURCE = {"harley279": AUSTIN, "harley4016": AUSTIN, "libercure": LIBER, "pricke": PRICKE}
+AYENBITE = "danmichelsayenbi00lauruoft.txt"
+SOURCE = {"harley279": AUSTIN, "harley4016": AUSTIN, "libercure": LIBER, "pricke": PRICKE,
+          "ayenbite": AYENBITE}
 
 # Austin p. 5, "'POTAGE  DYVERS.", not the Kalendare on pp. 1-4.
 # P. 56, "Amen.", closes the three books. The Conuiuia on pp. 57-64
@@ -24,6 +26,17 @@ H279_END = "Amen."
 # (1439 here, although the title page says 1429).
 H4016_START = "Here  Begiimeth0  A  Boke  of  Kokery."
 H4016_END = "ASHMOLE  MS.  1439.    SAUCES."
+
+# Morris p. 1: "AUTHOE'S  PEEFACE." introduces Michel, not Morris.
+# "Holy  archan[g]le  Michael" starts verse; both the verse and the
+# manuscript's own table of contents intervene before the main prose.
+AY_PREFACE = "AUTHOE'S  PEEFACE."
+AY_PRAYER = "Holy  archan[g]le  Michael"
+# P. 5: "THE    TEX    BEHESTS." follows the last contents entry (.84. b.).
+# P. 271 ends the appended devotional texts. "NOTES." on the next page
+# starts Morris's notes (and recurs as a running head in those notes).
+AY_MAIN = "THE    TEX    BEHESTS."
+AY_END = "NOTES."
 
 # Physical rows guard the column maps against a different OCR or line wrap.
 # (Opening row, opening marker, include it?, closing row, excluded marker.)
@@ -38,6 +51,8 @@ SPANS = {
     ],
     "pricke": [(3499, "pe  myght  of  pe  Fader  almyghty,", True, 22791,
                 "Explicit  tractus  qui  dicitur,  Stimulus  Consciencie.")],
+    "ayenbite": [(9454, AY_PREFACE, False, 9465, AY_PRAYER),
+                 (9728, AY_MAIN, False, 32705, AY_END)],
 }
 
 
@@ -518,6 +533,101 @@ def pricke(rows):
             yield n, " ".join(words)
 
 
+# Layout codes apply to *nonblank* OCR rows in each inclusive physical range:
+# . = keep, - = drop; a..z trim 1..26 fields on the left, A..Z on the right.
+# A decimal suffix repeats a code; .* and -* cover an entire uniform range.
+# On p. 1 keep the prose instruction before the rhymed invocation and the
+# autograph ownership paragraph. On p. 5 omit the lineated verse "bis boC is
+# y write ..." although Morris notes it is written continuously in the MS.
+AY_OPEN_LAYOUT = """
+9456-9456 C
+9457-9459 -*
+9461-9463 .*
+9731-9733 -*
+9735-9748 CDD.B-C..
+9750-9779 -*
+9781-9790 C-.5-
+"""
+
+# These quotations are inside the body column, not in Morris's apparatus.
+# Keep the Kentish words on either side, including on the same printed row.
+AY_QUOTATIONS = {
+    18049: "Pater nosier", 18051: "qui es in celts.",
+    18192: "sanctijicehvc noinen tiuim..", 18196: "scmctificetav noinen tuuiw",
+    18295: "sancti/icetuv nomen", 18296: "tmim.",
+    18302: "Adiieniad rec/num fuum.", 18389: "Adueniad regnum. tuum.",
+    18418: "Fiat uoluwtas tua I sicut in celo tS* {71 terra,",
+    18492: "Pcoism nostruvo. cotidianum da nobis hodle.",
+    18755: "deoitonous nosivis.",
+    18977: r"Et 716 iios inducas in temptacione\'\\.",
+    18992: "Et ne nos inducas in tem2:)tacionem..",
+    19113: "Sed libera nos a malo I amen.", 19158: "Sed libera nos a malo. amen.",
+    20157: "' Man may longe bis lyues wene / and", 20238: "zenne aquench.'",
+    23984: r"q meditat\x% sum cwm co[?'](ie meo ^ excercehar",
+    24046: "Qid lolt confiteri", 24107: "Non tardea conueTti ad dominmn neque",
+    24112: "6f in tempore uindicte perdet te.",
+}
+AY_QUOTE_ROWS = {18751, 23985, 24047, 24048, 24108}
+
+
+def ayenbite_columns(rows):
+    remaining = {n: raw.split() for n, raw in rows if raw.strip()}
+    first, last = min(remaining), max(remaining)
+    specs = [AY_OPEN_LAYOUT]
+    if first > 9465:
+        for part in ("early", "middle", "late", "end"):
+            path = Path(__file__).with_name(f"ayenbite_layout_{part}.txt")
+            specs.append(path.read_text(encoding="utf-8"))
+    previous = 0
+    for spec in specs:
+        for record in spec.splitlines():
+            record = record.partition("#")[0].strip()
+            if not record:
+                continue
+            bounds, codes = record.split(None, 1)
+            lo, hi = map(int, bounds.split("-"))
+            if hi < lo or lo <= previous:
+                raise ValueError(f"ayenbite: out-of-order layout range {bounds}")
+            previous = hi
+            if hi < first or lo > last:
+                continue
+            numbers = [n for n in range(lo, hi + 1) if n in remaining]
+            codes = "".join(codes.split())
+            if codes in (".*", "-*"):
+                codes = codes[0] * len(numbers)
+            elif re.fullmatch(r"(?:[a-zA-Z.-][0-9]*)+", codes):
+                codes = re.sub(r"([a-zA-Z.-])([0-9]+)", lambda m: m[1] * int(m[2]), codes)
+            else:
+                raise ValueError(f"ayenbite: invalid layout codes in {bounds}: {codes!r}")
+            if len(codes) != len(numbers):
+                raise ValueError(f"ayenbite: {bounds} maps {len(codes)} rows, "
+                                 f"found {len(numbers)} nonblank rows")
+            for n, code in zip(numbers, codes):
+                words = remaining.pop(n)
+                if code == "-" or n in AY_QUOTE_ROWS or 20157 < n < 20238:
+                    continue
+                if code != ".":
+                    count = ord(code.lower()) - ord("a") + 1
+                    if count >= len(words):
+                        raise ValueError(f"ayenbite: impossible column trim {code} at row {n}")
+                    words = words[count:] if code.islower() else words[:-count]
+                s = " ".join(words)
+                if n in AY_QUOTATIONS:
+                    before, quoted, after = s.partition(AY_QUOTATIONS[n])
+                    if not quoted:
+                        raise ValueError(f"ayenbite: missing quotation at source row {n}")
+                    s = before + after
+                yield n, s
+    if remaining:
+        raise ValueError(f"ayenbite: unmapped source row {min(remaining)}")
+
+
+def ayenbite(rows):
+    # P. 204: OCR displaced "bye]) Jje vif gates ... dieuel" below the line
+    # it introduces ("gejj in ofte ..."). Reorder before joining broken words.
+    return sorted(ayenbite_columns(rows), key=lambda row: 26832 if row[0] == 26839 else row[0])
+
+
 EDITORIAL = re.compile(r'\[(?:(?:blank|gap)\s+in\s+(?:MS|Jf\$)\.[~"\']*(?:\]|\\)'
                        r'|No\.[^\]\n]*\])', re.I)
 # An unpaired [ or ] is often a misread letter, especially in Liber.
@@ -576,6 +686,11 @@ def reading_lines(rows, name):
             s = re.sub(r""" *['*^]+(?=[,;.?! ]|$)""", "", s)
             if s.startswith("♦ "):
                 s = s[2:]
+        elif name == "ayenbite":
+            # A final 3 here is usually yogh (e.g. "yze3"), not note 3.
+            # Do not strip it, or the 3 inside such words as "ri3t".
+            s = re.sub(r"(?<=[^\W\d_])[12](?!\w)|(?<=[,;.?!])[12](?!\w)", "", s)
+            s = re.sub(r"(?<= )[12](?=[\s,;.?!]|$)", "", s)
         else:
             # Morris's calls occur before or after punctuation, attached or
             # spaced ("W[h]as 1 myght"). Digits inside OCR words are not calls.
@@ -610,7 +725,10 @@ def extract(name, source_lines):
     markers = []
     for open_row, opening, inclusive, close_row, closing in SPANS[name]:
         start = locate(source_lines, opening)
-        end = locate(source_lines, closing, after=start + 1)
+        # "NOTES." is unique up to the end of the text, not in the apparatus.
+        search_lines = (source_lines[:close_row] if name == "ayenbite" and closing == AY_END
+                        else source_lines)
+        end = locate(search_lines, closing, after=start + 1)
         if (start + 1, end + 1) != (open_row, close_row):
             raise ValueError(f"{name}: markers at rows {start + 1}, {end + 1}, "
                              f"expected {open_row}, {close_row}; not the mapped OCR")
@@ -620,6 +738,8 @@ def extract(name, source_lines):
             body = pricke(rows)
         elif name == "libercure":
             body = liber(rows)
+        elif name == "ayenbite":
+            body = ayenbite(rows)
         else:
             body = austin(rows, name)
         result.extend(reading_lines(body, name))
@@ -646,7 +766,7 @@ def main():
     args = parser.parse_args()
     try:
         sources = {f: (args.indir / f).read_text(encoding="utf-8").split("\n")
-                   for f in (AUSTIN, LIBER, PRICKE)}
+                   for f in dict.fromkeys(SOURCE.values())}
         texts = {}
         report = ["Tokens count whitespace-separated fields in the saved reading text.",
                   "Sample: lowest 30 SHA-256 digests of the ASCII decimal, zero-based "

@@ -42,4 +42,4 @@ Run on GitHub Actions, December 1, 2026, 9:35 a.m. ([run 46669122840](https://gi
 - **Drawing-gap index before a drawing:** 0.79, 0.82, 0.76. After a drawing: 0.52, 0.48, 0.43.
 - **Herbal same-leaf first-sign matches:** 11/36, 13/43, 9/34.
 
-Every registered decision that the three editions can all compute comes out the same in each of them and in every seed.
+RFd has no paragraph-start or paragraph-end marks, so in RFd every line break counts as inside a paragraph and every line-initial token as a line opening; RFd's paragraph-break junctions are empty. Every registered decision that the three editions can all compute comes out the same in each of them and in every seed.
