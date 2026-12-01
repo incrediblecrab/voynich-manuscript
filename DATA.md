@@ -18,6 +18,12 @@ The [source catalogue](sources.tsv) records the creator, date or edition, eviden
 
 The public repository does not redistribute the Yale facsimile PDF (113 MB, over GitHub's file limit), the two laboratory reports, the two historical cryptology PDFs, or the comparison texts and third-party code in `data/controls/` whose terms are not recorded as open. Their manifests and notices are tracked. Run `python3 scripts/fetch_sources.py` to download every file with a direct URL and verify all present files against [data/SHA256SUMS](data/SHA256SUMS); it lists the rest with the page to obtain them from. Tracked third-party material: the IVTFF transliterations (CC0), the VOY 2022 papers (CC BY 4.0), the Voynichese word boxes (Apache 2.0), the Gaskell-Bowern nonsense archive (modified MIT, notice included), and images of the public-domain manuscript from Yale (*Cipher manuscript*, Beinecke MS 408, Yale University, Beinecke Rare Book and Manuscript Library).
 
+## November 30, 2026 additions
+
+- [CATMuS Medieval](data/controls/catmus/NOTICE.txt), text only: 194,808 lines from 346 parquet files, extracted by `python3 scripts/catmus_lines.py` (needs `huggingface_hub` and `pyarrow`; reads only the text columns over HTTP). CC BY 4.0, tracked.
+- [Ryan Allen's glyph map](https://ryanallen.com/voynich/glyph-map.html), release of November 22, 2026: `scripts/fetch_sources.py` downloads it to `experiments/allograph/cache/` (gitignored); unzip it there before running `scripts/allograph.py`.
+- [scripts/vms_corpus.py](scripts/vms_corpus.py) is the shared line loader for the November 30 experiments; its docstring fixes the token policy. Every runner excludes the [lockbox](data/index/lockbox-2026-11-30.csv) unless told otherwise.
+
 ## Which transliteration?
 
 Start with **ZL** if you need spatial and scribal metadata, and **IT** if you want to check sensitivity to a different human reading in a related alphabet. **GC** is a useful further comparison because its `v101` alphabet groups signs differently. **RF** is a convenient reference, not an independent arbiter. The precise source filenames matter more than the shorthand “an EVA text.”
