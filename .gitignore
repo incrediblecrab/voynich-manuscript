@@ -26,6 +26,10 @@ data/controls/historical-works/*
 !data/controls/naibbe/
 data/controls/naibbe/*
 !data/controls/naibbe/inputs.csv
+!data/controls/catmus/
 
 # Large intermediate outputs written by experiments; keep summaries, not raw dumps
 scratch/
+
+# Cached downloads used by November 30 experiments (not redistributed)
+experiments/*/cache/
